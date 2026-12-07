@@ -74,6 +74,10 @@ def main() -> None:
     for s in data:
         (site / "data" / "s" / f"{s['id']}.json").write_text(json.dumps(s, ensure_ascii=False, separators=(",", ":")))
     (site / "index.html").write_text((root / "template.html").read_text())
+    # Defensive Playbook: published as-is at /playbook/
+    if (site / "playbook").exists():
+        shutil.rmtree(site / "playbook")
+    shutil.copytree(root / "playbook", site / "playbook")
     kb = (site / "data" / "index.json").stat().st_size // 1024
     print(f"built site: {len(index)} schools, index {kb} KB")
 

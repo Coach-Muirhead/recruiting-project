@@ -39,3 +39,10 @@ Add a row to `scraper/schools.csv`. `platform` is `sidearm` for most NCAA sites
 One request per page, a 3-second pause between schools, an honest user agent,
 and it skips any page a site's robots.txt disallows. It only records emails a
 school publishes on its own staff pages.
+
+## Defensive Playbook (`playbook/`)
+Published at `https://coach-muirhead.github.io/recruiting-project/playbook/`.
+Any change pushed to `playbook/` republishes the site within about a minute (`.github/workflows/publish.yml`), without re-scraping.
+View tracking: `playbook/tracking.js` sends each view to the Google script in `apps-script/PlaybookTracker.gs`,
+which writes to the **PlaybookLog** tab of the CHS Baseball App sheet. The **Playbook Tracker** tab summarizes it.
+Paste the script's web app URL into `LOG_URL` at the top of `tracking.js` to turn tracking on.

@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defensive Playbook — Columbia Baseball</title>
+<script src="tracking.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c0c; --panel:#161616; --panel2:#1e1e1e; --line:#2c2c2c;
+    --red:#c8102e; --red2:#e2263f; --white:#f5f5f5; --muted:#a3a3a3; --dim:#6b6b6b;
+    --good:#3fb36b; --bad:#e2263f;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  button{font-family:inherit;cursor:pointer}
+  .wrap{max-width:1180px;margin:0 auto;padding:20px 18px 48px}
+  header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--red);padding-bottom:14px;margin-bottom:16px}
+  .eyebrow{font-family:Oswald;letter-spacing:.18em;font-size:12px;color:var(--red2);text-transform:uppercase}
+  h1{font-family:Oswald;font-weight:700;font-size:34px;line-height:1;margin:4px 0 0;text-transform:uppercase;letter-spacing:.02em}
+  h1 .call{color:var(--red2)}
+  .sub{color:var(--muted);font-size:14px;margin-top:6px}
+  .runners{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:6px 10px;border-radius:999px;font-size:12px;font-weight:600}
+  .chip.on{background:var(--red);border-color:var(--red);color:#fff}
+  .chip{cursor:pointer}
+  .chip:disabled{opacity:.3;cursor:not-allowed}
+  .tabs{display:flex;gap:4px;margin-bottom:14px;background:var(--panel);padding:4px;border-radius:10px;width:fit-content}
+  .tab{background:none;border:0;color:var(--muted);padding:8px 16px;border-radius:7px;font-weight:600;font-size:14px}
+  .tab.on{background:var(--white);color:#111}
+  .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px}
+  #view-keys .grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  @media (max-width:860px){.grid{grid-template-columns:1fr} h1{font-size:28px}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+  .label{font-family:Oswald;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--muted);margin-bottom:8px}
+  .branches{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-bottom:12px}
+  .grp{grid-column:1/-1;font-family:Oswald;text-transform:uppercase;letter-spacing:.1em;font-size:12.5px;color:#fff;margin:4px 0 0}
+  .grp span{color:var(--muted);text-transform:none;letter-spacing:0;font-family:Inter;font-size:12px}
+  .branch{background:var(--panel2);border:1px solid var(--line);color:var(--white);text-align:left;padding:9px 10px;border-radius:9px;font-size:13px;font-weight:600;line-height:1.25}
+  .branch small{display:block;color:var(--muted);font-weight:500;font-size:11.5px;margin-top:2px}
+  .branch.on{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red);background:#241215}
+  svg#field{width:100%;height:auto;display:block;border-radius:10px;background:#1b3a1f;touch-action:manipulation}
+  .controls{display:flex;align-items:center;gap:6px;margin-top:10px;flex-wrap:wrap}
+  .btn{background:var(--panel2);border:1px solid var(--line);color:var(--white);padding:8px 12px;border-radius:8px;font-weight:600;font-size:13px}
+  .btn:hover{border-color:#555}
+  .btn.primary{background:var(--red);border-color:var(--red)}
+  .btn:disabled{opacity:.35;cursor:default}
+  .speed{margin-left:auto;display:flex;gap:4px;align-items:center;color:var(--muted);font-size:12px}
+  .speed .btn{padding:6px 9px;font-size:12px}
+  .speed .btn.on{background:var(--white);color:#111}
+  .steps{display:flex;gap:4px;margin-top:10px}
+  .step{flex:1;height:5px;border-radius:3px;background:var(--line);cursor:pointer}
+  .step.done{background:var(--red)}
+  .phaseTitle{font-family:Oswald;font-size:20px;text-transform:uppercase;letter-spacing:.03em;margin:2px 0 6px}
+  .phaseNum{color:var(--red2)}
+  .narr{font-size:15px;line-height:1.5;color:#e7e7e7;min-height:66px}
+  .positions{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0 12px}
+  .pos{min-width:42px;background:var(--panel2);border:1px solid var(--line);color:var(--white);padding:7px 8px;border-radius:8px;font-weight:700;font-size:13px}
+  .pos.on{background:var(--white);color:#111;border-color:var(--white)}
+  .job{background:var(--panel2);border-left:3px solid var(--red);border-radius:8px;padding:12px 12px 10px}
+  .job h3{margin:0 0 6px;font-family:Oswald;text-transform:uppercase;font-size:17px;letter-spacing:.04em}
+  .job p{margin:0 0 8px;font-size:14px;line-height:1.5;color:#e2e2e2}
+  .job .now{color:#fff}
+  .job .now b{color:var(--red2)}
+  .tbd{display:inline-block;background:#3a2a00;color:#ffcf5a;font-size:11px;font-weight:700;padding:2px 7px;border-radius:5px;letter-spacing:.03em}
+  .hint{color:var(--dim);font-size:12.5px;margin-top:8px}
+  .rule{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.45}
+  .rule:first-of-type{border-top:0}
+  .rule .k{font-family:Oswald;color:var(--red2);font-size:14px;min-width:26px}
+  /* study */
+  .quiz{max-width:720px}
+  .qmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-bottom:8px}
+  .bar{height:5px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:16px}
+  .bar i{display:block;height:100%;background:var(--red);transition:width .3s}
+  .qtext{font-size:20px;font-weight:600;line-height:1.35;margin:0 0 14px}
+  .qsit{display:inline-block;font-size:12px;font-weight:700;color:var(--red2);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+  .opts{display:grid;gap:8px}
+  .opt{text-align:left;background:var(--panel2);border:1px solid var(--line);color:var(--white);padding:13px 14px;border-radius:10px;font-size:15px;font-weight:500}
+  .opt:hover:not(:disabled){border-color:#666}
+  .opt.right{border-color:var(--good);background:#10261a}
+  .opt.wrong{border-color:var(--bad);background:#2a1014}
+  .opt:disabled{cursor:default}
+  .fb{margin-top:12px;font-size:14.5px;line-height:1.5;padding:12px;border-radius:10px;background:var(--panel2);display:none}
+  .fb.show{display:block}
+  .fb b.r{color:var(--good)} .fb b.w{color:var(--bad)}
+  .qnav{display:flex;gap:8px;margin-top:14px}
+  .score{font-family:Oswald;font-size:56px;color:var(--red2);line-height:1;margin:8px 0}
+  .hide{display:none!important}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin-top:8px}
+  .legend span{display:inline-flex;align-items:center;gap:5px}
+  .dot{width:11px;height:11px;border-radius:50%;display:inline-block}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="eyebrow">Columbia Baseball · Throwback Baseball — Defensive Playbook</div>
+      <h1><span id="kind">Bunt Defense</span> · <span class="call" id="callname">RED</span></h1>
+      <div class="sub" id="sub">Standard bunt defense. Our bunt calls are set by where the lead runner is.</div>
+    </div>
+    <div>
+      <div class="label" style="margin-bottom:6px">Topic</div>
+      <div class="runners" style="margin-bottom:10px">
+        <button class="chip topic on" data-topic="bunt">Bunt Defense</button>
+        <button class="chip topic" data-topic="pick">Pickoffs</button>
+        <button class="chip topic" data-topic="cut">Cutoffs</button>
+        <button class="chip topic" data-topic="dbl">Double Cuts</button>
+        <button class="chip topic" data-topic="fat">1st &amp; 3rd</button>
+      </div>
+      <div class="label" style="margin-bottom:6px" id="callLabel">Call</div>
+      <div class="runners" style="margin-bottom:10px">
+        <button class="chip call on" data-call="RED" data-topic="bunt">RED</button>
+        <button class="chip call" data-call="WHITE1" data-topic="bunt">WHITE1</button>
+        <button class="chip call" data-call="WHITE2" data-topic="bunt">WHITE2</button>
+        <button class="chip call hide" data-call="GRAY" data-topic="pick">GRAY</button>
+        <button class="chip call hide" data-call="HERLEY" data-topic="pick">HERLEY</button>
+        <button class="chip call hide" data-call="TBD" data-topic="pick">TBD</button>
+        <button class="chip call hide" data-call="CUT0" data-topic="cut">Nobody on</button>
+        <button class="chip call hide" data-call="CUT1" data-topic="cut">Runner on 1B</button>
+        <button class="chip call hide" data-call="CUT2" data-topic="cut">Runner on 2B</button>
+        <button class="chip call hide" data-call="CUT3" data-topic="dbl">Nobody on</button>
+        <button class="chip call hide" data-call="CUT4" data-topic="dbl">Runner on 1B</button>
+        <button class="chip call hide" data-call="FT1" data-topic="fat">Cut 1</button>
+        <button class="chip call hide" data-call="FT2" data-topic="fat">Cut 2</button>
+      </div>
+      <div id="runnerRow">
+      <div class="label" style="margin-bottom:6px">Lead runner</div>
+      <div class="runners">
+        <button class="chip on" data-sit="1B" data-mode="1">On 1B</button>
+        <button class="chip" data-sit="2B" data-mode="2">On 2B</button>
+        <button class="chip" data-sit="2B" data-mode="12">1B &amp; 2B</button>
+        <button class="chip" data-sit="G" data-mode="3" disabled>On 3B</button>
+        <button class="chip" data-sit="F1" data-mode="13" disabled>1B &amp; 3B</button>
+        <button class="chip" data-sit="T" data-mode="123" disabled>Bases loaded</button>
+      </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button class="tab on" data-view="watch">Watch</button>
+    <button class="tab" data-view="study">Study</button>
+    <button class="tab" data-view="keys">Keys</button>
+  </div>
+
+  <!-- WATCH -->
+  <section id="view-watch">
+    <div class="grid">
+      <div class="card">
+        <div class="label">Where does the ball go?</div>
+        <div class="branches" id="branches"></div>
+        <svg id="field" viewBox="15 110 570 442" aria-label="Animated field diagram"></svg>
+        <div class="steps" id="steps"></div>
+        <div class="controls">
+          <button class="btn" id="back" aria-label="Previous step">◀ Back</button>
+          <button class="btn primary" id="play">▶ Play</button>
+          <button class="btn" id="next" aria-label="Next step">Next ▶</button>
+          <button class="btn" id="reset">Reset</button>
+          <div class="speed">Speed
+            <button class="btn" data-speed="1.8">Slow</button>
+            <button class="btn on" data-speed="1">Normal</button>
+          </div>
+        </div>
+        <div class="legend">
+          <span><i class="dot" style="background:#f5f5f5"></i>Defense</span>
+          <span><i class="dot" style="background:#c8102e"></i>Selected player</span>
+          <span><i class="dot" style="background:#3d7fd6"></i>Runners</span>
+          <span><i class="dot" style="background:#fff;border:2px solid #c8102e"></i>Ball</span>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div class="card">
+          <div class="label">Step</div>
+          <div class="phaseTitle"><span class="phaseNum" id="pnum">1</span> · <span id="ptitle"></span></div>
+          <div class="narr" id="narr"></div>
+        </div>
+        <div class="card">
+          <div class="label">Your position</div>
+          <div class="positions" id="positions"></div>
+          <div class="job" id="job"></div>
+          <div class="hint">Tip: pick your position, then hit Play. Everyone else fades so you can watch your own route.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDY -->
+  <section id="view-study" class="hide">
+    <div class="card quiz" id="quiz"></div>
+  </section>
+
+  <!-- KEYS -->
+  <section id="view-keys" class="hide">
+    <div class="grid" id="keys-1B">
+      <div class="card">
+        <div class="label">Before the pitch: read the hitter</div>
+        <div class="rule"><span class="k">01</span><div><b>Feet.</b> Is he farther up in the box than normal?</div></div>
+        <div class="rule"><span class="k">02</span><div><b>Hands.</b> Are his hands closer to his body than normal?</div></div>
+        <div class="rule"><span class="k">03</span><div><b>Lineup.</b> Where are we in the order? Who's up, and who's on deck?</div></div>
+      </div>
+      <div class="card">
+        <div class="label">RED rules (lead runner on 1B)</div>
+        <div class="rule"><span class="k">→</span><div>Motion starts when the batter <b>squares</b>. 3B cheats in, closer to the line, and <b>crashes straight at home</b>.</div></div>
+        <div class="rule"><span class="k">→</span><div><b>3B</b> is the primary crasher. <b>P</b> owns the area in front of the mound and toward the 1B line. <b>1B</b> holds his ground. <b>C</b> fields anything he can and is the <b>vocal call</b> on where the ball goes.</div></div>
+        <div class="rule"><span class="k">→</span><div>3B fields it → <b>P covers 3B</b>. Anytime 3B doesn't field it → <b>3B retreats to 3B</b>.</div></div>
+        <div class="rule"><span class="k">→</span><div>Hard to 1B's right, past the pitcher → 1B comes off the bag, <b>P races to 1B</b>. If P can't get there, <b>2B covers</b>.</div></div>
+        <div class="rule"><span class="k">→</span><div>SS → 2B bag. 2B → backup at the edge of the dirt, lined up with the throw. CF backs up throws to 2B. LF rotates to back up 3B. <b>RF is the extra backup on any play at 1B.</b></div></div>
+        <div class="rule"><span class="k">→</span><div>Nobody goes into foul territory unless it's to back up a throw.</div></div>
+        <div class="rule"><span class="k">★</span><div><b>Any time we get the out on the trail runner, look to throw behind the lead runner.</b></div></div>
+      </div>
+      <div class="card">
+        <div class="label">When we go to 2B for the lead runner</div>
+        <div class="rule"><span class="k">01</span><div>Ball bunted <b>hard back to the pitcher</b>.</div></div>
+        <div class="rule"><span class="k">02</span><div>Ball bunted <b>right in front of the catcher</b>.</div></div>
+        <div class="rule"><span class="k">03</span><div>Ball bunted <b>very hard to the 3B</b> while he's crashing aggressively.</div></div>
+        <div class="rule"><span class="k">04</span><div>Soft <b>pop-up we let fall</b> because the lead runner had to freeze.</div></div>
+        <div class="rule"><span class="k">!</span><div><b>Pop-up rule:</b> fast runner and slow batter → we'll usually let it drop and get the lead runner. Slow runner and fast batter → <b>we always catch it.</b></div></div>
+      </div>
+    </div>
+    <div class="grid hide" id="keys-CUT">
+      <div class="card">
+        <div class="label">Nobody on: routine base hit</div>
+        <div class="rule"><span class="k">SS</span><div><b>Takes the cutoff on a hit to LF or CF.</b> Covers 2B on a hit to RF.</div></div>
+        <div class="rule"><span class="k">2B</span><div>Covers 2B on a hit to LF or CF. <b>Takes the cutoff on a hit to RF.</b></div></div>
+        <div class="rule"><span class="k">3B</span><div>Covers <b>3B</b>.</div></div>
+        <div class="rule"><span class="k">1B</span><div>Hover near the bag without getting in the runner's way. <b>Make sure he touches the bag</b>, and cover it if he rounds too far.</div></div>
+        <div class="rule"><span class="k">P</span><div>Rotate to <b>back up toward 3B</b>, in foul territory.</div></div>
+        <div class="rule"><span class="k">C</span><div>At least <b>halfway down the 1B line</b> to back up a throw behind the runner at 1B.</div></div>
+        <div class="rule"><span class="k">OF</span><div>Hit to RF: CF backs up, and LF goes to shallow LF to back up an overthrow to 2B. Hit to LF: CF backs up, and RF goes to shallow RF. Hit to CF: LF and RF both back up.</div></div>
+      </div>
+      <div class="card">
+        <div class="label">Runner on 1B: play is at 3B</div>
+        <div class="rule"><span class="k">SS</span><div><b>Takes all cutoffs</b>, lined up with 3B.</div></div>
+        <div class="rule"><span class="k">3B</span><div><b>Covers 3B.</b> That's where we're anticipating the play.</div></div>
+        <div class="rule"><span class="k">2B</span><div>Covers 2B.</div></div>
+        <div class="rule"><span class="k">1B</span><div>Hangs around the bag and <b>watches for the runner's contact</b> with the bag.</div></div>
+        <div class="rule"><span class="k">P</span><div><b>Backs up any throw to 3B.</b></div></div>
+        <div class="rule"><span class="k">OF</span><div>Always <b>back up the fielder next to you</b>.</div></div>
+      </div>
+      <div class="card">
+        <div class="label">Runner on 2B: play is at home</div>
+        <div class="rule"><span class="k">LF</span><div>Hit to LF: <b>3B is the cutoff.</b> SS covers 3B, 2B covers 2B, and 1B covers 1B.</div></div>
+        <div class="rule"><span class="k">CF RF</span><div>Hit to CF or RF: <b>1B is the cutoff.</b> 2B goes out as the cutoff for a throw to 2B, SS covers 2B, and 3B covers 3B.</div></div>
+        <div class="rule"><span class="k">OF</span><div>RF fields with the intention of throwing home, and CF backs him up. LF backs up a throw to 3B.</div></div>
+        <div class="rule"><span class="k">P</span><div><b>Backs up any throw to the plate.</b></div></div>
+      </div>
+      <div class="card">
+        <div class="label">Cutoff principle: take it as deep as you can</div>
+        <div class="rule"><span class="k">→</span><div>On cuts to <b>home or 3B</b> with a trail runner, and the ball hit in front of the outfielder, the cutoff man <b>takes the cut as deep as possible</b>.</div></div>
+        <div class="rule"><span class="k">01</span><div>A slight overthrow of the cutoff man still turns into a <b>strong 1- or 2-hop throw</b> to the base.</div></div>
+        <div class="rule"><span class="k">02</span><div>Being deeper gives the play <b>more time to develop in front of him</b>, so he can make a better decision: cut it, let it go, or <b>fake the cut to freeze a runner</b>.</div></div>
+      </div>
+    </div>
+    <div class="grid hide" id="keys-F">
+      <div class="card">
+        <div class="label">1st &amp; 3rd: runner from 1B steals</div>
+        <div class="rule"><span class="k">→</span><div>Our <b>cut player reads the runner at 3B</b> while the catcher throws down.</div></div>
+        <div class="rule"><span class="k">01</span><div><b>Breaks for home</b> → cut it and <b>throw him out at the plate</b>.</div></div>
+        <div class="rule"><span class="k">02</span><div><b>Too far off the bag</b> (Cut 1) → cut it and <b>throw to 3B</b>.</div></div>
+        <div class="rule"><span class="k">03</span><div><b>Short lead and doesn't budge</b> → let it through, or receive it, and <b>tag the runner stealing 2B</b>.</div></div>
+        <div class="rule"><span class="k">CF</span><div><b>Aggressively back up</b> the throw to 2B.</div></div>
+        <div class="rule"><span class="k">LF RF</span><div>LF backs up throws to <b>3B</b> and RF backs up throws to <b>1B</b>. Both are <b>ready to join a rundown</b>.</div></div>
+        <div class="rule"><span class="k">C</span><div>Throws <b>on a line at the pitcher's head</b>, as if he were still on the mound. <b>Exception:</b> if he sees the runner from 3B breaking as he comes out of his stance, he <b>pump fakes to 2B and/or throws right down to 3B</b>.</div></div>
+        <div class="rule"><span class="k">P 3B 1B</span><div>P gets out of the throwing lane. 3B stays at his bag. 1B holds the runner.</div></div>
+      </div>
+      <div class="card">
+        <div class="label">Cut 1: 2B is the cut</div>
+        <div class="rule"><span class="k">2B</span><div>Sprints from double-play depth to about <b>10 feet in front of the 2B bag</b>, <b>eyes on the runner at 3B</b>.</div></div>
+        <div class="rule"><span class="k">SS</span><div><b>Covers 2B</b> for the steal. Takes the throw if 2B lets it go.</div></div>
+      </div>
+      <div class="card">
+        <div class="label">Cut 2: SS is the cut</div>
+        <div class="rule"><span class="k">SS</span><div>Once he hears or sees the steal, runs to <b>1 to 2 feet in front of the 2B bag</b> and looks at the runner at 3B. If the runner breaks, SS <b>keeps coming forward, intercepts the throw and throws home</b>. If he holds, SS <b>receives it and tags</b>.</div></div>
+        <div class="rule"><span class="k">2B</span><div><b>Rotates behind 2B</b> into his normal backup position.</div></div>
+      </div>
+    </div>
+    <div class="grid hide" id="keys-T">
+      <div class="card">
+        <div class="label">TBD: timing pick to 1B</div>
+        <div class="rule"><span class="k">→</span><div>Runners on <b>1st &amp; 2nd</b>, or <b>bases loaded</b>.</div></div>
+        <div class="rule"><span class="k">→</span><div>A <b>timing pick</b> between the <b>P, C and 1B</b>. It takes timing and reps to sync up.</div></div>
+        <div class="rule"><span class="k">!</span><div><b>The key:</b> 1B plays <b>behind the runner</b> to encourage a big lead.</div></div>
+      </div>
+      <div class="card">
+        <div class="label">The timing</div>
+        <div class="rule"><span class="k">01</span><div><b>P</b> comes set and <b>locks his eyes on the catcher's glove</b>.</div></div>
+        <div class="rule"><span class="k">02</span><div><b>1B</b> takes <b>two big, slow steps forward</b>, like a prep step.</div></div>
+        <div class="rule"><span class="k">03</span><div>As soon as the <b>second step lands</b>, <b>C drops his glove</b>.</div></div>
+        <div class="rule"><span class="k">04</span><div><b>1B bolts for the bag</b>, and <b>P gives his best quick move to 1B</b>.</div></div>
+        <div class="rule"><span class="k">RF</span><div><b>Crashes into foul territory</b> to back up the throw to 1B.</div></div>
+      </div>
+    </div>
+    <div class="grid hide" id="keys-DBL">
+      <div class="card">
+        <div class="label">Nobody on: relay to 3B</div>
+        <div class="rule"><span class="k">→</span><div>We switch to the double cut when it's a <b>sure double, maybe a triple</b>.</div></div>
+        <div class="rule"><span class="k">3B</span><div><b>Covers 3B.</b></div></div>
+        <div class="rule"><span class="k">SS</span><div>Goes out and <b>lines up between the outfielder and 3B</b>. He's the cut to 3B.</div></div>
+        <div class="rule"><span class="k">2B</span><div>Joins the line about <b>10 yards behind the SS, closer to 3B</b>. If the outfielder throws it over the SS's head, 2B catches it on the fly and completes the relay.</div></div>
+        <div class="rule"><span class="k">1B</span><div>Confirms the batter touches 1B, then <b>trails him to 2B</b> for a back-pick if he makes a big turn.</div></div>
+        <div class="rule"><span class="k">P</span><div><b>Lines up with the relay man, behind 3B.</b></div></div>
+        <div class="rule"><span class="k">OF</span><div>Two outfielders converge on the ball. If LF isn't one of them, he <b>shifts down as a secondary backup at 3B</b>. P is already behind the bag, so LF hangs at the edge of the infield dirt.</div></div>
+      </div>
+      <div class="card">
+        <div class="label">Runner on 1B: relay home</div>
+        <div class="rule"><span class="k">→</span><div>Ball in the corner or deep over their heads. Runners on 2B or 3B score anyway, so <b>our focus is the runner from 1B and the batter</b>.</div></div>
+        <div class="rule"><span class="k">→</span><div>Same setup as the double cut, but the <b>relay line goes home</b>. SS is the relay man, with 2B about 10 yards behind him toward home.</div></div>
+        <div class="rule"><span class="k">1B</span><div>Confirms the touch and starts to trail, then decides if he needs to be at 2B. Most likely he <b>drops off about halfway between 1B and 2B and sinks to the mound area</b>, on the relay line, to <b>cut it if needed</b> and get the batter advancing to 3B.</div></div>
+      </div>
+    </div>
+    <div class="grid hide" id="keys-H">
+      <div class="card">
+        <div class="label">HERLEY: when we run it</div>
+        <div class="rule"><span class="k">→</span><div>Runners on 1st &amp; 2nd, and we're <b>expecting a bunt</b>.</div></div>
+        <div class="rule"><span class="k">→</span><div>A pickoff off our bunt coverage. 1B and 2B creep like we're crashing, then we <b>back-pick the runner at 1B</b> off a pitchout.</div></div>
+        <div class="rule"><span class="k">!</span><div>We're working under the assumption that the batter <b>won't be able to make contact</b> with the pitchout.</div></div>
+      </div>
+      <div class="card">
+        <div class="label">HERLEY: who does what</div>
+        <div class="rule"><span class="k">1B</span><div><b>Creep up aggressively</b> before the pitch.</div></div>
+        <div class="rule"><span class="k">2B</span><div>Already creeping like you're rotating over to cover 1B. On the pitchout, <b>crash hard to the 1B bag</b> for the back-pick.</div></div>
+        <div class="rule"><span class="k">P</span><div>Throw a <b>pitchout</b>.</div></div>
+        <div class="rule"><span class="k">C</span><div>Receive the pitchout and <b>back-pick the runner at 1B</b>.</div></div>
+        <div class="rule"><span class="k">3B</span><div><b>Hold your ground</b> at 3B.</div></div>
+        <div class="rule"><span class="k">SS</span><div>Stay in the <b>vicinity of 2B</b>.</div></div>
+        <div class="rule"><span class="k">RF</span><div><b>Back up at 1B</b>, lined up with the catcher's throw.</div></div>
+        <div class="rule"><span class="k">CF</span><div>Move in toward <b>shallow CF</b>.</div></div>
+        <div class="rule"><span class="k">LF</span><div><b>Back up any throw to 3B.</b></div></div>
+      </div>
+    </div>
+    <div class="grid hide" id="keys-G">
+      <div class="card">
+        <div class="label">GRAY: when we run it</div>
+        <div class="rule"><span class="k">→</span><div>Runner on 3B, and we think they might <b>squeeze him home with a bunt</b>.</div></div>
+        <div class="rule"><span class="k">→</span><div>It's a pickoff that works off our bunt coverage. We look like we're crashing for the squeeze, then <b>back-pick the runner at 3B</b>.</div></div>
+      </div>
+      <div class="card">
+        <div class="label">GRAY: who does what</div>
+        <div class="rule"><span class="k">3B</span><div>Start <b>up on the grass</b> to encourage the runner to come down the line with you. As P starts his delivery, <b>crash to home</b>.</div></div>
+        <div class="rule"><span class="k">SS</span><div>As P starts his delivery, <b>rotate hard to cover 3B</b>.</div></div>
+        <div class="rule"><span class="k">P</span><div>Throw a <b>pitchout</b>.</div></div>
+        <div class="rule"><span class="k">C</span><div>Receive the pitchout and <b>back-pick the runner at 3B</b>.</div></div>
+        <div class="rule"><span class="k">1B</span><div><b>Crash.</b> <b>2B</b> rotates over to cover 1B.</div></div>
+        <div class="rule"><span class="k">LF</span><div>Get into position to <b>back up any throw to the 3B bag</b>.</div></div>
+        <div class="rule"><span class="k">CF RF</span><div><b>Move in toward the infield, but not all the way</b>, in case the batter flares one.</div></div>
+        <div class="rule"><span class="k">!</span><div>We're working under the assumption that the batter <b>won't be able to make contact</b> with the pitchout.</div></div>
+      </div>
+    </div>
+    <div class="grid hide" id="keys-W">
+      <div class="card">
+        <div class="label">Before the pitch: read the hitter</div>
+        <div class="rule"><span class="k">01</span><div><b>Feet.</b> Is he farther up in the box than normal?</div></div>
+        <div class="rule"><span class="k">02</span><div><b>Hands.</b> Are his hands closer to his body than normal?</div></div>
+        <div class="rule"><span class="k">03</span><div><b>Lineup.</b> Where are we in the order? Who's up, and who's on deck?</div></div>
+      </div>
+      <div class="card">
+        <div class="label">WHITE: our wheel play (runners on 1st &amp; 2nd only)</div>
+        <div class="rule"><span class="k">→</span><div><b>The goal is the lead runner at 3B.</b> How far we sell out is the difference between the two:</div></div>
+        <div class="rule"><span class="k">1</span><div><b>WHITE1</b> is <b>not a complete sell-out</b>. 2B covers 1B, so we can take the out at 1B if we need to.</div></div>
+        <div class="rule"><span class="k">2</span><div><b>WHITE2</b> is an <b>absolute sell-out</b>. Nobody covers 1B.</div></div>
+        <div class="rule"><span class="k">→</span><div><b>SS breaks for 3B</b> and covers it. <b>P delivers on the SS's break.</b></div></div>
+        <div class="rule"><span class="k">→</span><div><b>1B, 3B and P crash hard.</b> <b>Whoever fields it throws to 3B.</b> C comes up throwing to 3B.</div></div>
+        <div class="rule"><span class="k">→</span><div><b>LF</b> rotates hard to back up any throw to 3B. <b>CF</b> backs up anything to 2B. <b>RF</b> rotates down toward 1B.</div></div>
+      </div>
+      <div class="card">
+        <div class="label">WHITE2: with the pickoff sell</div>
+        <div class="rule"><span class="k">01</span><div>Pick off to 2B <b>at least once, maybe twice</b>, before we run it.</div></div>
+        <div class="rule"><span class="k">02</span><div><b>The key:</b> right before the SS breaks, <b>2B crashes to the 2B bag</b> like we're picking one more time. The runner reacts back to the bag.</div></div>
+        <div class="rule"><span class="k">03</span><div>As the runner goes back, SS breaks for 3B and P delivers.</div></div>
+        <div class="rule"><span class="k">!</span><div>1B will likely be uncovered. <b>There's no play at 1B.</b></div></div>
+      </div>
+      <div class="card">
+        <div class="label">WHITE1: no fake</div>
+        <div class="rule"><span class="k">01</span><div>2B <b>never crashes to 2B</b>. Everything starts on the <b>SS's break</b> to 3B.</div></div>
+        <div class="rule"><span class="k">02</span><div>On the break, <b>2B sprints to cover 1B</b>.</div></div>
+        <div class="rule"><span class="k">!</span><div>If there's <b>no play at 3B</b>, P, C, 1B or 3B can <b>get the out at 1B</b>.</div></div>
+      </div>
+    </div>
+    <div class="grid hide" id="keys-2B">
+      <div class="card">
+        <div class="label">Before the pitch: read the hitter</div>
+        <div class="rule"><span class="k">01</span><div><b>Feet.</b> Is he farther up in the box than normal?</div></div>
+        <div class="rule"><span class="k">02</span><div><b>Hands.</b> Are his hands closer to his body than normal?</div></div>
+        <div class="rule"><span class="k">03</span><div><b>Lineup.</b> Where are we in the order? Who's up, and who's on deck?</div></div>
+      </div>
+      <div class="card">
+        <div class="label">RED rules (lead runner on 2B, or 1st &amp; 2nd)</div>
+        <div class="rule"><span class="k">⇄</span><div><b>1B and 3B switch roles</b> from the runner-on-1B setup.</div></div>
+        <div class="rule"><span class="k">→</span><div><b>1B</b> is the primary crasher. He cheats in, closer to the line, and <b>crashes straight at home</b> when the batter squares.</div></div>
+        <div class="rule"><span class="k">→</span><div><b>2B</b> is the primary cover at 1B. If 1B didn't field it and <b>can get back quickly, 1B covers</b>, and 2B stays in a backup spot lined up with the throw.</div></div>
+        <div class="rule"><span class="k">→</span><div><b>P</b> owns the area in front of the mound and toward the <b>3B line</b>.</div></div>
+        <div class="rule"><span class="k">→</span><div><b>3B</b> stays even with the bag. He <b>only crashes</b> if it's bunted hard past the pitcher on the 3B side of the mound.</div></div>
+        <div class="rule"><span class="k">→</span><div><b>SS</b> covers 2B. <b>C</b> fields what he can and is the vocal call. Outfield backups are the same: LF backs up 3B, CF backs up 2B, RF backs up 1B.</div></div>
+        <div class="rule"><span class="k">★</span><div><b>Any time we get the out on the trail runner, look to throw behind the lead runner.</b></div></div>
+      </div>
+      <div class="card">
+        <div class="label">When we go to 3B for the lead runner</div>
+        <div class="rule"><span class="k">01</span><div>Ball bunted <b>hard to the pitcher</b>.</div></div>
+        <div class="rule"><span class="k">02</span><div>Ball bunted <b>hard to the 1B</b>.</div></div>
+        <div class="rule"><span class="k">03</span><div>Ball bunted <b>softly right in front of the catcher</b>.</div></div>
+        <div class="rule"><span class="k">!</span><div>Runners on 1st &amp; 2nd: it's a <b>force</b> at 3B. Runner on 2B only: it's a <b>tag</b>. With 1st &amp; 2nd, <b>1B still plays up and crashes</b>.</div></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function(){
+  const NS = "http://www.w3.org/2000/svg";
+  const PB = (e,c,d)=>{ try{ window.PBTrack && window.PBTrack.log(e,c,d); }catch(_){} };
+  const playName = k => { const S=SITS[k]; return S.kind+" · "+S.call+(S.call==="RED"?(k==="1B"?" (runner on 1B)":" (runner on 2B / 1st & 2nd)"):""); };
+  const curTab = () => { const t=document.querySelector(".tab.on"); return t?t.textContent.trim():"Watch"; };
+  const DEF = ["P","C","1B","2B","SS","3B","LF","CF","RF"];
+  const RUN = ["R1","R2","R3","BR"];
+  const NAMES = {P:"Pitcher",C:"Catcher","1B":"First Base","2B":"Second Base",SS:"Shortstop","3B":"Third Base",LF:"Left Field",CF:"Center Field",RF:"Right Field"};
+
+  // ---------- Positions ----------
+  // Fair-territory check: 3B side fair if x > y-200; 1B side fair if x < 800-y.
+  const PRE_1 = {R2:[300,282],P:[300,392],C:[300,518],"1B":[403,383],"2B":[352,296],SS:[248,296],"3B":[214,378],
+               LF:[160,215],CF:[300,165],RF:[440,215],R1:[396,376],BR:[282,500],ball:[300,390]};
+  // 3B cheats in toward the line, then crashes straight at home (stays fair).
+  const SQUARE_1 = {P:[322,432],C:[300,508],"1B":[404,388],"2B":[374,322],SS:[282,288],"3B":[244,428],
+                  LF:[172,268],CF:[300,200],RF:[452,250],R1:[372,354],BR:[294,494],ball:[300,490]};
+
+  const T1 = ["Pre-pitch read","Batter squares: go","Ball down: field & cover","Get the out at 1B","Throw behind the lead runner"];
+  const T3 = ["Pre-pitch read","Batter squares: go","Ball down: read it","Get the lead runner at 3B"];
+  const T2 = ["Pre-pitch read","Batter squares: go","Ball down: read it","Get the lead runner at 2B"];
+  const SHARED_1 = [
+    "Runner on 1B, bunt in order. 3B cheats in, a little closer to the line. Read the hitter before the pitch: are his feet farther up in the box? Are his hands closer to his body? Where are we in the lineup?",
+    "The batter squares, and that starts our motion. <b>3B crashes straight at home.</b> <b>P</b> breaks toward the front of the mound and the 1B line. <b>1B holds his ground.</b> SS rotates to 2B, 2B heads for his backup spot, CF and LF rotate into backup, and RF heads toward 1B. <b>C fields anything he can, and he's the vocal call on where the ball goes.</b>"
+  ];
+  const BEHIND = {CF:[257,240],R1:[283,297],ball:[300,283]};
+  const LEAD_ON_THE_MOVE = {SS:[300,283],LF:[160,346],C:[300,500],R1:[338,320],BR:[338,462]};
+
+  const BR_1 = {
+    "3B": {group:1, title:"3B fields it", sub:"Soft bunt to the 3B side",
+      p2:{...LEAD_ON_THE_MOVE,P:[230,418],"3B":[258,446],"1B":[410,394],"2B":[452,374],CF:[315,224],RF:[490,360],ball:[262,452]},
+      p3:{P:[200,392],BR:[396,404],R1:[274,306],ball:[410,392]},
+      p4:BEHIND, thrower:"3B",
+      narr:["The bunt goes soft to the 3B side and <b>3B fields it</b>. <b>P rotates over to cover 3B.</b> C calls where the ball goes. 1B is on the bag. 2B lines up behind 1B on the throw, and <b>RF is the extra backup behind him</b>. CF lines up behind 2B with the thrower, and LF backs up 3B.",
+            "3B throws to 1B. <b>Get the sure out on the trail runner first.</b>",
+            "Out secured. The lead runner rounded 2B, so <b>1B throws behind him</b> to SS covering 2B. CF has slid over to line up with the new thrower."]},
+    "P": {group:1, title:"P fields it", sub:"In front of the mound / 1B line",
+      p2:{...LEAD_ON_THE_MOVE,P:[336,452],"3B":[226,412],"1B":[410,394],"2B":[445,361],CF:[287,223],RF:[475,336],ball:[338,458]},
+      p3:{"3B":[200,392],BR:[396,404],R1:[274,306],ball:[410,392]},
+      p4:BEHIND, thrower:"P",
+      narr:["The bunt goes in front of the mound toward the 1B line and <b>P fields it</b>. <b>3B retreats to cover 3B</b>, as he does anytime he doesn't field it. 2B lines up behind 1B on the throw, with RF as the extra backup. CF lines up behind 2B with the thrower.",
+            "P throws to 1B. <b>Take the sure out.</b>",
+            "Out secured. The lead runner rounded 2B, so <b>1B throws behind him</b> to SS covering 2B."]},
+    "1B-P": {group:1, title:"1B fields: P covers", sub:"Hard to 1B's right, past P",
+      p2:{...LEAD_ON_THE_MOVE,"1B":[362,384],P:[384,412],"3B":[226,412],"2B":[452,382],CF:[268,231],RF:[490,374],ball:[358,380]},
+      p3:{P:[410,390],"3B":[200,392],BR:[396,404],R1:[274,306],ball:[410,390]},
+      p4:BEHIND, thrower:"1B",
+      narr:["It's bunted hard to <b>1B's right</b> and gets past the pitcher, so <b>1B has to come off the bag</b> to field it. <b>P races to the 1B bag</b> for the throw or flip. 3B retreats to 3B. Best case, 1B can still step on the bag or tag the runner himself.",
+            "1B flips to P covering. <b>Out at 1B.</b>",
+            "Out secured. <b>P looks to throw behind the lead runner</b> to SS covering 2B."]},
+    "1B-2B": {group:1, title:"1B fields: 2B covers", sub:"P can't get to the bag",
+      p2:{...LEAD_ON_THE_MOVE,"1B":[362,384],P:[350,420],"3B":[226,412],"2B":[400,354],CF:[268,231],RF:[490,374],ball:[358,380]},
+      p3:{"2B":[411,389],P:[358,426],"3B":[200,392],BR:[396,404],R1:[274,306],ball:[411,389]},
+      p4:BEHIND, thrower:"1B",
+      narr:["Same hard bunt to 1B's right, but <b>P can't get to the bag in time</b>. 2B has to recognize it and <b>get to 1B to cover</b>. RF is backing up the play at 1B.",
+            "1B flips to 2B covering. <b>Out at 1B.</b>",
+            "Out secured. <b>2B looks to throw behind the lead runner</b> to SS covering 2B."]},
+
+    "P-hard": {group:2, title:"Hard back to P", sub:"Go to 2B",
+      p2:{SS:[300,283],P:[310,440],"3B":[226,412],"1B":[407,392],"2B":[432,352],CF:[302,222],LF:[160,346],RF:[475,336],C:[300,500],R1:[345,327],BR:[332,468],ball:[310,442]},
+      p3:{"3B":[200,392],R1:[316,298],BR:[366,434],ball:[300,283]},
+      narr:["It's bunted <b>hard right back to the pitcher</b>. C makes the call: <b>we're going to 2B</b> for the lead runner. 3B retreats to 3B. CF lines up behind 2B with P.",
+            "P turns and throws to SS covering 2B. <b>Lead runner is out.</b>"]},
+    "C": {group:2, title:"Right in front of C", sub:"Go to 2B",
+      p2:{SS:[300,283],P:[322,436],"3B":[226,412],"1B":[407,392],"2B":[432,352],CF:[300,222],LF:[160,346],RF:[475,336],C:[300,482],R1:[345,327],BR:[332,468],ball:[300,478]},
+      p3:{"3B":[200,392],R1:[316,298],BR:[366,434],ball:[300,283]},
+      narr:["It's bunted <b>right in front of the catcher</b>. <b>C fields it</b> and he's the call. We're going to 2B. 3B retreats to 3B. CF lines up behind 2B with C.",
+            "C throws to SS covering 2B. <b>Lead runner is out.</b>"]},
+    "3B-hard": {group:2, title:"Hard to crashing 3B", sub:"Go to 2B",
+      p2:{SS:[300,283],P:[322,436],"3B":[246,432],"1B":[407,392],"2B":[432,352],CF:[318,225],LF:[160,346],RF:[475,336],C:[300,500],R1:[345,327],BR:[332,468],ball:[248,434]},
+      p3:{P:[205,398],R1:[316,298],BR:[366,434],ball:[300,283]},
+      narr:["It's bunted <b>very hard at the 3B, who's crashing aggressively</b>. The ball beats the runner, so C calls it: <b>2B</b>. P rotates over to cover 3B. CF lines up behind 2B with 3B.",
+            "3B throws to SS covering 2B. <b>Lead runner is out.</b>"]},
+    "pop": {group:2, title:"Soft pop-up: let it drop", sub:"Lead runner froze: go to 2B",
+      titles:{2:"Pop-up: let it drop"},
+      p2:{SS:[300,283],P:[320,446],"3B":[226,412],"1B":[407,392],"2B":[432,352],CF:[294,222],LF:[160,346],RF:[475,336],C:[300,500],R1:[378,360],BR:[312,486],ball:[318,452]},
+      p3:{"3B":[200,392],R1:[340,322],BR:[340,460],ball:[300,283]},
+      narr:["The bunt is <b>popped up softly</b>. The lead runner has to <b>freeze</b>. Fast runner, slow batter? <b>We let it fall</b> and take the force at 2B. (Slow runner, fast batter? <b>We always catch it.</b>)",
+            "P picks it up and throws to SS covering 2B. <b>Lead runner is forced out.</b>"]}
+  };
+  const titlesFor = k => { const b=BR[k]; let t=(b.T||(b.group===1?T1:b.group===3?T3:T2)).slice(); if(b.group===1&&!b.p4) t=t.slice(0,4); if(b.titles) for(const i in b.titles) t[i]=b.titles[i]; return t; };
+
+  function frames(key){
+    const b = BR[key];
+    const f = [{R3:[190,390],...PRE},{R3:[190,390],...PRE,...SQUARE}];
+    f.push({...f[1],...b.p2}); f.push({...f[2],...b.p3});
+    if(b.p4) f.push({...f[3],...b.p4});
+    if(b.p5) f.push({...f[4],...b.p5});
+    return f;
+  }
+
+  // ---------- Jobs ----------
+  const NAMES2_1 = {"3B":"3B fields it","P":"P fields it","1B-P":"1B fields: P covers","1B-2B":"1B fields: 2B covers","P-hard":"Hard back to P","C":"In front of C","3B-hard":"Hard to crashing 3B","pop":"Pop-up, let it drop"};
+  const JOBS_1 = {
+    P:{base:"Field everything <b>in front of the mound and toward the 1B line</b>.",
+       "3B":"3B fields it → <b>rotate over and cover 3B</b>.",
+       "P":"You field it. <b>Take the sure out at 1B.</b>",
+       "1B-P":"It got past you to 1B's right → <b>race to the 1B bag</b> for the throw or flip. Then look to throw behind the lead runner.",
+       "1B-2B":"If you can't beat the runner to the bag, 2B has to cover. Get out of the lane.",
+       "P-hard":"Hard right back to you → <b>turn and go to 2B</b> for the lead runner.",
+       "C":"C has it. Stay out of his way and let him make the call.",
+       "3B-hard":"3B fields it → <b>rotate over and cover 3B</b>.",
+       "pop":"Fast runner, slow batter: <b>let it drop</b>, then pick it up and go to 2B. Slow runner, fast batter: <b>catch it</b>."},
+    C:{base:"<b>Field anything you can.</b> You're the <b>vocal call</b> on where the ball goes.",
+       "3B":"Call it: <b>1B</b>.", "P":"Call it: <b>1B</b>.", "1B-P":"Call it: <b>1B</b>.", "1B-2B":"Call it: <b>1B</b>.",
+       "P-hard":"Hard back to P: call it, <b>2B</b>.",
+       "C":"Right in front of you → <b>field it and go to 2B</b>.",
+       "3B-hard":"Hard at the crashing 3B: call it, <b>2B</b>.",
+       "pop":"Read the runners. Let it drop if the lead runner froze and the batter is slow, then call <b>2B</b>."},
+    "1B":{base:"<b>Hold your ground.</b> Only come off the bag if it's bunted hard to your right and gets past the pitcher.",
+       "3B":"Get on the bag and receive the throw. Once you have the out, <b>look to throw behind the lead runner</b>.",
+       "P":"Get on the bag and receive the throw. Once you have the out, <b>look to throw behind the lead runner</b>.",
+       "1B-P":"It's hard to your right → <b>come off the bag and field it</b>. If you can, step on the bag or tag the runner yourself. If not, flip to P covering.",
+       "1B-2B":"It's hard to your right → <b>come off the bag and field it</b>. If you can, step on the bag or tag the runner yourself. If not, flip to 2B covering.",
+       "P-hard":"Stay home on the bag.", "C":"Stay home on the bag.", "3B-hard":"Stay home on the bag.", "pop":"Stay home on the bag."},
+    "2B":{base:"Rotate to a <b>backup spot at the edge of the infield dirt</b>, lined up with wherever the throw is coming from.",
+       "3B":"Line up behind 1B on the throw from 3B.",
+       "P":"Line up behind 1B on the throw from P.",
+       "1B-P":"Back up the flip to P at 1B. <b>Watch whether P is going to make it.</b>",
+       "1B-2B":"P isn't going to make it. <b>Recognize it and get to the 1B bag to cover.</b> Then look to throw behind the lead runner.",
+       "P-hard":"Hold your backup lane at the edge of the dirt.", "C":"Hold your backup lane at the edge of the dirt.",
+       "3B-hard":"Hold your backup lane at the edge of the dirt.", "pop":"Hold your backup lane at the edge of the dirt."},
+    SS:{base:"<b>Rotate to the 2B bag.</b>",
+       "3B":"Cover 2B and be ready for the throw behind the lead runner.",
+       "P":"Cover 2B and be ready for the throw behind the lead runner.",
+       "1B-P":"Cover 2B and be ready for the throw behind the lead runner.",
+       "1B-2B":"Cover 2B and be ready for the throw behind the lead runner.",
+       "P-hard":"<b>Take the throw at 2B</b> for the force on the lead runner.",
+       "C":"<b>Take the throw at 2B</b> for the force on the lead runner.",
+       "3B-hard":"<b>Take the throw at 2B</b> for the force on the lead runner.",
+       "pop":"<b>Take the throw at 2B</b> for the force on the lead runner."},
+    "3B":{base:"<b>You're the primary crasher.</b> Cheat in, closer to the line. When the batter squares, <b>crash straight at home</b>. <b>If you don't field it, retreat to 3B.</b>",
+       "3B":"You field it. <b>Get the sure out at 1B.</b>",
+       "P":"P fields it → <b>retreat back and cover 3B</b>.",
+       "1B-P":"You didn't field it → <b>retreat back and cover 3B</b>.",
+       "1B-2B":"You didn't field it → <b>retreat back and cover 3B</b>.",
+       "P-hard":"You didn't field it → <b>retreat back and cover 3B</b>.",
+       "C":"You didn't field it → <b>retreat back and cover 3B</b>.",
+       "3B-hard":"It's hard at you while you're crashing → <b>field it and go to 2B</b>.",
+       "pop":"You didn't field it → <b>retreat back and cover 3B</b>."},
+    LF:{base:"<b>Rotate around toward 3B</b> into a backup position."},
+    CF:{base:"Back up <b>any throw to 2B</b>, lined up with the thrower.",
+       "3B":"Line up behind 2B with the thrower. When 1B throws behind the runner, slide over to line up with 1B.",
+       "P":"Line up behind 2B with the thrower. When 1B throws behind the runner, slide over to line up with 1B.",
+       "P-hard":"Line up behind 2B with P throwing.", "C":"Line up behind 2B with C throwing.",
+       "3B-hard":"Line up behind 2B with 3B throwing.", "pop":"Line up behind 2B with P throwing."},
+    RF:{base:"<b>Extra backup on any play at 1B.</b> Get behind the bag, deeper than 2B, lined up with the throw."}
+  };
+
+
+  // ================= Lead runner on 2B (and 1st & 2nd) =================
+  const PRE_2 = {P:[300,392],C:[300,518],"1B":[388,404],"2B":[360,308],SS:[266,292],"3B":[204,384],LF:[160,215],CF:[300,165],RF:[440,215],R1:[396,376],R2:[282,298],BR:[282,500],ball:[300,390]};
+  const SQUARE_2 = {P:[282,432],C:[300,508],"1B":[357,438],"2B":[392,350],SS:[294,286],"3B":[204,386],LF:[172,268],CF:[300,200],RF:[452,250],R1:[372,354],R2:[262,318],BR:[294,494],ball:[300,490]};
+  const MOVE_2 = {SS:[300,283],LF:[160,346],C:[300,500],R2:[234,346],R1:[338,320],BR:[326,474],CF:[300,215]};
+  const BEHIND_2 = {LF:[146,390],R2:[205,400],ball:[204,386]};
+  const SHARED_2 = [
+    "Lead runner on 2B, bunt in order. <b>1B</b> cheats in, a little closer to the line. <b>3B</b> stays even with the bag. Read the hitter before the pitch: are his feet farther up in the box? Are his hands closer to his body? Where are we in the lineup?",
+    "The batter squares, and that starts our motion. <b>1B crashes straight at home.</b> <b>P</b> breaks toward the front of the mound and the 3B line. <b>3B stays at the bag.</b> 2B breaks to cover 1B, SS covers 2B, LF rotates toward 3B, CF backs up 2B, and RF heads toward 1B. <b>C fields anything he can and makes the call.</b>"
+  ];
+  const BR_2 = {
+    "1B": {group:1, title:"1B fields it", sub:"Bunt to the 1B side",
+      p2:{...MOVE_2,"1B":[346,450],P:[290,442],"2B":[410,389],"3B":[204,386],RF:[470,330],ball:[342,454]},
+      p3:{BR:[396,404],R2:[214,414],R1:[297,287],ball:[410,389]},
+      p4:BEHIND_2,
+      narr:["The bunt goes to the 1B side and <b>1B fields it</b>. <b>2B covers 1B.</b> C calls where the ball goes. 3B stays at the bag and SS covers 2B. RF backs up the play at 1B, and LF rotates to back up 3B.",
+            "1B throws to 2B covering 1B. <b>Get the sure out on the trail runner first.</b>",
+            "Out secured. The lead runner rounded 3B, so <b>2B throws behind him</b> to 3B at the bag. LF is lined up behind 3B."]},
+    "P-2B": {group:1, title:"P fields: 2B covers", sub:"1B can't get back",
+      p2:{...MOVE_2,P:[272,446],"1B":[350,446],"2B":[410,389],"3B":[204,386],RF:[488,357],ball:[268,450]},
+      p3:{BR:[396,404],R2:[214,414],R1:[297,287],ball:[410,389]},
+      p4:BEHIND_2,
+      narr:["The bunt goes in front of the mound toward the 3B line and <b>P fields it</b>. 1B crashed and can't get back, so <b>2B covers 1B</b>. 3B stays at the bag.",
+            "P throws to 2B covering 1B. <b>Take the sure out.</b>",
+            "Out secured. The lead runner rounded 3B, so <b>2B throws behind him</b> to 3B at the bag."]},
+    "P-1B": {group:1, title:"P fields: 1B gets back", sub:"2B backs up",
+      p2:{...MOVE_2,P:[272,446],"1B":[408,392],"2B":[450,372],"3B":[204,386],RF:[490,358],ball:[268,450]},
+      p3:{BR:[394,406],R2:[214,414],R1:[297,287],ball:[408,392]},
+      p4:BEHIND_2,
+      narr:["<b>P fields it</b> toward the 3B line. 1B isn't fielding it and <b>can get back to the bag quickly, so he covers 1B</b>. 2B stays in his backup spot at the edge of the dirt, lined up with the throw. RF is the extra backup.",
+            "P throws to 1B. <b>Take the sure out.</b>",
+            "Out secured. The lead runner rounded 3B, so <b>1B throws behind him</b> to 3B at the bag."]},
+    "3B-crash": {group:1, title:"Hard past P: 3B crashes", sub:"3B side of the mound",
+      p2:{...MOVE_2,"3B":[244,406],P:[238,430],LF:[180,334],"1B":[350,446],"2B":[410,389],RF:[488,350],ball:[242,410]},
+      p3:{P:[208,394],LF:[184,370],BR:[396,404],R2:[216,368],R1:[297,287],ball:[410,389]},
+      narr:["It's bunted <b>hard past the pitcher on the 3B side of the mound</b>, so <b>3B crashes</b> and fields it. <b>P and LF both rotate to 3B</b> so the bag isn't left empty. 2B covers 1B. C makes the call.",
+            "3B throws to 2B covering 1B. <b>Out at 1B.</b>"]}
+  };
+  Object.assign(BR_2, {
+    "P-hard3": {group:3, title:"Hard to P", sub:"Go to 3B",
+      p2:{...MOVE_2,P:[288,442],"1B":[352,440],"2B":[410,389],"3B":[204,386],LF:[162,358],RF:[476,340],ball:[288,446]},
+      p3:{R2:[220,366],BR:[374,426],R1:[297,287],ball:[206,386]},
+      narr:["It's bunted <b>hard to the pitcher</b>. C makes the call: <b>we're going to 3B</b> for the lead runner. 3B is at the bag. LF lines up behind 3B with the throw. 2B covers 1B.",
+            "P throws to 3B. <b>Lead runner is out</b>: a force with runners on 1st and 2nd, a tag with only a runner on 2B."]},
+    "1B-hard3": {group:3, title:"Hard to 1B", sub:"Go to 3B",
+      p2:{...MOVE_2,"1B":[350,446],P:[288,440],"2B":[410,389],"3B":[204,386],LF:[158,367],RF:[476,340],ball:[348,450]},
+      p3:{R2:[220,366],BR:[374,426],R1:[297,287],ball:[206,386]},
+      narr:["It's bunted <b>hard to the crashing 1B</b>. C makes the call: <b>3B</b>. 3B is at the bag. LF lines up behind 3B with the throw from 1B. 2B covers 1B.",
+            "1B throws across to 3B. <b>Lead runner is out.</b>"]},
+    "C-soft3": {group:3, title:"Soft in front of C", sub:"Go to 3B",
+      p2:{...MOVE_2,C:[300,482],P:[288,440],"1B":[352,440],"2B":[410,389],"3B":[204,386],LF:[168,355],RF:[476,340],ball:[300,478]},
+      p3:{R2:[220,366],BR:[374,426],R1:[297,287],ball:[206,386]},
+      narr:["It's bunted <b>softly right in front of the catcher</b>. <b>C fields it</b> and makes the call: <b>3B</b>. LF lines up behind 3B with the throw. 2B covers 1B.",
+            "C throws to 3B. <b>Lead runner is out.</b>"]}
+  });
+  const NAMES2_2 = {"P-hard3":"Hard to P","1B-hard3":"Hard to 1B","C-soft3":"Soft in front of C","1B":"1B fields it","P-2B":"P fields, 2B covers","P-1B":"P fields, 1B gets back","3B-crash":"Hard past P, 3B side"};
+  const JOBS_2 = {
+    P:{base:"Field everything <b>in front of the mound and toward the 3B line</b>.",
+       "1B":"1B has it. Stay out of his way.",
+       "P-2B":"You field it. <b>Take the sure out at 1B</b>. 2B is covering.",
+       "P-1B":"You field it. 1B got back, so <b>throw to 1B</b>.",
+       "3B-crash":"It got past you on the 3B side, and 3B crashes to take it. <b>Rotate over to 3B</b> with LF so the bag is covered.",
+       "P-hard3":"Hard to you → <b>turn and go to 3B</b> for the lead runner.",
+       "1B-hard3":"1B has it. Get out of the throwing lane to 3B.",
+       "C-soft3":"C has it. Get out of the throwing lane to 3B."},
+    C:{base:"<b>Field anything you can.</b> You're the <b>vocal call</b> on where the ball goes.",
+       "1B":"Call it: <b>1B</b>.", "P-2B":"Call it: <b>1B</b>.", "P-1B":"Call it: <b>1B</b>.", "3B-crash":"Call it: <b>1B</b>.",
+       "P-hard3":"Hard to P: call it, <b>3B</b>.", "1B-hard3":"Hard to 1B: call it, <b>3B</b>.",
+       "C-soft3":"Soft right in front of you → <b>field it and go to 3B</b>."},
+    "1B":{base:"<b>You're the primary crasher.</b> Cheat in, closer to the line. When the batter squares, <b>crash straight at home</b>. If you don't field it and can get back quickly, <b>cover 1B</b>.",
+       "1B":"You field it. <b>Throw to 2B covering 1B.</b>",
+       "P-2B":"You can't get back in time, so 2B covers. Stay out of the lane.",
+       "P-1B":"You can get back quickly → <b>cover 1B</b> and take the throw. Then look to throw behind the lead runner.",
+       "3B-crash":"You're too far in to get back, so 2B covers. Stay out of the lane.",
+       "P-hard3":"Stay out of P's throwing lane. 2B has 1B.",
+       "1B-hard3":"Hard to you while you're crashing → <b>field it and go to 3B</b>.",
+       "C-soft3":"Stay out of C's throwing lane. 2B has 1B."},
+    "2B":{base:"<b>You're the primary cover at 1B.</b> If 1B can get back to the bag, stay in a backup spot at the edge of the dirt, lined up with the throw.",
+       "1B":"Cover 1B and take the throw. Then <b>look to throw behind the lead runner</b> at 3B.",
+       "P-2B":"Cover 1B and take the throw. Then <b>look to throw behind the lead runner</b> at 3B.",
+       "P-1B":"1B got back → <b>back up</b> at the edge of the dirt, lined up with the throw.",
+       "3B-crash":"Cover 1B and take the throw.",
+       "P-hard3":"Cover 1B in case the ball comes there.", "1B-hard3":"Cover 1B in case the ball comes there.", "C-soft3":"Cover 1B in case the ball comes there."},
+    SS:{base:"<b>Cover the 2B bag.</b>"},
+    "3B":{base:"<b>Stay even with the bag.</b> Only crash if it's bunted <b>hard past the pitcher on the 3B side of the mound</b>.",
+       "1B":"Stay at the bag and be ready for the throw behind the lead runner.",
+       "P-2B":"Stay at the bag and be ready for the throw behind the lead runner.",
+       "P-1B":"Stay at the bag and be ready for the throw behind the lead runner.",
+       "3B-crash":"It's hard past the pitcher on your side → <b>crash, field it, and get the out at 1B</b>. P and LF rotate to cover your bag.",
+       "P-hard3":"<b>Stay at the bag and take the throw</b>. It's a force with 1st and 2nd, a tag with only a runner on 2B.",
+       "1B-hard3":"<b>Stay at the bag and take the throw</b>. It's a force with 1st and 2nd, a tag with only a runner on 2B.",
+       "C-soft3":"<b>Stay at the bag and take the throw</b>. It's a force with 1st and 2nd, a tag with only a runner on 2B."},
+    LF:{base:"<b>Rotate around toward 3B</b> into a backup position. Line up behind 3B on a throw behind the lead runner.",
+       "3B-crash":"3B crashed off the bag → <b>rotate to 3B</b> along with P so the bag is covered.",
+       "P-hard3":"<b>Back up the throw to 3B</b>, lined up with P.", "1B-hard3":"<b>Back up the throw to 3B</b>, lined up with 1B.", "C-soft3":"<b>Back up the throw to 3B</b>, lined up with C."},
+    CF:{base:"Back up <b>any throw to 2B</b>, lined up with the thrower."},
+    RF:{base:"<b>Extra backup on any play at 1B.</b> Get behind the bag, lined up with the throw."}
+  };
+  const SITS = {
+    "1B":{PRE:PRE_1,SQUARE:SQUARE_1,BR:BR_1,JOBS:JOBS_1,NAMES2:NAMES2_1,SHARED:SHARED_1,label:"lead runner on 1B",
+          sub:"RED is our base bunt defense. Where the lead runner is decides how we move."},
+    "2B":{PRE:PRE_2,SQUARE:SQUARE_2,BR:BR_2,JOBS:JOBS_2,NAMES2:NAMES2_2,SHARED:SHARED_2,label:"lead runner on 2B (or 1st & 2nd)",
+          sub:"RED is our base bunt defense. Where the lead runner is decides how we move. Lead runner on 2B, or 1st &amp; 2nd: 1B and 3B switch roles, so 1B crashes and 2B covers 1B."}
+  };
+
+  // ================= WHITE (wheel) — runners on 1st & 2nd only =================
+  const PRE_W = {P:[300,392],C:[300,518],"1B":[388,404],"2B":[352,300],SS:[262,294],"3B":[210,382],LF:[160,215],CF:[300,165],RF:[440,215],R1:[396,376],R2:[282,298],BR:[282,500],ball:[300,390]};
+  const SELL_W2 = {"2B":[312,281],R2:[291,291]};
+  const CRASH_W2 = {SS:[232,336],"1B":[357,438],"3B":[244,432],P:[300,430],"2B":[308,283],R2:[280,300],R1:[380,360],LF:[172,300],CF:[300,215],RF:[440,262],C:[300,508],BR:[294,494],ball:[300,490]};
+  const CRASH_W1 = {SS:[232,336],"1B":[357,438],"3B":[244,432],P:[300,430],"2B":[392,350],R2:[268,310],R1:[380,360],LF:[172,300],CF:[300,215],RF:[440,262],C:[300,508],BR:[294,494],ball:[300,490]};
+  const FIELD_COMMON = {SS:[206,388],R2:[240,340],R1:[340,322],BR:[326,474],RF:[455,320]};
+  const FIELDERS = {
+    P:   {pos:{P:[300,448]},  ball:[300,452], lf:[160,358], label:"P fields it", sub:"In front of the mound"},
+    "1B":{pos:{"1B":[348,448]},ball:[346,452], lf:[155,367], label:"1B fields it", sub:"1B side"},
+    "3B":{pos:{"3B":[250,448]},ball:[252,452], lf:[174,343], label:"3B fields it", sub:"3B side"},
+    C:   {pos:{C:[300,484]},  ball:[300,480], lf:[167,349], label:"C fields it", sub:"Right in front of the plate"}
+  };
+  const T_W2 = ["Pre-pitch: set it up","2B crashes to 2B: sell the pickoff","SS breaks, P delivers: crash","Ball down: field it","Throw to 3B"];
+  const T_W1 = ["Pre-pitch read","SS breaks, P delivers: crash","Ball down: field it","Throw to 3B"];
+  const W2_CRASH_NARR = "As the runner goes back, <b>SS breaks for 3B</b>, and <b>P delivers on his break</b>. <b>1B, 3B and P all crash hard.</b> LF rotates hard to back up 3B, CF backs up 2B, and RF rotates down toward 1B.";
+  function whiteBranches(v){
+    const out={};
+    for(const f in FIELDERS){
+      const F_=FIELDERS[f];
+      const field = {...FIELD_COMMON, ...F_.pos, LF:F_.lf, ball:F_.ball, ...(v===1?{"2B":[410,389]}:{})};
+      const thr = {R2:[224,362], BR:[374,426], ball:[208,388]};
+      const fieldTxt = `<b>${F_.label}</b>. <b>Whoever fields it throws to 3B.</b> SS is covering 3B, and LF lines up behind him with the throw.` + (v===2?" 1B is likely uncovered. There's no play there.":" 2B is on 1B in case there's no play at 3B.");
+      const thrTxt = `${f==="C"?"C comes up throwing":f+" throws"} to SS covering 3B. <b>Lead runner is out.</b>`;
+      out[f] = v===2
+        ? {group:4, T:T_W2, title:F_.label, sub:F_.sub, p2:CRASH_W2, p3:field, p4:thr, narr:[W2_CRASH_NARR, fieldTxt, thrTxt]}
+        : {group:4, T:T_W1, title:F_.label, sub:F_.sub, p2:field, p3:thr, narr:[fieldTxt, thrTxt]};
+    }
+    if(v===1){
+      out["no3"] = {group:5, T:["Pre-pitch read","SS breaks, P delivers: crash","Ball down: no play at 3B","Get the out at 1B"],
+        title:"No play at 3B", sub:"P fields it: go to 1B",
+        p2:{...FIELD_COMMON, P:[300,448], LF:[160,358], "2B":[410,389], R2:[226,360], ball:[300,452]},
+        p3:{R2:[214,374], BR:[396,404], ball:[410,389]},
+        narr:["P fields it, but <b>there's no play at 3B</b>. 2B has sprinted over to cover 1B, so we take the out there.",
+              "P throws to 2B covering 1B. <b>Out at 1B.</b>"]};
+    }
+    return out;
+  }
+  const NAMES2_W = {P:"P fields it","1B":"1B fields it","3B":"3B fields it",C:"C fields it",no3:"No play at 3B"};
+  const toThird = who => ({P:"Crash hard. Get out of the throwing lane to 3B.","1B":"Crash hard. Get out of the throwing lane to 3B.","3B":"Crash hard. Get out of the throwing lane to 3B.",C:"Call it: <b>3B</b>."})[who];
+  function whiteJobs(v){
+    const J = {
+      P:{base:(v===2?"Pick off to 2B once or twice to set it up. ":"")+"<b>Deliver on the SS's break</b> to 3B, then <b>crash hard</b>.",
+         P:"You field it → <b>throw to 3B</b>.", "1B":toThird("P"), "3B":toThird("P"), C:toThird("P")},
+      C:{base:"Field anything you can and <b>come up throwing to 3B</b>. You're the vocal call.",
+         C:"You field it → <b>come up throwing to 3B</b>.", P:"Call it: <b>3B</b>.", "1B":"Call it: <b>3B</b>.", "3B":"Call it: <b>3B</b>."},
+      "1B":{base:"<b>Crash hard.</b>"+(v===1?" If there's no play at 3B, 2B is covering 1B.":" The bag will likely be uncovered."),
+         "1B":"You field it → <b>throw to 3B</b>.", P:toThird("1B"), "3B":toThird("1B"), C:toThird("1B")},
+      "3B":{base:"<b>Crash hard.</b> SS is covering your bag.",
+         "3B":"You field it → <b>throw to SS covering 3B</b>.", P:toThird("3B"), "1B":toThird("3B"), C:toThird("3B")},
+      "2B":{base: v===2
+          ? "<b>Sell the pickoff.</b> Right before the SS breaks, <b>crash to the 2B bag</b> like we're picking one more time. Then stay at 2B."
+          : "No fake. <b>On the SS's break, sprint to cover 1B.</b>"},
+      SS:{base: v===2
+          ? "Let 2B sell the pickoff and the runner react back. Then <b>break for 3B</b>. Your break is the pitcher's trigger. Cover 3B and take the throw."
+          : "Everything starts on <b>your break to 3B</b>. It's the pitcher's trigger. Cover 3B and take the throw."},
+      LF:{base:"<b>Rotate hard to back up any throw to 3B</b>, lined up with the thrower."},
+      CF:{base:"<b>Back up anything to 2B.</b>"},
+      RF:{base:"<b>Rotate down toward 1B.</b>"+(v===2?" The bag will likely be uncovered, and there's no play there.":" 2B is covering the bag.")}
+    };
+    if(v===1){
+      J["2B"].no3="No play at 3B → <b>take the throw at 1B</b>.";
+      for(const f of ["P","1B","3B","C"]) J["2B"][f]="Cover 1B in case there's no play at 3B.";
+      J.P.no3="No play at 3B → <b>throw to 1B</b>. 2B is covering."; J.C.no3="Call it: <b>1B</b>.";
+      J["1B"].no3="Get out of the lane. 2B has the bag."; J["3B"].no3="Get out of the lane.";
+    }
+    return J;
+  }
+  const BR_W1 = whiteBranches(1), BR_W2 = whiteBranches(2);
+  SITS.W1 = {PRE:PRE_W, SQUARE:CRASH_W1, BR:BR_W1, JOBS:whiteJobs(1), NAMES2:NAMES2_W, label:"runners on 1st & 2nd", call:"WHITE1",
+    SHARED:["Runners on 1st &amp; 2nd. <b>WHITE1</b> is our wheel without the fake. The goal is the lead runner at 3B, but <b>it's not a complete sell-out</b>: 2B will cover 1B, so we still have a play there if we need it. Everything starts on the SS's break. Read the hitter: feet up in the box, hands closer to the body, lineup spot.",
+            "<b>SS breaks for 3B</b>, and <b>P delivers on his break</b>. <b>2B sprints to cover 1B.</b> 1B, 3B and P crash hard. LF rotates hard to back up 3B, CF backs up 2B, and RF rotates down toward 1B."],
+    sub:"WHITE is our wheel play. The goal is the lead runner at 3B. <b>WHITE1 is not a complete sell-out</b>: 2B covers 1B, so we can take the out at 1B if we need to."};
+  SITS.W2 = {PRE:PRE_W, SQUARE:SELL_W2, BR:BR_W2, JOBS:whiteJobs(2), NAMES2:NAMES2_W, label:"runners on 1st & 2nd", call:"WHITE2",
+    SHARED:["Runners on 1st &amp; 2nd. <b>WHITE2</b> is our wheel play and an <b>absolute sell-out</b> to get the lead runner at 3B. Nobody covers 1B. <b>Pick off to 2B once or twice first</b> to set it up. Read the hitter: feet up in the box, hands closer to the body, lineup spot.",
+            "<b>This is the key to the play.</b> Right before the SS breaks, <b>2B crashes to the 2B bag</b> like we're picking one more time. The lead runner reacts back to the bag."],
+    sub:"WHITE is our wheel play. The goal is the lead runner at 3B. <b>WHITE2 is an absolute sell-out</b>: nobody covers 1B."};
+  SITS.W1.big = "the goal is the lead runner at 3B, but this isn't a complete sell-out. 2B covers 1B, so we can take the out there if we need to.";
+  SITS.W2.big = "absolute sell-out. Nobody is covering 1B, so whoever fields it throws to 3B.";
+  SITS["1B"].call = "RED"; SITS["2B"].call = "RED";
+
+  // ================= GRAY — pickoff off bunt coverage, runner on 3B =================
+  const PRE_G = {P:[300,392],C:[300,518],"1B":[400,362],"2B":[352,296],SS:[248,296],"3B":[248,412],LF:[160,215],CF:[300,165],RF:[440,215],
+                 R1:[396,376],R2:[282,298],R3:[206,410],BR:[282,500],ball:[300,390]};
+  const DELIVER_G = {"3B":[262,452],SS:[226,342],"1B":[372,420],"2B":[384,340],LF:[166,300],CF:[300,198],RF:[432,242],R3:[216,422],C:[310,514],ball:[306,440]};
+  const BR_G = {
+    "pick3": {group:6, T:["Pre-pitch: set it up","P delivers: 3B crashes, SS rotates","Pitchout","Back-pick to 3B"],
+      title:"Back-pick at 3B", sub:"Pitchout, C throws to SS covering 3B",
+      p2:{"3B":[280,476],SS:[204,386],"1B":[352,444],"2B":[410,389],LF:[162,348],CF:[300,232],RF:[420,272],R3:[224,434],C:[322,512],ball:[322,508]},
+      p3:{R3:[216,416],ball:[206,386]},
+      narr:["P throws a <b>pitchout</b>. C receives it, and the runner has come down the line with our 3B. SS is at the bag.",
+            "<b>C back-picks to SS covering 3B.</b> LF is in position behind the bag to back up the throw."]}
+  };
+  const TBD_G = '<span class="tbd">COACH TO FILL IN</span> Not in the GRAY notes yet.';
+  SITS.G = {PRE:PRE_G, SQUARE:DELIVER_G, BR:BR_G, NAMES2:{pick3:"Back-pick at 3B"}, call:"GRAY", kind:"Pickoff", label:"runner on 3B",
+    big:"we're selling the squeeze coverage to back-pick the runner at 3B.",
+    sub:"A pickoff that works off our bunt coverage. Runner on 3B, and we think they might squeeze him home.",
+    SHARED:["Runner on 3B, and we think they might <b>squeeze</b>. <b>3B starts up on the grass</b> to encourage the runner to come down the line with him.",
+            "As P starts his delivery, <b>3B crashes to home</b> and <b>SS rotates hard to cover 3B</b>. 1B crashes and 2B rotates over to 1B, so it looks like our bunt coverage. LF gets into position to back up 3B. <b>CF and RF move in partway</b> in case the batter flares one."],
+    JOBS:{
+      P:{base:"Throw a <b>pitchout</b> to the catcher."},
+      C:{base:"Receive the pitchout and <b>back-pick the runner at 3B</b>."},
+      "3B":{base:"Start <b>up on the grass</b> to encourage the runner to come down the line with you. As P starts his delivery, <b>crash to home plate</b>."},
+      SS:{base:"As P starts his delivery, <b>rotate hard to cover the 3B bag</b> and take the back-pick."},
+      "1B":{base:"<b>Crash</b>, the same as our bunt coverage."},
+      "2B":{base:"<b>Rotate over to cover 1B.</b>"},
+      LF:{base:"Get into position to <b>back up any throw to the 3B bag</b>."},
+      CF:{base:"<b>Move in toward the infield, but not all the way.</b> It's a pitchout, so the batter shouldn't make contact, but he could flare one out there."},
+      RF:{base:"<b>Move in toward the infield, but not all the way.</b> It's a pitchout, so the batter shouldn't make contact, but he could flare one out there."}
+    }};
+
+  // ================= HERLEY — pickoff off bunt coverage, runners on 1st & 2nd =================
+  const PRE_H = {P:[300,392],C:[300,518],"1B":[368,424],"2B":[376,322],SS:[254,284],"3B":[204,384],LF:[160,215],CF:[300,165],RF:[440,215],
+                 R1:[388,368],R2:[285,298],R3:[190,390],BR:[282,500],ball:[300,390]};
+  const PITCHOUT_H = {"1B":[356,440],"2B":[400,370],SS:[264,280],R1:[376,358],LF:[166,300],CF:[300,205],RF:[446,270],C:[314,514],ball:[312,470]};
+  const BR_H = {
+    "pick1": {group:7, T:["Pre-pitch: 1B creeps up","Pitchout: 2B crashes to 1B","C receives","Back-pick to 1B"],
+      title:"Back-pick at 1B", sub:"Pitchout, C throws to 2B covering 1B",
+      p2:{"2B":[410,389],RF:[452,333],CF:[300,234],LF:[160,346],R1:[370,352],C:[320,512],ball:[320,508]},
+      p3:{R1:[384,366],ball:[410,389]},
+      narr:["C receives the pitchout. <b>2B is on the 1B bag</b>, and the runner has gotten off with our 1B. RF is lined up behind 1B with the catcher's throw.",
+            "<b>C back-picks to 2B covering 1B.</b> RF backs up the throw."]}
+  };
+  SITS.H = {PRE:PRE_H, SQUARE:PITCHOUT_H, BR:BR_H, NAMES2:{pick1:"Back-pick at 1B"}, call:"HERLEY", kind:"Pickoff", label:"runners on 1st & 2nd",
+    big:"we're selling the bunt coverage to back-pick the runner at 1B.",
+    sub:"A pickoff that works off our bunt coverage. Runners on 1st &amp; 2nd, and we're expecting a bunt.",
+    SHARED:["Runners on 1st &amp; 2nd, and we're expecting a bunt. <b>1B creeps up aggressively</b> before the pitch. 2B is already creeping like he's rotating over to cover 1B. The runner at 1B gets off the bag with our 1B.",
+            "P throws a <b>pitchout</b>. <b>2B crashes hard to the 1B bag.</b> 3B holds his ground at 3B and SS stays near 2B. RF moves to back up 1B, CF comes in toward shallow CF, and LF moves to back up 3B."],
+    JOBS:{
+      P:{base:"Throw a <b>pitchout</b> to the catcher."},
+      C:{base:"Receive the pitchout and <b>back-pick the runner at 1B</b>."},
+      "1B":{base:"<b>Creep up aggressively</b> before the pitch. That gets the runner off the bag with you."},
+      "2B":{base:"You're already creeping like you're rotating over to cover 1B. On the pitchout, <b>crash hard to the 1B bag</b> and take the back-pick."},
+      "3B":{base:"<b>Hold your ground</b> at 3B."},
+      SS:{base:"Stay in the <b>vicinity of 2B</b>."},
+      LF:{base:"<b>Back up any throw to 3B.</b>"},
+      CF:{base:"Move in toward <b>shallow CF</b>."},
+      RF:{base:"Move into a <b>backup position at 1B</b>, lined up with the catcher's throw."}
+    }};
+  ["1B","2B","W1","W2"].forEach(k=>SITS[k].kind="Bunt Defense");
+  // ================= CUTOFFS =================
+  const PRE_C = {P:[300,392],C:[300,518],"1B":[400,362],"2B":[352,296],SS:[248,296],"3B":[200,372],LF:[160,215],CF:[300,165],RF:[440,215],
+                 R1:[404,384],R2:[290,292],R3:[190,390],BR:[282,500],ball:[300,390]};
+  const CONTACT_C = {BR:[300,488],ball:[300,486]};
+  const HIT = {LF:[185,250], CF:[300,215], RF:[415,250]};
+  const TC0 = ["Pre-pitch","Contact: routine base hit","Everyone rotates","Hit the cutoff"];
+  const TC1 = ["Pre-pitch","Contact: routine base hit","Everyone rotates","Hit the cutoff","Cutoff to 3B"];
+  const TC2 = ["Pre-pitch","Contact: routine base hit","Everyone rotates","Throw home through the cutoff"];
+  const OFF = {LF:"LF fields it", CF:"CF fields it", RF:"RF fields it"};
+
+  // --- Nobody on
+  const C0_ROT = {"1B":[422,398],"2B":[304,286],"3B":[196,386],P:[150,420],C:[370,452],BR:[390,368]};
+  const BR_C0 = {
+    LF:{group:8,T:TC0,title:"Hit to LF",sub:"SS cutoff to 2B",
+      p2:{...C0_ROT,LF:[185,252],SS:[254,268],CF:[170,226],RF:[442,314],ball:[185,250]},
+      p3:{ball:[254,268]},
+      narr:["<b>LF fields it.</b> SS goes out for the cutoff, lined up with 2B. 2B and 3B cover their bags. <b>CF backs up LF</b>, and <b>RF goes to shallow RF</b> to back up an overthrow to 2B. P rotates toward 3B in foul territory, and C runs halfway down the 1B line.",
+            "LF hits the cutoff. 1B watches the runner touch the bag and covers it if he rounds too far."]},
+    CF:{group:8,T:TC0,title:"Hit to CF",sub:"SS cutoff to 2B",
+      p2:{...C0_ROT,CF:[300,217],SS:[300,244],LF:[274,192],RF:[326,192],ball:[300,215]},
+      p3:{ball:[300,244]},
+      narr:["<b>CF fields it.</b> SS goes out for the cutoff. <b>LF and RF both work into backup spots</b> behind CF. P rotates toward 3B in foul territory, and C runs halfway down the 1B line.",
+            "CF hits the cutoff. 1B watches the runner touch the bag."]},
+    RF:{group:8,T:TC0,title:"Hit to RF",sub:"2B cutoff, SS covers 2B",
+      p2:{...C0_ROT,RF:[415,252],"2B":[346,268],SS:[296,284],CF:[430,222],LF:[158,314],ball:[415,250]},
+      p3:{ball:[346,268]},
+      narr:["<b>RF fields it.</b> <b>2B goes out for the cutoff</b>, lined up with the bag, and <b>SS covers 2B</b>. <b>CF backs up RF</b>, and <b>LF goes to shallow LF</b> to back up an overthrow from RF to 2B. P rotates toward 3B in foul territory, and C runs halfway down the 1B line.",
+            "RF hits the cutoff. 1B watches the runner touch the bag and covers it if he rounds too far."]}
+  };
+  const JOBS_C0 = {
+    "1B":{base:"<b>Hover near the 1B bag</b> without getting in the runner's way. As he rounds, <b>make sure he touches the bag</b>, and cover it if he rounds too far."},
+    "2B":{base:"Hit to LF or CF: <b>cover 2B</b>. Hit to RF: <b>you take the cutoff</b>.", LF:"<b>Cover 2B.</b>", CF:"<b>Cover 2B.</b>", RF:"<b>Go out and take the cutoff</b>, lined up between RF and 2B."},
+    "3B":{base:"<b>Cover 3B.</b>"},
+    SS:{base:"Hit to LF or CF: <b>you take the cutoff</b>, lined up between the outfielder and 2B. Hit to RF: <b>cover 2B</b>.", LF:"<b>Take the cutoff</b>, lined up between LF and 2B.", CF:"<b>Take the cutoff</b>, lined up between CF and 2B.", RF:"<b>Cover 2B.</b> 2B has the cutoff."},
+    P:{base:"<b>Rotate to back up toward 3B</b>, in foul territory."},
+    C:{base:"Get <b>at least halfway down the 1B line</b> to back up any throw made behind the runner at 1B."},
+    LF:{base:"Field it if it's yours. If not, back up.", LF:"<b>Field it and hit the cutoff</b> (SS).", CF:"<b>Work into a backup spot</b> behind CF.", RF:"Get to <b>shallow LF</b> to back up an overthrow from RF to 2B."},
+    CF:{base:"Field it if it's yours. If not, back up.", LF:"<b>Back up LF.</b>", CF:"<b>Field it and hit the cutoff</b> (SS).", RF:"<b>Back up RF.</b>"},
+    RF:{base:"Field it if it's yours. If not, back up.", LF:"Get to <b>shallow RF</b> to back up an overthrow from LF to 2B.", CF:"<b>Work into a backup spot</b> behind CF.", RF:"<b>Field it and hit the cutoff</b> (SS)."}
+  };
+
+  // --- Runner on 1B (play at 3B)
+  const C1_ROT = {"1B":[422,398],"2B":[304,286],"3B":[198,388],P:[152,420],C:[300,506],BR:[360,450],R1:[340,322]};
+  const C1_P3 = {BR:[405,392],R1:[262,330]};
+  const C1_P4 = {BR:[390,368],R1:[222,362],ball:[200,388]};
+  const BR_C1 = {
+    LF:{group:8,T:TC1,title:"Hit to LF",sub:"SS cutoff to 3B",
+      p2:{...C1_ROT,LF:[185,252],SS:[187,292],CF:[170,226],RF:[400,228],P:[194,452],ball:[185,250]},
+      p3:{...C1_P3,ball:[187,292]}, p4:C1_P4,
+      narr:["<b>LF fields it.</b> We're anticipating the play at 3B, so <b>SS goes out for the cutoff, lined up with 3B, as deep as he can</b>. 3B covers 3B and 2B covers 2B. <b>CF backs up LF.</b> P backs up 3B.",
+            "LF hits the cutoff. 1B hangs around the bag and watches the batter-runner touch it.",
+            "SS turns and throws to 3B. <b>P is backing up the throw.</b>"]},
+    CF:{group:8,T:TC1,title:"Hit to CF",sub:"SS cutoff to 3B",
+      p2:{...C1_ROT,CF:[300,217],SS:[249,291],LF:[274,192],RF:[326,192],P:[168,442],ball:[300,215]},
+      p3:{...C1_P3,ball:[249,291]}, p4:C1_P4,
+      narr:["<b>CF fields it.</b> <b>SS goes out for the cutoff, lined up with 3B.</b> LF and RF back up CF. 3B covers 3B, 2B covers 2B, and P backs up 3B.",
+            "CF hits the cutoff. 1B watches the batter-runner touch the bag.",
+            "SS throws to 3B. <b>P is backing up the throw.</b>"]},
+    RF:{group:8,T:TC1,title:"Hit to RF",sub:"SS cutoff to 3B",
+      p2:{...C1_ROT,RF:[415,252],SS:[322,307],CF:[430,222],LF:[200,236],P:[148,421],ball:[415,250]},
+      p3:{...C1_P3,ball:[322,307]}, p4:C1_P4,
+      narr:["<b>RF fields it.</b> <b>SS goes out for the cutoff, lined up with 3B.</b> <b>CF backs up RF.</b> 3B covers 3B, 2B covers 2B, and P backs up 3B.",
+            "RF hits the cutoff. 1B watches the batter-runner touch the bag.",
+            "SS throws to 3B. <b>P is backing up the throw.</b>"]}
+  };
+  const JOBS_C1 = {
+    "1B":{base:"<b>Hang around the 1B bag</b> and watch for the runner's contact with the bag."},
+    "2B":{base:"<b>Cover 2B.</b>"},
+    "3B":{base:"<b>Cover 3B.</b> We're anticipating the play there."},
+    SS:{base:"<b>Take all cutoffs.</b> Line up between the outfielder and 3B. <b>Take the cut as deep as you can</b>: an overthrow becomes a strong 1- or 2-hop throw, and you get more time to decide whether to cut it, let it go, or fake the cut to freeze the runner."},
+    P:{base:"<b>Back up any throw to 3B</b>, lined up with the throw.", LF:"Back up 3B, <b>lined up with the throw from LF</b> through the cutoff.", CF:"Back up 3B, lined up with the throw.", RF:"Back up 3B, lined up with the throw."},
+    C:{base:"Stay home."},
+    LF:{base:"Always <b>back up the fielder next to you</b>.", LF:"<b>Field it and hit the cutoff</b> (SS).", CF:"<b>Back up CF.</b>", RF:"Not next to the ball. Shade toward CF."},
+    CF:{base:"Always <b>back up the fielder next to you</b>.", LF:"<b>Back up LF.</b>", CF:"<b>Field it and hit the cutoff</b> (SS).", RF:"<b>Back up RF.</b>"},
+    RF:{base:"Always <b>back up the fielder next to you</b>.", LF:"Not next to the ball. Shade toward CF.", CF:"<b>Back up CF.</b>", RF:"<b>Field it and hit the cutoff</b> (SS)."}
+  };
+
+  // --- Runner on 2B (play at home)
+  const C2_COMMON = {P:[300,534],C:[300,504],BR:[360,450],R2:[214,414]};
+  const C2_P3 = {BR:[390,368],R2:[262,462],ball:[300,504]};
+  const BR_C2 = {
+    LF:{group:8,T:TC2,title:"Hit to LF",sub:"3B is the cutoff",
+      p2:{...C2_COMMON,LF:[185,252],"3B":[230,350],SS:[196,388],"2B":[302,284],"1B":[414,394],CF:[170,226],RF:[410,232],ball:[185,250]},
+      p3:C2_P3,
+      narr:["<b>LF fields it.</b> We're anticipating the play at home, so <b>3B is the cutoff</b>, lined up between LF and home and <b>as deep as he can get</b>. <b>SS covers 3B</b>, 2B covers 2B, and 1B covers 1B. <b>P backs up the plate.</b>",
+            "LF throws home through the 3B cutoff. <b>P is backing up behind the plate.</b>"]},
+    CF:{group:8,T:TC2,title:"Hit to CF",sub:"1B is the cutoff",
+      p2:{...C2_COMMON,CF:[300,217],"1B":[300,364],"2B":[300,250],SS:[302,284],"3B":[196,388],RF:[326,192],LF:[162,380],ball:[300,215]},
+      p3:C2_P3,
+      narr:["<b>CF fields it.</b> <b>1B is the cutoff</b> for the throw home. <b>2B goes out as the cutoff for a throw to 2B</b>, SS covers 2B, and 3B covers 3B. RF backs up CF, and <b>LF backs up a throw to 3B</b>. P backs up the plate.",
+            "CF throws home through the 1B cutoff. <b>P is backing up behind the plate.</b>"]},
+    RF:{group:8,T:TC2,title:"Hit to RF",sub:"1B is the cutoff",
+      p2:{...C2_COMMON,RF:[415,252],"1B":[361,370],"2B":[372,262],SS:[302,284],"3B":[196,388],CF:[430,222],LF:[162,380],ball:[415,250]},
+      p3:C2_P3,
+      narr:["<b>RF fields it with the intention of throwing home.</b> <b>1B is the cutoff.</b> <b>2B goes out as the cutoff for a throw to 2B</b>, SS covers 2B, and 3B covers 3B. <b>CF backs up RF</b> as he fields, and <b>LF backs up a throw to 3B</b>. P backs up the plate.",
+            "RF throws home through the 1B cutoff. <b>P is backing up behind the plate.</b>"]}
+  };
+  const JOBS_C2 = {
+    "1B":{base:"Hit to LF: <b>cover 1B</b>. Hit to CF or RF: <b>you're the cutoff</b> for the throw home.", LF:"<b>Cover 1B.</b>", CF:"<b>You're the cutoff.</b> Line up between CF and home. <b>Take the cut as deep as you can</b>: an overthrow becomes a strong 1- or 2-hop throw, and you get more time to decide whether to cut it, let it go, or fake the cut to freeze the runner.", RF:"<b>You're the cutoff.</b> Line up between RF and home. <b>Take the cut as deep as you can</b>: an overthrow becomes a strong 1- or 2-hop throw, and you get more time to decide whether to cut it, let it go, or fake the cut to freeze the runner."},
+    "2B":{base:"Hit to LF: <b>cover 2B</b>. Hit to CF or RF: <b>go out as the cutoff for a throw to 2B</b>.", LF:"<b>Cover 2B.</b>", CF:"<b>Go out as the cutoff</b> for a throw to 2B.", RF:"<b>Go out as the cutoff</b> for a throw to 2B."},
+    "3B":{base:"Hit to LF: <b>you're the cutoff</b> for the throw home. Hit to CF or RF: <b>cover 3B</b>.", LF:"<b>You're the cutoff.</b> Line up between LF and home. <b>Take the cut as deep as you can</b>: an overthrow becomes a strong 1- or 2-hop throw, and you get more time to decide whether to cut it, let it go, or fake the cut to freeze the runner.", CF:"<b>Cover 3B.</b>", RF:"<b>Cover 3B.</b>"},
+    SS:{base:"Hit to LF: <b>cover 3B</b>. Hit to CF or RF: <b>cover 2B</b>.", LF:"<b>Cover 3B.</b>", CF:"<b>Cover 2B.</b>", RF:"<b>Cover 2B.</b>"},
+    P:{base:"<b>Back up any throw to the plate.</b>"},
+    C:{base:"Take the throw at home."},
+    LF:{base:"Hit to you: field it and throw home. Hit to CF or RF: <b>back up a throw to 3B</b>.", LF:"<b>Field it and throw home</b> through the 3B cutoff.", CF:"<b>Back up a throw to 3B.</b>", RF:"<b>Back up a throw to 3B.</b>"},
+    CF:{base:"Field it if it's yours. If not, back up the fielder next to you.", LF:"<b>Back up LF.</b>", CF:"<b>Field it and throw home</b> through the 1B cutoff.", RF:"<b>Back up RF</b> as he fields."},
+    RF:{base:"Field it if it's yours. If not, back up the fielder next to you.", LF:"Shade toward CF.", CF:"<b>Back up CF.</b>", RF:"<b>Field it with the intention of throwing home</b> through the 1B cutoff."}
+  };
+  const NM_C = {LF:"Hit to LF", CF:"Hit to CF", RF:"Hit to RF"};
+  SITS.C0 = {PRE:PRE_C, SQUARE:CONTACT_C, BR:BR_C0, JOBS:JOBS_C0, NAMES2:NM_C, call:"Nobody on", callId:"CUT0", kind:"Cutoffs", topic:"cut", keys:"keys-CUT",
+    hidden:{R1:1,R2:1,R3:1}, label:"nobody on", big:"SS takes the cutoff on a hit to LF or CF. On a hit to RF, 2B takes it and SS covers 2B.",
+    sub:"Routine base hit to the outfield with nobody on. We're assuming the runner has no chance to get to 3B.",
+    SHARED:["Nobody on. We're talking about a <b>routine base hit</b> to the outfield, with no chance the runner gets to 3B.",
+            "Base hit. Everyone reads where it's going and gets to their spot."]};
+  SITS.C1 = {PRE:PRE_C, SQUARE:CONTACT_C, BR:BR_C1, JOBS:JOBS_C1, NAMES2:NM_C, call:"Runner on 1B", callId:"CUT1", kind:"Cutoffs", topic:"cut", keys:"keys-CUT",
+    hidden:{R2:1,R3:1}, label:"runner on 1B", big:"we're anticipating the play at 3B. SS takes all cutoffs.",
+    sub:"Routine base hit to the outfield with a runner on 1B. We're anticipating the play at 3B.",
+    SHARED:["Runner on 1B. On a <b>routine base hit</b> to the outfield, <b>we're anticipating the play at 3B</b>.",
+            "Base hit. The runner from 1B takes off, and everyone gets to their spot."]};
+  SITS.C2 = {PRE:PRE_C, SQUARE:CONTACT_C, BR:BR_C2, JOBS:JOBS_C2, NAMES2:NM_C, call:"Runner on 2B", callId:"CUT2", kind:"Cutoffs", topic:"cut", keys:"keys-CUT",
+    hidden:{R1:1,R3:1}, label:"runner on 2B", big:"we're anticipating the play at home. Who's the cutoff depends on where the ball is hit.",
+    sub:"Routine base hit to the outfield with a runner on 2B. We're anticipating the play at home.",
+    SHARED:["Runner on 2B. On a <b>routine base hit</b> to the outfield, <b>we're anticipating the play at home</b>.",
+            "Base hit. The runner from 2B is going, and everyone gets to their spot."]};
+
+
+  // --- Double cut (nobody on)
+  const TC3 = ["Pre-pitch","Contact: over their heads","Line up the double cut","Hit the relay man","Relay to 3B"];
+  const C3_COMMON = {"3B":[196,386],"1B":[412,380],C:[300,506]};
+  const C3_P3 = {"1B":[364,340],BR:[318,292]};
+  const C3_P4 = {"1B":[350,322],BR:[262,322],ball:[198,388]};
+  const BR_C3 = {
+    LF:{group:9,T:TC3,title:"LF corner",sub:"LF and CF converge",
+      p2:{...C3_COMMON,LF:[70,226],CF:[96,218],SS:[132,312],"2B":[163,354],P:[223,434],ball:[63,218],RF:[380,240],BR:[398,372]},
+      p3:{...C3_P3,ball:[132,312]}, p4:C3_P4,
+      narr:["It's in the <b>LF corner</b>. LF and CF converge on it. <b>SS lines up between LF and 3B</b>, and <b>2B joins the line about 10 yards behind him</b>. 3B covers the bag, and <b>P lines up behind 3B with the relay man</b>. 1B watches the batter touch the bag.",
+            "LF hits the SS. If he overthrows him, 2B is there to catch it on the fly. <b>1B trails the runner</b> toward 2B in case he makes a big turn.",
+            "SS relays to 3B. <b>P is lined up behind the bag.</b>"]},
+    LC:{group:9,T:TC3,title:"Left-center gap",sub:"LF and CF converge",
+      p2:{...C3_COMMON,CF:[172,166],LF:[144,174],SS:[177,254],"2B":[182,305],P:[195,445],ball:[168,156],RF:[380,240],BR:[398,372]},
+      p3:{...C3_P3,ball:[177,254]}, p4:C3_P4,
+      narr:["It's in the <b>left-center gap</b>. LF and CF converge on it. <b>SS lines up between the outfielder and 3B</b>, and <b>2B joins the line about 10 yards behind him</b>. 3B covers the bag, and <b>P lines up behind 3B with the relay man</b>. RF shades toward 2B.",
+            "The outfielder hits the SS. If he overthrows him, 2B is there to catch it on the fly. <b>1B trails the runner</b> toward 2B in case he makes a big turn.",
+            "SS relays to 3B. <b>P is lined up behind the bag.</b>"]},
+    CF:{group:9,T:TC3,title:"Over CF's head",sub:"CF and RF converge",
+      p2:{...C3_COMMON,CF:[300,142],RF:[330,148],SS:[267,210],"2B":[246,258],P:[168,441],ball:[300,132],LF:[160,322],BR:[398,372]},
+      p3:{...C3_P3,ball:[267,210]}, p4:C3_P4,
+      narr:["It's <b>over CF's head</b>. CF and RF converge on it. <b>SS lines up between CF and 3B</b>, and <b>2B joins the line about 10 yards behind him</b>. 3B covers the bag, and <b>P lines up behind 3B with the relay man</b>. <b>LF isn't involved, so he shifts down as a secondary backup at 3B. P is already behind the bag, so LF hangs at the edge of the infield dirt.</b>",
+            "CF hits the SS. If he overthrows him, 2B is there to catch it on the fly. <b>1B trails the runner</b> toward 2B in case he makes a big turn.",
+            "SS relays to 3B. P and LF are backing up the bag."]},
+    RC:{group:9,T:TC3,title:"Right-center gap",sub:"CF and RF converge",
+      p2:{...C3_COMMON,CF:[428,166],RF:[456,176],SS:[367,219],"2B":[330,255],P:[150,428],ball:[432,156],LF:[160,322],BR:[398,372]},
+      p3:{...C3_P3,ball:[367,219]}, p4:C3_P4,
+      narr:["It's in the <b>right-center gap</b>. CF and RF converge on it. <b>SS lines up between the outfielder and 3B</b>, and <b>2B joins the line about 10 yards behind him</b>. 3B covers the bag, and <b>P lines up behind 3B with the relay man</b>. <b>LF isn't involved, so he shifts down as a secondary backup at 3B. P is already behind the bag, so LF hangs at the edge of the infield dirt.</b>",
+            "The outfielder hits the SS. If he overthrows him, 2B is there to catch it on the fly. <b>1B trails the runner</b> toward 2B in case he makes a big turn.",
+            "SS relays to 3B. P and LF are backing up the bag."]},
+    RF:{group:9,T:TC3,title:"RF corner",sub:"RF and CF converge",
+      p2:{...C3_COMMON,RF:[530,226],CF:[500,220],SS:[437,267],"2B":[391,290],P:[141,414],ball:[537,218],LF:[160,322],BR:[398,372]},
+      p3:{...C3_P3,ball:[437,267]}, p4:C3_P4,
+      narr:["It's in the <b>RF corner</b>. RF and CF converge on it. <b>SS lines up between RF and 3B</b>, and <b>2B joins the line about 10 yards behind him</b>. 3B covers the bag, and <b>P lines up behind 3B with the relay man</b>. <b>LF isn't involved, so he shifts down as a secondary backup at 3B. P is already behind the bag, so LF hangs at the edge of the infield dirt.</b>",
+            "RF hits the SS. If he overthrows him, 2B is there to catch it on the fly. <b>1B trails the runner</b> toward 2B in case he makes a big turn.",
+            "SS relays to 3B. P and LF are backing up the bag."]}
+  };
+  const JOBS_C3 = {
+    "3B":{base:"<b>Cover 3B.</b>"},
+    SS:{base:"<b>Go out and line up between the outfielder and 3B.</b> You're the cut to 3B."},
+    "2B":{base:"<b>Join the line about 10 yards behind the SS, between him and 3B.</b> If the outfielder throws it over the SS's head, catch it on the fly and complete the relay."},
+    "1B":{base:"<b>Watch the batter round 1B</b> and confirm he touches the bag. Then <b>trail him toward 2B</b>. If he makes a big turn, you're there for the back-pick."},
+    P:{base:"<b>Line up with the relay man, behind 3B.</b>"},
+    C:{base:"<b>Stay home.</b>"},
+    LF:{base:"If you're one of the two going after the ball, converge on it. If you're not involved, <b>shift down as a secondary backup at 3B</b>. P is already behind the bag, so hang at the edge of the infield dirt.",
+        LF:"<b>Go get it</b>, with CF converging. Hit the SS.", LC:"<b>Converge on the ball</b> with CF.", CF:"You're not involved → <b>shift down as a secondary backup at 3B</b>. P is already behind the bag, so <b>hang at the edge of the infield dirt</b>.", RC:"You're not involved → <b>shift down as a secondary backup at 3B</b>. P is already behind the bag, so <b>hang at the edge of the infield dirt</b>.", RF:"You're not involved → <b>shift down as a secondary backup at 3B</b>. P is already behind the bag, so <b>hang at the edge of the infield dirt</b>."},
+    CF:{base:"Converge on the ball with the outfielder next to you.",
+        LF:"<b>Converge on the ball</b> with LF.", LC:"<b>Go get it</b>, with LF converging. Hit the SS.", CF:"<b>Go get it</b>, with RF converging. Hit the SS.", RC:"<b>Go get it</b>, with RF converging. Hit the SS.", RF:"<b>Converge on the ball</b> with RF."},
+    RF:{base:"Converge on the ball if you're one of the two going after it.",
+        LF:"Not involved. Shade toward 2B.", LC:"Not involved. Shade toward 2B.", CF:"<b>Converge on the ball</b> with CF.", RC:"<b>Converge on the ball</b> with CF.", RF:"<b>Go get it</b>, with CF converging. Hit the SS."}
+  };
+  SITS.C3 = {PRE:PRE_C, SQUARE:CONTACT_C, BR:BR_C3, JOBS:JOBS_C3, NAMES2:{LF:"LF corner",LC:"Left-center gap",CF:"Over CF's head",RC:"Right-center gap",RF:"RF corner"}, call:"Nobody on", callId:"CUT3", kind:"Double Cut", topic:"dbl", keys:"keys-DBL",
+    hidden:{R1:1,R2:1,R3:1}, label:"nobody on", big:"SS is the cut to 3B, and 2B trails him about 10 yards back in case of an overthrow.",
+    sub:"Ball hit way over the outfielders' heads or into the corner. It's a sure double, maybe a triple. Nobody on.",
+    SHARED:["Nobody on. When the ball is hit <b>way over the outfielders' heads or down into the corner</b>, it's a sure double, maybe a triple, and we switch to the <b>double cut</b>.",
+            "Ball's in the corner. Two outfielders go get it, and the infield builds the relay line to 3B."]};
+
+  // --- Double cut with a runner on 1B (play at the plate)
+  const C4_COMMON = {"3B":[196,386],"1B":[404,374],C:[300,506],R1:[286,296],BR:[398,372]};
+  const C4_P3 = {R1:[205,404],BR:[352,334]};
+  const C4_P4 = {R1:[268,468],BR:[300,290]};
+  const BR_C4 = {
+    LF:{group:10,T:['Pre-pitch', 'Contact: deep / in the corner', 'Line up the double cut', 'Hit the relay man', 'Relay home: 1B at the mound'],title:"LF corner",sub:"Relay home",
+      p2:{...C4_COMMON,LF:[70,226],CF:[96,218],SS:[136,305],"2B":[170,344],P:[322,526],ball:[63,218],RF:[380,240]},
+      p3:{...C4_P3,"1B":[255,446],ball:[136,305]},
+      p4:{...C4_P4,ball:[300,503]},
+      narr:["It's <b>lf corner</b>. LF and CF converge on it. <b>SS lines up between the outfielder and home</b>, and <b>2B joins the line about 10 yards behind him</b>, toward home. 3B covers 3B and C is home. 1B watches the batter touch 1B and starts to trail him.",
+            "The outfielder hits the SS, and 2B is there if it goes over his head. <b>1B drops off the trail about halfway between 1B and 2B and sinks to the mound area</b>, right on the line from the SS to home.",
+            "SS relays home. <b>1B is on the line at the mound</b>, ready to cut it if we need to and go after the batter advancing to 3B."]},
+    LC:{group:10,T:['Pre-pitch', 'Contact: deep / in the corner', 'Line up the double cut', 'Hit the relay man', 'Relay home: 1B at the mound'],title:"Left-center gap",sub:"Relay home",
+      p2:{...C4_COMMON,CF:[172,166],LF:[144,174],SS:[199,237],"2B":[218,285],P:[312,532],ball:[168,156],RF:[380,240]},
+      p3:{...C4_P3,"1B":[268,417],ball:[199,237]},
+      p4:{...C4_P4,ball:[300,503]},
+      narr:["It's <b>left-center gap</b>. LF and CF converge on it. <b>SS lines up between the outfielder and home</b>, and <b>2B joins the line about 10 yards behind him</b>, toward home. 3B covers 3B and C is home. 1B watches the batter touch 1B and starts to trail him.",
+            "The outfielder hits the SS, and 2B is there if it goes over his head. <b>1B drops off the trail about halfway between 1B and 2B and sinks to the mound area</b>, right on the line from the SS to home.",
+            "SS relays home. <b>1B is on the line at the mound</b>, ready to cut it if we need to and go after the batter advancing to 3B."]},
+    CF:{group:10,T:['Pre-pitch', 'Contact: deep / in the corner', 'Line up the double cut', 'Hit the relay man', 'Relay home: 1B at the mound'],title:"Over CF's head",sub:"Relay home",
+      p2:{...C4_COMMON,CF:[300,142],RF:[330,148],SS:[300,207],"2B":[300,259],P:[300,534],ball:[300,132],LF:[160,322]},
+      p3:{...C4_P3,"1B":[300,404],ball:[300,207]},
+      p4:{...C4_P4,ball:[300,503]},
+      narr:["It's <b>over CF's head</b>. CF and RF converge on it. <b>SS lines up between the outfielder and home</b>, and <b>2B joins the line about 10 yards behind him</b>, toward home. 3B covers 3B and C is home. 1B watches the batter touch 1B and starts to trail him. <b>LF isn't involved, so he hangs at the edge of the infield dirt</b> as a backup at 3B.",
+            "The outfielder hits the SS, and 2B is there if it goes over his head. <b>1B drops off the trail about halfway between 1B and 2B and sinks to the mound area</b>, right on the line from the SS to home.",
+            "SS relays home. <b>1B is on the line at the mound</b>, ready to cut it if we need to and go after the batter advancing to 3B."]},
+    RC:{group:10,T:['Pre-pitch', 'Contact: deep / in the corner', 'Line up the double cut', 'Hit the relay man', 'Relay home: 1B at the mound'],title:"Right-center gap",sub:"Relay home",
+      p2:{...C4_COMMON,CF:[428,166],RF:[456,176],SS:[401,237],"2B":[382,285],P:[288,532],ball:[432,156],LF:[160,322]},
+      p3:{...C4_P3,"1B":[332,417],ball:[401,237]},
+      p4:{...C4_P4,ball:[300,503]},
+      narr:["It's <b>right-center gap</b>. CF and RF converge on it. <b>SS lines up between the outfielder and home</b>, and <b>2B joins the line about 10 yards behind him</b>, toward home. 3B covers 3B and C is home. 1B watches the batter touch 1B and starts to trail him. <b>LF isn't involved, so he hangs at the edge of the infield dirt</b> as a backup at 3B.",
+            "The outfielder hits the SS, and 2B is there if it goes over his head. <b>1B drops off the trail about halfway between 1B and 2B and sinks to the mound area</b>, right on the line from the SS to home.",
+            "SS relays home. <b>1B is on the line at the mound</b>, ready to cut it if we need to and go after the batter advancing to 3B."]},
+    RF:{group:10,T:['Pre-pitch', 'Contact: deep / in the corner', 'Line up the double cut', 'Hit the relay man', 'Relay home: 1B at the mound'],title:"RF corner",sub:"Relay home",
+      p2:{...C4_COMMON,RF:[530,226],CF:[500,220],SS:[464,305],"2B":[430,344],P:[278,526],ball:[537,218],LF:[160,322]},
+      p3:{...C4_P3,"1B":[345,446],ball:[464,305]},
+      p4:{...C4_P4,ball:[300,503]},
+      narr:["It's <b>rf corner</b>. RF and CF converge on it. <b>SS lines up between the outfielder and home</b>, and <b>2B joins the line about 10 yards behind him</b>, toward home. 3B covers 3B and C is home. 1B watches the batter touch 1B and starts to trail him. <b>LF isn't involved, so he hangs at the edge of the infield dirt</b> as a backup at 3B.",
+            "The outfielder hits the SS, and 2B is there if it goes over his head. <b>1B drops off the trail about halfway between 1B and 2B and sinks to the mound area</b>, right on the line from the SS to home.",
+            "SS relays home. <b>1B is on the line at the mound</b>, ready to cut it if we need to and go after the batter advancing to 3B."]},
+    cut1B:{group:11,T:["Pre-pitch","Contact: deep / in the corner","Line up the double cut","Hit the relay man","1B cuts it at the mound","Throw to 3B: get the batter"],title:"1B cuts the relay",sub:"Go after the batter at 3B",
+      p2:{...C4_COMMON,RF:[530,226],CF:[500,220],SS:[464,305],"2B":[430,344],P:[278,526],ball:[537,218],LF:[160,322]},
+      p3:{...C4_P3,"1B":[345,446],ball:[464,305]},
+      p4:{R1:[286,488],BR:[262,322],ball:[345,446]},
+      p5:{BR:[224,358],ball:[198,388]},
+      narr:["It's in the <b>RF corner</b>. RF and CF converge. SS lines up between RF and home, with 2B about 10 yards behind him. 3B covers 3B. <b>LF hangs at the edge of the infield dirt.</b>",
+            "RF hits the SS. <b>1B drops off the trail about halfway between 1B and 2B and sinks to the mound area</b>, on the line from the SS to home.",
+            "SS relays home, but the runner from 1B is going to score. <b>1B cuts it at the mound.</b>",
+            "1B throws to 3B to <b>get the batter trying to advance</b>."]},
+  };
+  const JOBS_C4 = {
+    "3B":{base:"<b>Cover 3B.</b> If 1B cuts the relay, you're taking his throw to get the batter.", cut1B:"<b>Take 1B's throw</b> and tag the batter."},
+    SS:{base:"<b>Go out and line up between the outfielder and home.</b> You're the relay man."},
+    "2B":{base:"<b>Join the line about 10 yards behind the SS, between him and home.</b> If the throw goes over his head, catch it and complete the relay."},
+    "1B":{base:"Watch the batter round 1B and confirm the touch, then start to trail him. <b>Decide if you need to be at 2B.</b> Most likely you <b>drop off about halfway between 1B and 2B and sink to the mound area</b>, on the line from the SS to home, so you can <b>cut the relay if needed</b> and go after the batter advancing to 3B.",
+          cut1B:"The runner from 1B is going to score → <b>cut it at the mound and throw to 3B</b> to get the batter."},
+    P:{base:"<b>Back up home</b>, lined up with the relay."},
+    C:{base:"<b>Take the relay at home.</b> Let 1B know if you want it cut."},
+    LF:{base:"If you're one of the two going after the ball, converge on it. If you're not involved, back up 3B by <b>hanging at the edge of the infield dirt</b>.",
+        LF:"<b>Go get it</b>, with CF converging. Hit the SS.", LC:"<b>Converge on the ball</b> with CF.", CF:"Not involved → <b>hang at the edge of the infield dirt</b> to back up 3B.", RC:"Not involved → <b>hang at the edge of the infield dirt</b> to back up 3B.", RF:"Not involved → <b>hang at the edge of the infield dirt</b> to back up 3B.", cut1B:"Not involved → <b>hang at the edge of the infield dirt</b> to back up 3B."},
+    CF:{base:"Converge on the ball with the outfielder next to you.",
+        LF:"<b>Converge on the ball</b> with LF.", LC:"<b>Go get it</b>, with LF converging. Hit the SS.", CF:"<b>Go get it</b>, with RF converging. Hit the SS.", RC:"<b>Go get it</b>, with RF converging. Hit the SS.", RF:"<b>Converge on the ball</b> with RF.", cut1B:"<b>Converge on the ball</b> with RF."},
+    RF:{base:"Converge on the ball if you're one of the two going after it.",
+        LF:"Not involved. Shade toward 2B.", LC:"Not involved. Shade toward 2B.", CF:"<b>Converge on the ball</b> with CF.", RC:"<b>Converge on the ball</b> with CF.", RF:"<b>Go get it</b>, with CF converging. Hit the SS.", cut1B:"<b>Go get it</b>, with CF converging. Hit the SS."}
+  };
+  SITS.C4 = {PRE:PRE_C, SQUARE:CONTACT_C, BR:BR_C4, JOBS:JOBS_C4, NAMES2:{LF:"LF corner",LC:"Left-center gap",CF:"Over CF's head",RC:"Right-center gap",RF:"RF corner",cut1B:"1B cuts the relay"},
+    call:"Runner on 1B", callId:"CUT4", kind:"Double Cut", topic:"dbl", keys:"keys-DBL",
+    hidden:{R2:1,R3:1}, label:"runner on 1B", big:"we're setting up the double cut for a play at the plate. 1B sinks to the mound to cut it if needed.",
+    sub:"Ball hit into the corner or deep over the outfielders' heads with a runner on 1B. The double cut is set for a play at the plate.",
+    SHARED:["Runner on 1B. The ball is hit <b>into the corner or deep over the outfielders' heads</b>. Runners on 2B or 3B score no matter what, so <b>our focus is the runner from 1B and the batter</b>. We set up the double cut for a <b>play at the plate</b>.",
+            "Ball's deep. Two outfielders go get it, and the infield builds the relay line home."]};
+
+  // ================= TBD — timing pick to 1B (1st & 2nd, or bases loaded) =================
+  const PRE_T = {P:[300,392],C:[300,518],"1B":[432,350],"2B":[352,296],SS:[254,284],"3B":[204,384],LF:[160,215],CF:[300,165],RF:[440,215],
+                 R1:[383,362],R2:[285,298],R3:[204,406],BR:[282,500],ball:[300,390]};
+  const STEP1_T = {"1B":[425,360],RF:[448,262]};
+  const BR_T = {
+    "pickT": {group:12, T:["Pre-pitch: 1B plays behind the runner","1B: first big, slow step","Second step lands: C drops his glove","1B bolts, P's quick move to 1B"],
+      title:"Timing pick at 1B", sub:"P, C and 1B in sync",
+      p2:{"1B":[418,370],RF:[460,330]},
+      p3:{"1B":[415,391],R1:[394,371],RF:[470,394],ball:[409,389]},
+      narr:["1B takes his <b>second big, slow step</b>. <b>As soon as it lands, C drops his glove.</b> That's P's signal.",
+            "<b>1B bolts for the bag</b>, and <b>P gives his best quick move to 1B</b>. The runner was leaning on that big lead. <b>RF has crashed into foul territory</b> to back up the throw."]}
+  };
+  SITS.T = {PRE:PRE_T, SQUARE:STEP1_T, BR:BR_T, NAMES2:{pickT:"Timing pick at 1B"}, call:"TBD", kind:"Pickoff", topic:"pick", keys:"keys-T",
+    allowModes:["12","123"], label:"runners on 1st & 2nd or bases loaded",
+    big:"it's all timing between the P, C and 1B. The glove drop is the pitcher's signal.",
+    sub:"A timing pick to 1B with runners on 1st &amp; 2nd or the bases loaded. The timing is between the P, C and 1B. (Name to come.)",
+    SHARED:["Runners on 1st &amp; 2nd (or bases loaded). <b>1B plays behind the runner</b> to encourage a big lead. <b>P comes set and locks his eyes on the catcher's glove.</b>",
+            "1B takes his <b>first big, slow step</b> forward, like a prep step."],
+    JOBS:{
+      P:{base:"Come set and <b>lock your eyes on the catcher's glove</b>. When the glove drops, give your <b>best quick move to 1B</b>."},
+      C:{base:"Watch the 1B. <b>As soon as his second step lands, drop your glove.</b> That's the pitcher's signal."},
+      "1B":{base:"<b>Play behind the runner</b> to encourage a big lead. Take <b>two big, slow steps forward</b>, like a prep step, then <b>bolt for the bag</b>."},
+      "2B":{base:"Not part of the timing. Hold your position."},
+      SS:{base:"Not part of the timing. Hold your position."},
+      "3B":{base:"Not part of the timing. Hold your position."},
+      LF:{base:"Not part of the timing. Hold your position."},
+      CF:{base:"Not part of the timing. Hold your position."},
+      RF:{base:"<b>Crash into foul territory to back up the throw to 1B.</b>"}
+    }};
+  SITS.T.Q = null;
+
+  // ================= 1st & 3rd: Cut 1 / Cut 2 =================
+  const PRE_F = {P:[300,392],C:[300,518],"1B":[412,382],"2B":[345,300],SS:[255,300],"3B":[200,380],LF:[160,215],CF:[300,165],RF:[440,215],
+                 R1:[396,376],R2:[290,292],R3:[206,406],BR:[262,502],ball:[300,390]};
+  const STEAL_F1 = {R1:[372,354],"2B":[326,302],CF:[300,198],LF:[162,330],RF:[448,330],C:[300,508],ball:[300,500]};
+  const STEAL_F2 = {R1:[372,354],SS:[276,290],"2B":[334,272],CF:[292,200],LF:[162,330],RF:[448,330],C:[300,508],ball:[300,500]};
+  const F_THROW = {P:[326,408],R1:[338,318],CF:[300,236],LF:[160,352],RF:[452,354],ball:[300,350]};
+  const TF1 = t=>["Pre-pitch: 1st & 3rd","Runner from 1B steals","C throws down: 2B in front of the bag, eyes on 3B"].concat(t);
+  const BR_F1 = {
+    home:{group:13,T:TF1(["Runner breaks: 2B cuts it","2B throws him out at home"]),title:"Runner breaks for home",sub:"2B cuts it → home",
+      p2:{...F_THROW,"2B":[300,312],SS:[290,272],R3:[232,434]},
+      p3:{R3:[262,466],R1:[326,288],ball:[300,312]},
+      p4:{R3:[288,482],ball:[300,503]},
+      narr:["C throws down. <b>2B has sprinted to about 10 feet in front of the bag</b>, eyes on the runner at 3B, and SS is covering 2B. <b>The runner at 3B breaks for home.</b> CF is aggressively backing up.",
+            "<b>2B cuts the throw.</b>",
+            "2B throws home and <b>we get the runner at the plate</b>."]},
+    third:{group:13,T:TF1(["Runner too far off: 2B cuts it","2B throws to 3B"]),title:"Runner too far off 3B",sub:"2B cuts it → 3B",
+      p2:{...F_THROW,"2B":[300,312],SS:[290,272],R3:[230,428]},
+      p3:{R3:[222,420],R1:[326,288],ball:[300,312]},
+      p4:{R3:[212,410],ball:[200,384]},
+      narr:["C throws down. <b>2B is about 10 feet in front of the bag</b>, eyes on the runner at 3B. The runner <b>wanders too far off the bag</b>.",
+            "<b>2B cuts the throw.</b>",
+            "2B fires to 3B to <b>catch the runner off the bag</b>."]},
+    hold:{group:13,T:TF1(["Short lead, doesn't budge: let it go","SS tags the runner at 2B"]),title:"Runner holds at 3B",sub:"Let it go → SS tags",
+      p2:{...F_THROW,"2B":[300,312],SS:[290,272],R3:[206,404]},
+      p3:{"2B":[322,316],R1:[326,288],ball:[296,282]},
+      p4:{R1:[308,282],ball:[292,274]},
+      narr:["C throws down. <b>2B is about 10 feet in front of the bag</b>, eyes on the runner at 3B. The runner has a <b>short lead and doesn't budge</b>.",
+            "<b>2B lets the throw go through</b> to the SS covering 2B.",
+            "<b>SS tags the runner stealing 2B.</b>"]},
+    early:{group:14,T:["Pre-pitch: 1st & 3rd","Runner from 1B steals","C sees the runner from 3B break: pump fake","C throws down to 3B: run him down"],title:"Runner from 3B breaks early",sub:"C pump fakes → 3B",
+      p2:{P:[326,408],R1:[338,318],R3:[238,440],LF:[160,352],RF:[452,354],CF:[300,236],"2B":[310,300],SS:[290,272],C:[300,506],ball:[300,500]},
+      p3:{R3:[236,436],"3B":[204,392],ball:[204,390]},
+      narr:["As C comes out of his stance, <b>he sees the runner from 3B breaking</b>. <b>He pump fakes to 2B</b> and freezes him between 3B and home.",
+            "<b>C throws right down to 3B.</b> Now we run him down. <b>LF is backing up 3B</b> and ready to join the rundown."]}
+  };
+  const TF2 = t=>["Pre-pitch: 1st & 3rd","Runner from 1B steals: SS to the front of the bag","C throws down: SS reads the runner at 3B"].concat(t);
+  const BR_F2 = {
+    home:{group:13,T:TF2(["Runner breaks: SS comes forward and intercepts","SS throws him out at home"]),title:"Runner breaks for home",sub:"SS intercepts → home",
+      p2:{...F_THROW,SS:[296,292],"2B":[318,250],CF:[286,228],R3:[232,434]},
+      p3:{SS:[300,318],R3:[262,466],R1:[326,288],ball:[300,318]},
+      p4:{R3:[288,482],ball:[300,503]},
+      narr:["C throws down. <b>SS is 1 to 2 feet in front of the 2B bag</b>, looking at the runner at 3B. 2B has rotated behind the bag into his backup spot. <b>The runner at 3B breaks.</b>",
+            "<b>SS keeps coming forward and intercepts the throw.</b>",
+            "SS redirects it home and <b>we get the runner at the plate</b>."]},
+    hold:{group:13,T:TF2(["Runner holds: SS receives it","SS tags the runner at 2B"]),title:"Runner holds at 3B",sub:"SS receives → tag",
+      p2:{...F_THROW,SS:[296,292],"2B":[318,250],CF:[286,228],R3:[206,404]},
+      p3:{SS:[294,286],R1:[326,288],ball:[294,286]},
+      p4:{R1:[314,292]},
+      narr:["C throws down. <b>SS is 1 to 2 feet in front of the 2B bag</b>, looking at the runner at 3B. <b>The runner holds.</b>",
+            "<b>SS receives the throw</b> at the bag.",
+            "<b>SS tags the runner stealing 2B.</b> 2B and CF are backing up behind the bag."]},
+    early:{group:14,T:["Pre-pitch: 1st & 3rd","Runner from 1B steals","C sees the runner from 3B break: pump fake","C throws down to 3B: run him down"],title:"Runner from 3B breaks early",sub:"C pump fakes → 3B",
+      p2:{P:[326,408],R1:[338,318],R3:[238,440],LF:[160,352],RF:[452,354],CF:[300,236],SS:[296,292],"2B":[318,250],C:[300,506],ball:[300,500]},
+      p3:{R3:[236,436],"3B":[204,392],ball:[204,390]},
+      narr:["As C comes out of his stance, <b>he sees the runner from 3B breaking</b>. <b>He pump fakes to 2B</b> and freezes him between 3B and home.",
+            "<b>C throws right down to 3B.</b> Now we run him down. <b>LF is backing up 3B</b> and ready to join the rundown."]}
+  };
+  const F_COMMON_JOBS = {
+    C:{base:"Throw down <b>on a line at the pitcher's head</b>, as if he were still on the mound. <b>The only exception:</b> if you see the runner from 3B breaking as you come out of your stance, <b>pump fake to 2B and/or throw right down to 3B</b>.",
+       early:"You see him breaking as you come out of your stance → <b>pump fake to 2B and throw right down to 3B</b>."},
+    P:{base:"<b>Get out of the throwing lane.</b> The catcher's throw is coming on a line at your head."},
+    "1B":{base:"Hold the runner at 1B."},
+    "3B":{base:"<b>Stay at 3B</b>, ready for a throw if we catch the runner off the bag.", early:"<b>Take the catcher's throw</b> and run him back toward home."},
+    LF:{base:"<b>Back up throws to 3B</b>, ready to join a rundown.", early:"<b>Back up the throw to 3B</b> and be ready to join the rundown."},
+    RF:{base:"<b>Back up throws to 1B</b>, ready to join a rundown."},
+    CF:{base:"<b>Aggressively back up the throw to 2B.</b>"}
+  };
+  SITS.F1 = {PRE:PRE_F, SQUARE:STEAL_F1, BR:BR_F1, NAMES2:{home:"Runner breaks home",third:"Runner too far off 3B",hold:"Runner holds",early:"Runner from 3B breaks early"},
+    call:"Cut 1", callId:"FT1", kind:"1st & 3rd", topic:"fat", keys:"keys-F", forceMode:"13", hidden:{R2:1}, label:"runners on 1st & 3rd",
+    big:"2B is the cut. His eyes are on the runner at 3B.",
+    sub:"Runners on 1st &amp; 3rd, and the runner on 1B is stealing. <b>2B is the cut man.</b>",
+    SHARED:["Runners on 1st &amp; 3rd. The infield is at double-play depth.",
+            "<b>The runner from 1B steals.</b> <b>2B sprints from double-play depth toward the front of the 2B bag</b>, with his eyes on the runner at 3B. SS heads to cover 2B, and CF starts in to back up."],
+    JOBS:{...F_COMMON_JOBS,
+      "2B":{base:"Sprint from double-play depth to about <b>10 feet in front of the 2B bag</b>, with your <b>eyes on the runner at 3B</b>. Breaks home → <b>cut it and throw him out at the plate</b>. Too far off the bag → <b>cut it and throw to 3B</b>. Short lead and doesn't budge → <b>let it go through to the SS</b>.",
+        home:"He breaks → <b>cut it and throw home</b>.", third:"He's too far off → <b>cut it and throw to 3B</b>.", hold:"He doesn't budge → <b>let it go through to the SS</b>."},
+      SS:{base:"<b>Cover 2B for the steal.</b> If 2B lets the throw go, take it and make the tag.", hold:"<b>Take the throw and tag the runner.</b>"}
+    }};
+  SITS.F2 = {PRE:PRE_F, SQUARE:STEAL_F2, BR:BR_F2, NAMES2:{home:"Runner breaks home",hold:"Runner holds",early:"Runner from 3B breaks early"},
+    call:"Cut 2", callId:"FT2", kind:"1st & 3rd", topic:"fat", keys:"keys-F", forceMode:"13", hidden:{R2:1}, label:"runners on 1st & 3rd",
+    big:"SS is the cut. He reads the runner at 3B from just in front of the bag.",
+    sub:"Runners on 1st &amp; 3rd, and the runner on 1B is stealing. Same play as Cut 1, but <b>the SS is the cut man</b>.",
+    SHARED:["Runners on 1st &amp; 3rd. The infield is at double-play depth.",
+            "<b>The runner from 1B steals.</b> When the SS hears or sees it, he <b>runs to 1 to 2 feet in front of the 2B bag</b> and looks at the runner at 3B. <b>2B rotates behind 2B</b> into his normal backup spot."],
+    JOBS:{...F_COMMON_JOBS,
+      SS:{base:"When you hear or see the steal, run to <b>1 to 2 feet in front of the 2B bag</b> and <b>look at the runner at 3B</b>. Breaks → <b>keep coming forward, intercept the throw and redirect it home</b>. Holds → <b>receive the throw and tag</b> the runner stealing 2B.",
+        home:"He breaks → <b>come forward, intercept it and throw home</b>.", hold:"He holds → <b>receive it and tag the runner</b>."},
+      "2B":{base:"<b>Rotate behind 2B</b> into your normal backup position."},
+      CF:{base:"<b>Aggressively back up the throw to 2B.</b>"}
+    }};
+  // topic / keys / forced runner metadata for existing calls
+  Object.assign(SITS["1B"], {topic:"bunt", keys:"keys-1B"});
+  Object.assign(SITS["2B"], {topic:"bunt", keys:"keys-2B"});
+  Object.assign(SITS.W1, {topic:"bunt", keys:"keys-W", forceMode:"12", hidden:{R3:1}});
+  Object.assign(SITS.W2, {topic:"bunt", keys:"keys-W", forceMode:"12", hidden:{R3:1}});
+  Object.assign(SITS.G,  {topic:"pick", keys:"keys-G", forceMode:"3", hidden:{R1:1,R2:1}});
+  Object.assign(SITS.H,  {topic:"pick", keys:"keys-H", forceMode:"12", hidden:{R3:1}});
+
+  let PRE=PRE_1, SQUARE=SQUARE_1, BR=BR_1, BR_KEYS=Object.keys(BR_1), JOBS=JOBS_1, NAMES2=NAMES2_1, SHARED_NARR=SHARED_1, Q=null;
+  const UNCONFIRMED = {};
+  // ---------- Field drawing ----------
+  const svg = document.getElementById("field");
+  function el(tag, attrs, parent){
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    (parent||svg).appendChild(e); return e;
+  }
+  function drawField(){
+    el("rect",{x:0,y:0,width:600,height:560,fill:"#1d3d21"});
+    // mow stripes in fair territory
+    const defs = el("defs",{});
+    const clip = el("clipPath",{id:"fair"},defs);
+    el("path",{d:"M300,500 L30,230 A382,382 0 0 1 570,230 Z"},clip);
+    el("path",{d:"M300,500 L30,230 A382,382 0 0 1 570,230 Z",fill:"#2c5a31"});
+    const g = el("g",{"clip-path":"url(#fair)"});
+    for (let i=0;i<14;i++) el("rect",{x:i*44,y:0,width:22,height:560,fill:"#ffffff",opacity:.025},g);
+    // warning track
+    el("path",{d:"M30,230 A382,382 0 0 1 570,230",fill:"none",stroke:"#7b5a3c",["stroke-width"]:12,opacity:.7});
+    // infield dirt
+    el("circle",{cx:300,cy:392,r:142,fill:"#8b5f3c","clip-path":"url(#fair)"});
+    el("circle",{cx:300,cy:500,r:30,fill:"#8b5f3c"});
+    // infield grass
+    el("polygon",{points:"300,476 388,390 300,304 212,390",fill:"#2f6235"});
+    // foul lines
+    el("line",{x1:300,y1:500,x2:30,y2:230,stroke:"#fff",["stroke-width"]:2,opacity:.85});
+    el("line",{x1:300,y1:500,x2:570,y2:230,stroke:"#fff",["stroke-width"]:2,opacity:.85});
+    // mound
+    el("circle",{cx:300,cy:392,r:14,fill:"#9a6a44"});
+    el("rect",{x:293,y:389,width:14,height:3,fill:"#fff"});
+    // bases
+    [[410,390],[300,280],[190,390]].forEach(([x,y])=>el("rect",{x:x-6,y:y-6,width:12,height:12,fill:"#fff",transform:`rotate(45 ${x} ${y})`}));
+    el("path",{d:"M294,498 L306,498 L306,504 L300,509 L294,504 Z",fill:"#fff"});
+    // base labels
+    const lab=(x,y,t)=>{const e=el("text",{x,y,fill:"#ffffff",opacity:.35,"font-size":11,"font-family":"Oswald","text-anchor":"middle"});e.textContent=t;};
+    
+  }
+  drawField();
+  const trailLayer = el("g",{});
+  const throwLayer = el("g",{});
+  const playerLayer = el("g",{});
+  // arrow marker
+  const defs2 = el("defs",{});
+  const mk = el("marker",{id:"arr",viewBox:"0 0 10 10",refX:8,refY:5,markerWidth:6,markerHeight:6,orient:"auto-start-reverse"},defs2);
+  el("path",{d:"M0,0 L10,5 L0,10 z",fill:"#ff4d63"},mk);
+
+  const nodes = {};
+  DEF.concat(RUN).forEach(id=>{
+    const g = el("g",{style:"cursor:pointer"},playerLayer);
+    const isRun = RUN.includes(id);
+    const c = el("circle",{r:isRun?10:13,fill:isRun?"#3d7fd6":"#f5f5f5",stroke:isRun?"#0b2a55":"#111","stroke-width":2},g);
+    const t = el("text",{y:4,"text-anchor":"middle","font-size":isRun?9:10.5,"font-weight":700,"font-family":"Inter",fill:isRun?"#fff":"#111"},g);
+    t.textContent = id;
+    if(!isRun) g.addEventListener("click",()=>selectPos(state.pos===id?null:id));
+    nodes[id] = {g,c,t,isRun};
+  });
+  const ballG = el("g",{},playerLayer);
+  el("circle",{r:5,fill:"#fff",stroke:"#c8102e","stroke-width":2},ballG);
+
+  // ---------- State ----------
+  const state = {sit:"1B", hidden:{R2:1,R3:1}, branch:"3B", phase:0, pos:null, speed:1, playing:false, cur:null};
+  let F = frames(state.branch);
+  state.cur = clone(F[0]);
+  function clone(o){const r={};for(const k in o)r[k]=o[k].slice();return r;}
+
+  function setPositions(p){
+    for(const id in nodes){ const [x,y]=p[id]; nodes[id].g.setAttribute("transform",`translate(${x},${y})`); nodes[id].g.style.display = state.hidden[id]?"none":""; }
+    const [bx,by]=p.ball; ballG.setAttribute("transform",`translate(${bx+10},${by-10})`);
+  }
+  function applyHighlight(){
+    for(const id in nodes){
+      const n = nodes[id];
+      const sel = state.pos===id;
+      if(!n.isRun){
+        n.c.setAttribute("fill", sel?"#c8102e":"#f5f5f5");
+        n.t.setAttribute("fill", sel?"#fff":"#111");
+        n.c.setAttribute("stroke", sel?"#fff":"#111");
+      }
+      n.g.style.opacity = (!state.pos||sel)?1:(n.isRun?.55:.28);
+    }
+  }
+  function drawTrails(phase){
+    trailLayer.innerHTML=""; throwLayer.innerHTML="";
+    if(phase<1) return;
+    const a=F[phase-1], b=F[phase];
+    for(const id of DEF.concat(RUN)){
+      if(state.hidden[id]) continue;
+      const [x1,y1]=a[id],[x2,y2]=b[id];
+      if(Math.hypot(x2-x1,y2-y1)<6) continue;
+      const isRun=RUN.includes(id);
+      const fade = state.pos && state.pos!==id && !isRun;
+      el("line",{x1,y1,x2,y2,stroke:isRun?"#7fb0ff":(state.pos===id?"#ff4d63":"#ffffff"),
+        "stroke-width":state.pos===id?3:2,"stroke-dasharray":"5 5",opacity:fade?.12:.55,"stroke-linecap":"round"},trailLayer);
+    }
+    if(phase>=2){
+      const [x1,y1]=a.ball,[x2,y2]=b.ball;
+      if(Math.hypot(x2-x1,y2-y1)>6){
+        el("line",{x1,y1,x2,y2,stroke:"#ff4d63","stroke-width":phase>=3?3:2,"stroke-dasharray":phase>=3?"0":"3 4","marker-end":"url(#arr)",opacity:.9},throwLayer);
+      }
+    }
+  }
+  const ease = t=> t<.5 ? 2*t*t : 1-Math.pow(-2*t+2,2)/2;
+  let raf=null;
+  function animateTo(phase, done){
+    cancelAnimationFrame(raf);
+    const from = clone(state.cur), to = F[phase];
+    const dur = 1300*state.speed; const t0 = performance.now();
+    state.phase = phase; renderText(); drawTrails(phase);
+    function tick(now){
+      const t = Math.min(1,(now-t0)/dur), e = ease(t);
+      const p = {};
+      for(const k in to){ p[k]=[from[k][0]+(to[k][0]-from[k][0])*e, from[k][1]+(to[k][1]-from[k][1])*e]; }
+      state.cur = p; setPositions(p);
+      if(t<1) raf=requestAnimationFrame(tick); else if(done) done();
+    }
+    raf=requestAnimationFrame(tick);
+  }
+  function jumpTo(phase){
+    cancelAnimationFrame(raf);
+    state.phase=phase; state.cur=clone(F[phase]); setPositions(state.cur); drawTrails(phase); renderText();
+  }
+
+  // ---------- UI text ----------
+  const $ = id=>document.getElementById(id);
+  function renderText(){
+    const b = BR[state.branch], ph = state.phase;
+    const T = titlesFor(state.branch);
+    $("pnum").textContent = ph+1;
+    $("ptitle").textContent = T[ph];
+    $("narr").innerHTML = ph<2 ? SHARED_NARR[ph] : b.narr[ph-2];
+    [...$("steps").children].forEach((s,i)=>s.classList.toggle("done",i<=ph));
+    $("back").disabled = ph===0; $("next").disabled = ph===F.length-1;
+    renderJob();
+  }
+  function renderJob(){
+    const j=$("job");
+    if(!state.pos){
+      j.innerHTML = `<h3>Everyone</h3><p>Pick a position above, or tap a player on the field, to see that player's job in this situation.</p><p class="now">Big rule: <b>${(SITS[state.sit]&&SITS[state.sit].big)||"any time we get the out on the trail runner, look to throw behind the lead runner."}</b></p>`;
+      return;
+    }
+    const J = JOBS[state.pos], s = J[state.branch]||"";
+    j.innerHTML = `<h3>${NAMES[state.pos]} (${state.pos})</h3><p>${J.base}</p>${s?`<p class="now"><b>${NAMES2[state.branch]}:</b> ${s}</p>`:""}`;
+  }
+  function selectPos(p){
+    state.pos=p;
+    [...$("positions").children].forEach(b=>b.classList.toggle("on",b.dataset.pos===(p||"ALL")));
+    applyHighlight(); drawTrails(state.phase); renderJob();
+  }
+  function setBranch(k){
+    stop(); state.branch=k; F=frames(k); buildSteps();
+    $("branches").querySelectorAll(".branch").forEach(b=>b.classList.toggle("on",b.dataset.k===k));
+    jumpTo(0);
+  }
+
+  // build controls
+  function buildBranches(){
+    $("branches").innerHTML="";
+  BR_KEYS.forEach((k,i)=>{
+      if(i===0||BR[k].group!==BR[BR_KEYS[i-1]].group){const h=document.createElement("div");h.className="grp";h.innerHTML=({14:"Catcher's exception <span>· runner from 3B breaks early</span>",13:"Read the runner at 3B <span>· what does he do?</span>",12:"Pickoff <span>· timing pick to 1B</span>",10:"Where is the ball hit? <span>· relay home</span>",11:"Option <span>· runner from 1B will score</span>",9:"Where is the ball hit? <span>· sure double, maybe a triple</span>",8:"Where is the ball hit? <span>· routine base hit</span>",7:"Pickoff <span>· back-pick the runner at 1B</span>",6:"Pickoff <span>· back-pick the runner at 3B</span>",1:"Go to 1B <span>· sure out, then look behind the lead runner</span>",2:"Go to 2B <span>· take the lead runner</span>",3:"Go to 3B <span>· take the lead runner</span>",4:"Go to 3B <span>· whoever fields it throws to 3B</span>",5:"No play at 3B <span>· 2B is covering 1B</span>"})[BR[k].group];$("branches").appendChild(h);}
+      const b=document.createElement("button"); b.className="branch"+(k===state.branch?" on":""); b.dataset.k=k;
+      b.innerHTML=`${BR[k].title}<small>${BR[k].sub}</small>`; b.onclick=()=>setBranch(k); $("branches").appendChild(b);
+    });
+  }
+  buildBranches();
+  function buildSteps(){ $("steps").innerHTML=""; titlesFor(state.branch).forEach((p,i)=>{const s=document.createElement("div");s.className="step";s.title=p;s.onclick=()=>{stop();animateTo(i)};$("steps").appendChild(s);}); }
+  buildSteps();
+  ["ALL"].concat(DEF).forEach(p=>{
+    const b=document.createElement("button"); b.className="pos"+(p==="ALL"?" on":""); b.dataset.pos=p; b.textContent=p==="ALL"?"All":p;
+    if(UNCONFIRMED[p]) b.title="Not in notes yet";
+    b.onclick=()=>selectPos(p==="ALL"?null:p); $("positions").appendChild(b);
+  });
+
+  function stop(){ state.playing=false; $("play").textContent="▶ Play"; clearTimeout(state.timer); }
+  function play(){
+    if(state.playing){ stop(); return; }
+    state.playing=true; $("play").textContent="❚❚ Pause";
+    const run=()=>{
+      if(!state.playing) return;
+      if(state.phase>=F.length-1){ stop(); return; }
+      animateTo(state.phase+1, ()=>{ state.timer=setTimeout(run, 900*state.speed); });
+    };
+    if(state.phase>=F.length-1){ jumpTo(0); state.timer=setTimeout(run,500); } else run();
+  }
+  $("play").onclick=play;
+  $("next").onclick=()=>{stop(); if(state.phase<F.length-1) animateTo(state.phase+1);};
+  $("back").onclick=()=>{stop(); if(state.phase>0) jumpTo(state.phase-1);};
+  $("reset").onclick=()=>{stop(); jumpTo(0);};
+  document.querySelectorAll("[data-speed]").forEach(b=>b.onclick=()=>{
+    state.speed=+b.dataset.speed; document.querySelectorAll("[data-speed]").forEach(x=>x.classList.toggle("on",x===b));
+  });
+
+  setPositions(state.cur); applyHighlight(); renderText();
+
+  function setSit(k, mode){
+    const S=SITS[k]; if(S.forceMode) mode=S.forceMode; if(S.allowModes && !S.allowModes.includes(mode)) mode=S.allowModes[0]; state.mode = mode||state.mode;
+    state.sit=k; PRE=S.PRE; SQUARE=S.SQUARE; BR=S.BR; BR_KEYS=Object.keys(BR); JOBS=S.JOBS; NAMES2=S.NAMES2; SHARED_NARR=S.SHARED;
+    state.hidden = S.allowModes ? (mode==="123" ? {} : {R3:1}) : S.hidden || (k==="1B" ? {R2:1,R3:1} : (mode==="12" ? {R3:1} : {R1:1,R3:1}));
+    document.querySelectorAll(".chip[data-sit]").forEach(c=>{ c.classList.toggle("on", c.dataset.mode===state.mode); c.disabled = S.allowModes ? !S.allowModes.includes(c.dataset.mode) : S.forceMode ? c.dataset.mode!==S.forceMode : (c.dataset.mode==="3"||c.dataset.mode==="123"||c.dataset.mode==="13"); });
+    $("runnerRow").classList.toggle("hide", S.topic==="cut"||S.topic==="dbl");
+    $("callLabel").dataset.x="";
+    $("callLabel").textContent = (S.topic==="cut"||S.topic==="dbl") ? "Situation" : "Call";
+    document.querySelectorAll(".chip.topic").forEach(c=>c.classList.toggle("on", c.dataset.topic===S.topic));
+    document.querySelectorAll(".chip.call").forEach(c=>{ c.classList.toggle("hide", c.dataset.topic!==S.topic); c.classList.toggle("on", c.dataset.call===(S.callId||S.call)); });
+    $("callname").textContent = S.call; $("kind").textContent = S.kind;
+    $("sub").innerHTML = S.sub;
+    document.querySelectorAll("#view-keys > .grid").forEach(g=>g.classList.toggle("hide", g.id!==S.keys));
+    buildBranches(); setBranch(BR_KEYS[0]); applyHighlight(); renderJob();
+    PB("Viewed", playName(k), curTab());
+    if(window.__startQuiz) window.__startQuiz();
+  }
+  state.mode="1";
+  const CALLMAP = {WHITE1:"W1", WHITE2:"W2", GRAY:"G", HERLEY:"H", CUT0:"C0", CUT1:"C1", CUT2:"C2", CUT3:"C3", CUT4:"C4", TBD:"T", FT1:"F1", FT2:"F2"};
+  function redForMode(){ if(state.mode==="12") setSit("2B","12"); else if(state.mode==="2") setSit("2B","2"); else setSit("1B","1"); }
+  document.querySelectorAll(".chip[data-sit]").forEach(c=>c.onclick=()=>{ const cur=SITS[state.sit]; if(cur.allowModes && cur.allowModes.includes(c.dataset.mode)) setSit(state.sit, c.dataset.mode); else setSit(c.dataset.sit, c.dataset.mode); });
+  document.querySelectorAll(".chip.call").forEach(c=>c.onclick=()=>{
+    const call=c.dataset.call;
+    if(CALLMAP[call]) setSit(CALLMAP[call]); else redForMode();
+  });
+  document.querySelectorAll(".chip.topic").forEach(c=>c.onclick=()=>{
+    const t=c.dataset.topic;
+    if(t==="bunt"){ state.mode="1"; redForMode(); } else if(t==="pick") setSit("G"); else if(t==="fat") setSit("F1"); else if(t==="dbl") setSit("C3"); else setSit("C0");
+  });
+
+  // ---------- Tabs ----------
+  document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
+    document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===t));
+    ["watch","study","keys"].forEach(v=>$("view-"+v).classList.toggle("hide",v!==t.dataset.view));
+    if(t.dataset.view!=="watch") stop();
+    PB("Tab", playName(state.sit), t.textContent.trim());
+  });
+
+  // ---------- Study / quiz ----------
+  const Q_1 = [
+    {s:"RED · runner on 1B", q:"When does our motion start?", a:"When the batter squares", w:["When the pitcher comes set","When the ball hits the bat","When the coach yells \"bunt\""], why:"Motion starts on the square. That's why reading his feet and hands before the pitch matters."},
+    {s:"Pre-pitch read", q:"Which of these is a tell that a bunt might be coming?", a:"He's farther up in the box than normal", w:["He takes a big practice swing","He's deeper in the box than normal","He looks at the third base coach once"], why:"Look for feet farther up in the box, hands closer to the body, and where we are in the lineup."},
+    {s:"RED · runner on 1B", q:"You're the third baseman and we expect a bunt. How do you set up and crash?", a:"Cheat in closer to the line, then crash straight at home", w:["Play deep and wait for the ball","Crash along the foul line in foul territory","Stay on the bag until the ball is bunted"], why:"3B cheats in toward the line and crashes straight at home. Nobody goes into foul territory unless it's to back up a throw.", show:"3B"},
+    {s:"RED · runner on 1B", q:"What is the pitcher responsible for fielding?", a:"In front of the mound and toward the 1B line", w:["Everything on the 3B side","Only bunts right back to him","Nothing. He covers 1B every time"], why:"P owns the area in front of the mound and toward the 1B line."},
+    {s:"RED · runner on 1B", q:"You're the catcher. What's your job?", a:"Field anything you can and be the vocal call on where the ball goes", w:["Stay at the plate no matter what","Run up the line to back up 1B","Cover 3B"], why:"C fields what he can and is the vocal call on where the ball goes.", show:"C"},
+    {s:"3B fields the bunt", q:"You're the pitcher. Where do you go?", a:"Rotate over and cover 3B", w:["Cover 1B","Back up the throw to 1B","Cover home"], why:"If 3B fields it, P rotates over to cover 3B.", show:"3B"},
+    {s:"RED · runner on 1B", q:"You're the third baseman and you didn't field the ball. What do you do?", a:"Retreat back and cover 3B", w:["Keep crashing toward home","Cover 2B","Back up the pitcher"], why:"Anytime 3B doesn't field the ball, he retreats to 3B.", show:"P"},
+    {s:"RED · runner on 1B", q:"You're the first baseman. When do you come off the bag to field the bunt?", a:"When it's bunted hard to your right and gets past the pitcher", w:["On every bunt to the right side","As soon as the batter squares","Never. You always stay on the bag"], why:"1B holds his ground unless it's bunted hard to his right and gets past the pitcher.", show:"1B-P"},
+    {s:"1B fields the bunt", q:"Who covers the 1B bag first?", a:"The pitcher", w:["The second baseman","The right fielder","The catcher"], why:"P races to 1B for the throw or flip. If he can't get there, 2B covers.", show:"1B-P"},
+    {s:"1B fields · P can't get there", q:"Who has to recognize it and cover 1B?", a:"The second baseman", w:["The shortstop","The right fielder","Nobody. 1B has to run it to the bag"], why:"2B has to read that P won't make it and get to the bag.", show:"1B-2B"},
+    {s:"RED · runner on 1B", q:"You're the right fielder. What's your job?", a:"Extra backup on any play at 1B", w:["Back up 2B","Hold your spot in right","Cover 1B if the first baseman leaves"], why:"RF is the additional backup on any play at 1B."},
+    {s:"RED · runner on 1B", q:"You're the shortstop. What's your job?", a:"Rotate to the 2B bag", w:["Back up 3B","Crash toward home","Back up the throw to 1B"], why:"SS rotates to 2B. He takes the force on the lead runner or the throw behind him."},
+    {s:"RED · runner on 1B", q:"You're the second baseman. Where is your backup spot?", a:"Edge of the infield dirt, lined up with wherever the throw is coming from", w:["Directly on the 1B bag","Shallow right field, no matter where the throw comes from","Behind 2B"], why:"2B sets up at the edge of the dirt, lined up with the throw."},
+    {s:"RED · runner on 1B", q:"You're the center fielder. What's your job?", a:"Back up any throw to 2B, lined up with the thrower", w:["Hold your position","Back up 3B","Back up 1B"], why:"CF backs up throws to 2B and lines up with whoever is throwing."},
+    {s:"RED · runner on 1B", q:"You're the left fielder. What's your job?", a:"Rotate around toward 3B into a backup position", w:["Back up 2B","Hold your spot in left","Come in to shallow left"], why:"LF rotates around to back up 3B."},
+    {s:"Go to 2B?", q:"Which of these bunts do we take to 2B for the lead runner?", a:"Bunted hard right back to the pitcher", w:["Soft bunt down the 3B line","Bunt pushed hard to 1B's right, past the pitcher","Soft bunt toward the 1B line that P fields on the run"], why:"We go to 2B on a hard bunt back to P, right in front of C, very hard at a crashing 3B, or a pop-up we let drop.", show:"P-hard"},
+    {s:"Go to 2B?", q:"The ball is bunted very hard at the 3B while he's crashing. Where does the ball go?", a:"2B, for the lead runner", w:["1B, for the sure out","3B","Hold it"], why:"Hard at an aggressively crashing 3B is one of our go-to-2B plays.", show:"3B-hard"},
+    {s:"Pop-up", q:"The bunt is popped up softly. The runner on 1B is fast and the batter is slow. What do we usually do?", a:"Let it drop and take the force on the lead runner at 2B", w:["Catch it and throw to 1B for a double play","Catch it and hold the ball","Let it drop and throw to 1B"], why:"The lead runner had to freeze. With a fast runner and a slow batter, we let it fall and get him at 2B.", show:"pop"},
+    {s:"Pop-up", q:"The bunt is popped up softly. The runner is slow and the batter is fast. What do we do?", a:"Always catch it", w:["Let it drop and go to 2B","Let it drop and go to 1B","Let it roll foul"], why:"Slow runner and fast batter: we always catch the pop-up."},
+    {s:"After the out at 1B", q:"We just got the out on the trail runner. What should we be looking to do?", a:"Throw behind the lead runner", w:["Hold the ball and call time","Throw home","Throw to 3B"], why:"Any time we get the out on the trail runner, look to throw behind the lead runner.", show:"3B"}
+  ];
+  const Q_2 = [
+    {s:"Lead runner on 2B", q:"Who is the primary crasher?", a:"First baseman", w:["Third baseman","Pitcher","Catcher"], why:"With the lead runner on 2B (or 1st and 2nd), 1B and 3B switch roles. 1B is the primary crasher.", show:"1B"},
+    {s:"Lead runner on 2B", q:"Who is the primary cover at 1B?", a:"Second baseman", w:["Right fielder","Pitcher","Shortstop"], why:"2B is the primary cover of the 1B bag.", show:"P-2B"},
+    {s:"Lead runner on 2B", q:"What is the pitcher responsible for fielding?", a:"In front of the mound and toward the 3B line", w:["In front of the mound and toward the 1B line","Only bunts right back to him","Nothing. He covers 3B"], why:"With the lead runner on 2B, P owns the area in front of the mound and toward the 3B line."},
+    {s:"Lead runner on 2B", q:"You're the third baseman. What's your job?", a:"Stay even with the bag. Only crash if it's bunted hard past the pitcher on your side", w:["Crash on every bunt","Cover 1B","Back up the catcher"], why:"3B stays at the bag and only crashes on a hard bunt past the pitcher on the 3B side of the mound.", show:"3B-crash"},
+    {s:"Lead runner on 2B", q:"You're the first baseman. You crashed but P fielded it, and you can get back quickly. What do you do?", a:"Get back and cover 1B", w:["Keep going to cover home","Back up the throw","Cover 2B"], why:"If 1B isn't fielding it and can get back quickly, he covers 1B.", show:"P-1B"},
+    {s:"Lead runner on 2B", q:"You're the second baseman and 1B got back to cover. Where do you go?", a:"A backup spot at the edge of the dirt, lined up with the throw", w:["Stay on the bag with him","Cover 2B","Back up 3B"], why:"When 1B covers, 2B stays in a backup spot lined up with the throw.", show:"P-1B"},
+    {s:"Lead runner on 2B", q:"You're the shortstop. What's your job?", a:"Cover 2B", w:["Cover 3B","Back up 3B","Crash toward home"], why:"SS still covers 2B."},
+    {s:"Runners on 1st & 2nd", q:"Runners on 1st and 2nd, bunt in order. Which setup do we run?", a:"The same as lead runner on 2B", w:["The same as lead runner on 1B","No bunt defense, play back","Wheel play"], why:"Lead runner on 2B and runners on 1st and 2nd use the same bunt defense."},
+    {s:"Lead runner on 2B", q:"The ball is bunted hard past the pitcher on the 3B side of the mound. Who fields it?", a:"Third baseman", w:["First baseman","Shortstop","Catcher"], why:"That's the one time 3B crashes in this setup.", show:"3B-crash"},
+    {s:"Lead runner on 2B", q:"You're the right fielder. What's your job?", a:"Extra backup on any play at 1B", w:["Back up 2B","Cover 1B","Hold your spot in right"], why:"The outfield backups are the same. RF is the extra backup at 1B."},
+    {s:"Lead runner on 2B", q:"You're the catcher. What's your job?", a:"Field anything you can and be the vocal call on where the ball goes", w:["Cover 3B","Stay at the plate no matter what","Back up 1B"], why:"The catcher's role doesn't change."},
+    {s:"Go to 3B?", q:"Which of these bunts do we take to 3B for the lead runner?", a:"Bunted hard to the 1B", w:["Soft bunt toward the 1B line","Hard past the pitcher on the 3B side","Soft bunt in front of the mound toward the 3B line"], why:"We go to 3B on a hard bunt to P, a hard bunt to 1B, or a soft bunt right in front of C.", show:"1B-hard3"},
+    {s:"Go to 3B?", q:"The ball is bunted softly right in front of the catcher. Where does it go?", a:"3B, for the lead runner", w:["1B, for the sure out","2B","Hold it"], why:"Soft right in front of C is one of our go-to-3B plays.", show:"C-soft3"},
+    {s:"Go to 3B?", q:"The ball is bunted hard to the pitcher. Where does it go?", a:"3B, for the lead runner", w:["1B, for the sure out","2B","Home"], why:"Hard to P: we go to 3B for the lead runner.", show:"P-hard3"},
+    {s:"Runners on 1st & 2nd", q:"Runners on 1st and 2nd. You're the first baseman. Do you hold the runner?", a:"No. Play up and crash", w:["Yes, hold him on","Play behind him","Cover 2B"], why:"Even with 1st and 2nd, 1B plays up and crashes."},
+    {s:"After the out at 1B", q:"We just got the out on the trail runner, and the lead runner rounded 3B. What do we do?", a:"Throw behind him to 3B", w:["Hold the ball","Throw to 2B","Throw home"], why:"Any time we get the out on the trail runner, look to throw behind the lead runner.", show:"1B"}
+  ];
+  const Q_W = [
+    {s:"WHITE", q:"When do we run WHITE?", a:"Only with runners on 1st and 2nd", w:["Any time there's a runner on 1B","Runner on 2B only","Bases loaded"], why:"WHITE is our wheel play, and we only run it with runners on 1st and 2nd."},
+    {s:"WHITE", q:"What's the goal when we run WHITE?", a:"Get the lead runner at 3B", w:["Get the sure out at 1B","Turn a double play at 2B","Pick the runner off 2B"], why:"The goal of WHITE is the lead runner at 3B. How far we sell out depends on WHITE1 or WHITE2."},
+    {s:"WHITE1 vs WHITE2", q:"Which version is an absolute sell-out, with nobody covering 1B?", a:"WHITE2", w:["WHITE1","Both","Neither"], why:"WHITE2 is an absolute sell-out. WHITE1 still has 2B covering 1B, so we can take the out there if we need to."},
+    {s:"WHITE2", q:"What do we usually do before we run WHITE2?", a:"Pick off to 2B once or twice", w:["Step off and throw to 1B","Pitch out","Nothing. We run it on the first pitch"], why:"We typically pick off to 2B at least once, if not twice, to set it up."},
+    {s:"WHITE2", q:"What keys the play in WHITE2?", a:"2B crashes to the 2B bag like it's one more pickoff, right before the SS breaks", w:["The catcher's signal","The batter squaring","The pitcher stepping off"], why:"2B's fake crash makes the runner react back to the bag, and that's when SS breaks."},
+    {s:"WHITE", q:"When does the pitcher deliver?", a:"On the SS's break to 3B", w:["When the batter squares","After the 2B gets to the bag","On the catcher's call"], why:"P delivers on the SS's break."},
+    {s:"WHITE", q:"Who covers 3B?", a:"The shortstop", w:["The third baseman","The left fielder","The pitcher"], why:"SS breaks for 3B and covers it. 3B is crashing hard.", show:"3B"},
+    {s:"WHITE", q:"Who crashes hard?", a:"1B, 3B and P", w:["Only 3B","1B and 2B","3B and SS"], why:"1B, 3B and the pitcher all crash hard."},
+    {s:"WHITE", q:"You're the catcher and you field the bunt. Where are you throwing?", a:"Come up throwing to 3B", w:["1B","2B","Hold it"], why:"Whoever fields it throws to 3B, and that includes the catcher.", show:"C"},
+    {s:"WHITE", q:"You're the left fielder. What's your job?", a:"Rotate hard to back up any throw to 3B", w:["Back up 2B","Hold your spot","Come in to shallow left"], why:"LF rotates hard to back up the throw to 3B.", show:"1B"},
+    {s:"WHITE", q:"You're the center fielder. What's your job?", a:"Back up anything to 2B", w:["Back up 3B","Back up 1B","Cover 2B"], why:"CF backs up anything to 2B."},
+    {s:"WHITE2", q:"In WHITE2, is there a play at 1B?", a:"No. The bag will likely be uncovered", w:["Yes, 2B covers it","Yes, RF covers it","Yes, P covers it"], why:"In WHITE2, 2B is selling the pickoff at 2B, so 1B is likely uncovered. RF rotates down, but there's no play there."},
+    {s:"WHITE1", q:"How is WHITE1 different from WHITE2?", a:"2B never fakes the pickoff. He sprints to cover 1B on the SS's break", w:["SS stays at short","P throws a pitchout","3B covers 3B"], why:"In WHITE1, everything starts on the SS's break, and 2B sprints over to cover 1B."},
+    {s:"WHITE1", q:"In WHITE1, what if there's no play at 3B?", a:"Get the out at 1B. 2B is covering", w:["Hold the ball","Throw to 2B","Throw home"], why:"2B covering 1B lets P, C, 1B or 3B take the out at 1B if there's no play at 3B.", show:"no3"}
+  ];
+  const Q_G = [
+    {s:"GRAY", q:"When do we run GRAY?", a:"Runner on 3B, and we think they might squeeze", w:["Runners on 1st and 2nd, bunt in order","Any time there's a runner on 2B","Bases loaded, two outs"], why:"GRAY is a pickoff off our bunt coverage for when we think they're squeezing the runner home."},
+    {s:"GRAY", q:"Where does the third baseman start?", a:"Up on the grass", w:["Even with the bag","Deep behind the bag","On the bag holding the runner"], why:"3B starts up on the grass."},
+    {s:"GRAY", q:"Why does the 3B start up on the grass?", a:"To encourage the runner to come down the line with him", w:["To field the squeeze faster","To block the runner's view of the catcher","To be closer to the mound for a pickoff"], why:"His position invites the runner to come down the line with him, so he's farther off the bag for the back-pick."},
+    {s:"GRAY", q:"When does the 3B crash to home?", a:"As the pitcher starts his delivery", w:["When the batter squares","After the pitch is caught","On the catcher's sign"], why:"3B crashes as P starts his delivery, and SS rotates at the same time."},
+    {s:"GRAY", q:"Who covers 3B?", a:"The shortstop", w:["The left fielder","The pitcher","The third baseman"], why:"SS rotates hard to cover the 3B bag.", show:"pick3"},
+    {s:"GRAY", q:"What does the pitcher throw?", a:"A pitchout", w:["A fastball for a strike","A pickoff to 3B","A breaking ball in the dirt"], why:"P throws a pitchout so C can back-pick."},
+    {s:"GRAY", q:"You're the catcher. What's your job?", a:"Receive the pitchout and back-pick the runner at 3B", w:["Throw to 1B","Throw to 2B","Hold the ball"], why:"C back-picks the runner at 3B.", show:"pick3"},
+    {s:"GRAY", q:"What do the 1B and 2B do?", a:"1B crashes, and 2B rotates over to cover 1B", w:["Both hold their spots","1B holds, 2B covers 2B","2B crashes, 1B covers"], why:"It has to look like our bunt coverage: 1B crashes and 2B rotates to 1B."},
+    {s:"GRAY", q:"You're the left fielder. What's your job?", a:"Get into position to back up any throw to 3B", w:["Back up 2B","Hold your spot","Come in to cover 3B"], why:"LF backs up any throw to the 3B bag.", show:"pick3"}
+  ];
+  const Q_H = [
+    {s:"HERLEY", q:"When do we run HERLEY?", a:"Runners on 1st and 2nd, and we're expecting a bunt", w:["Runner on 3B, squeeze expected","Runner on 1B only, two outs","Bases loaded"], why:"HERLEY is a pickoff off our bunt coverage with runners on 1st and 2nd."},
+    {s:"HERLEY", q:"What does the first baseman do before the pitch?", a:"Creep up aggressively", w:["Hold the runner on the bag","Play deep behind the runner","Cover 2B"], why:"1B creeps up aggressively to get the runner off the bag with him."},
+    {s:"HERLEY", q:"Who covers 1B for the back-pick?", a:"The second baseman", w:["The first baseman","The right fielder","The pitcher"], why:"2B is already creeping like he's rotating to 1B. On the pitchout, he crashes hard to the bag.", show:"pick1"},
+    {s:"HERLEY", q:"What does the pitcher throw?", a:"A pitchout", w:["A pickoff to 1B","A strike","A pickoff to 2B"], why:"P throws a pitchout so C can back-pick at 1B."},
+    {s:"HERLEY", q:"You're the catcher. What's your job?", a:"Receive the pitchout and back-pick the runner at 1B", w:["Back-pick at 3B","Throw to 2B","Hold the ball"], why:"C back-picks the runner at 1B.", show:"pick1"},
+    {s:"HERLEY", q:"What do the 3B and SS do?", a:"3B holds at 3B, and SS stays near 2B", w:["Both crash","3B crashes, SS covers 3B","SS covers 1B"], why:"3B holds his ground at 3B, and SS stays in the vicinity of 2B."},
+    {s:"HERLEY", q:"You're the right fielder. What's your job?", a:"Back up at 1B, lined up with the catcher's throw", w:["Move in to shallow right","Back up 2B","Hold your spot"], why:"RF backs up the throw at 1B, lined up with the catcher.", show:"pick1"},
+    {s:"HERLEY", q:"You're the center fielder. What's your job?", a:"Move in toward shallow CF", w:["Back up 1B","Back up 3B","Hold your spot"], why:"CF moves in toward shallow CF."},
+    {s:"HERLEY", q:"You're the left fielder. What's your job?", a:"Back up any throw to 3B", w:["Back up 1B","Move in to shallow left","Cover 3B"], why:"LF moves into a backup position for any throw to 3B."}
+  ];
+  const _QG_add = {s:"GRAY", q:"You're the center or right fielder. What do you do on GRAY?", a:"Move in toward the infield, but not all the way", w:["Hold your spot","Come all the way in to the infield","Back up 3B"], why:"It's a pitchout, so the batter shouldn't make contact, but he could flare one out there."};
+  Q_G.push(_QG_add);
+  const Q_C0 = [
+    {s:"Nobody on · hit to LF or CF", q:"Routine base hit to LF or CF with nobody on. Who takes the cutoff?", a:"The shortstop", w:["The second baseman","The first baseman","Whoever is closest"], why:"On a hit to LF or CF, SS takes the cutoff and 2B covers 2B.", show:"CF"},
+    {s:"Nobody on · hit to RF", q:"Routine base hit to RF with nobody on. Who takes the cutoff, and who covers 2B?", a:"2B takes the cutoff, and SS covers 2B", w:["SS takes the cutoff, and 2B covers 2B","1B takes the cutoff, and 2B covers 2B","Nobody. RF throws straight to 2B"], why:"On a hit to RF, 2B goes out for the cutoff and SS covers the bag.", show:"RF"},
+    {s:"Nobody on", q:"You're the first baseman. What's your job?", a:"Hover near the bag, make sure the runner touches it, and cover it if he rounds too far", w:["Go out as a cutoff","Back up the throw to 2B","Cover 2B"], why:"1B hovers without interfering, watches the runner touch the bag, and covers if he rounds too far."},
+    {s:"Nobody on", q:"Where does the pitcher go?", a:"Rotate to back up toward 3B, in foul territory", w:["Cover 1B","Back up home","Stay on the mound"], why:"P rotates to back up toward 3B in foul territory."},
+    {s:"Nobody on", q:"Where does the catcher go?", a:"At least halfway down the 1B line", w:["Stay home","Back up 3B","Cover 1B"], why:"C goes halfway down the 1B line to back up any throw behind the runner at 1B."},
+    {s:"Nobody on · hit to RF", q:"Ball is hit to RF. You're the left fielder. Where do you go?", a:"Shallow LF, to back up an overthrow from RF to 2B", w:["Back up RF","Stay in left","Back up 3B"], why:"CF backs up RF. LF works to shallow LF for an overthrow to 2B.", show:"RF"},
+    {s:"Nobody on · hit to LF", q:"Ball is hit to LF. You're the right fielder. Where do you go?", a:"Shallow RF, to back up an overthrow from LF to 2B", w:["Back up LF","Stay in right","Back up 1B"], why:"CF backs up LF. RF moves to shallow RF to back up an overthrow to 2B.", show:"LF"},
+    {s:"Nobody on · hit to CF", q:"Ball is hit to CF. What do LF and RF do?", a:"Both work into backup positions behind CF", w:["Both stay put","Both come in to cover bases","LF backs up 3B, RF backs up 1B"], why:"On a hit to CF, the other two outfielders back up.", show:"CF"}
+  ];
+  const Q_C1 = [
+    {s:"Runner on 1B", q:"Routine base hit with a runner on 1B. Where are we anticipating the play?", a:"At 3B", w:["At 2B","At home","At 1B"], why:"With a runner on 1B, we're anticipating the play at 3B."},
+    {s:"Runner on 1B", q:"Who takes the cutoff?", a:"The shortstop, on all cutoffs", w:["The third baseman","The second baseman","The first baseman"], why:"SS takes all cutoffs, lined up with 3B.", show:"CF"},
+    {s:"Runner on 1B", q:"You're the pitcher. What's your job?", a:"Back up any throw to 3B", w:["Back up home","Cover 1B","Stay on the mound"], why:"P backs up any throw to 3B.", show:"LF"},
+    {s:"Runner on 1B", q:"You're the first baseman. What's your job?", a:"Hang around the bag and watch for the runner's contact with the bag", w:["Go out as the cutoff","Cover 2B","Back up 3B"], why:"1B hangs around the bag and makes sure the runner touches it."},
+    {s:"Runner on 1B", q:"What's the rule for the outfielders on a base hit?", a:"Always back up the fielder next to you", w:["Everyone runs to the ball","Hold your position","Back up 3B"], why:"Outfielders always back up the fielder next to them.", show:"RF"},
+    {s:"Cutoff principle", q:"The ball is hit in front of the outfielder. How deep should the cutoff man take the cut?", a:"As deep as possible", w:["As close to the base as possible","Right on the edge of the infield grass","Wherever he can get fastest"], why:"Deep means a slight overthrow is still a strong 1- or 2-hop throw to the base, and he has more time to decide whether to cut it or fake the cut.", show:"CF"},
+    {s:"Runner on 1B", q:"Who covers 3B?", a:"The third baseman", w:["The shortstop","The pitcher","The left fielder"], why:"3B covers his bag. That's where we're anticipating the play."}
+  ];
+  const Q_C2 = [
+    {s:"Runner on 2B", q:"Routine base hit with a runner on 2B. Where are we anticipating the play?", a:"At home", w:["At 3B","At 2B","At 1B"], why:"With a runner on 2B, we're anticipating the play at home."},
+    {s:"Runner on 2B · hit to LF", q:"Ball is hit to LF. Who is the cutoff?", a:"The third baseman", w:["The first baseman","The shortstop","The pitcher"], why:"On a hit to LF, 3B is the cutoff for the throw home.", show:"LF"},
+    {s:"Runner on 2B · hit to LF", q:"Ball is hit to LF. Who covers 3B?", a:"The shortstop", w:["The left fielder","The pitcher","Nobody"], why:"3B is the cutoff, so SS covers 3B.", show:"LF"},
+    {s:"Runner on 2B · hit to CF or RF", q:"Ball is hit to CF or RF. Who is the cutoff for the throw home?", a:"The first baseman", w:["The third baseman","The shortstop","The second baseman"], why:"On a hit to CF or RF, 1B becomes the cutoff.", show:"RF"},
+    {s:"Runner on 2B · hit to CF or RF", q:"Ball is hit to CF or RF. What does the second baseman do?", a:"Go out as the cutoff for a throw to 2B", w:["Cover 1B","Cover 2B","Back up home"], why:"2B goes out as a cutoff for a throw to 2B. SS covers 2B.", show:"RF"},
+    {s:"Cutoff principle", q:"Why does the cutoff man want to be deep?", a:"An overthrow is still a strong 1- or 2-hop throw, and he has more time to decide whether to cut it or fake the cut", w:["So the outfielder doesn't have to throw as far","So he can back up the catcher","So he's closer to the runner for a tag"], why:"Both reasons: a better throw if the ball gets by him, and more time to read the play in front of him.", show:"RF"},
+    {s:"Runner on 2B", q:"You're the pitcher. What's your job?", a:"Back up any throw to the plate", w:["Back up 3B","Be the cutoff","Cover 1B"], why:"P backs up any throw to the plate."},
+    {s:"Runner on 2B · hit to RF", q:"Ball is hit to RF. You're the left fielder. What's your job?", a:"Back up a throw to 3B", w:["Back up RF","Come in to shallow left","Back up home"], why:"LF backs up a throw to 3B, and CF backs up RF.", show:"RF"}
+  ];
+  Object.assign(SITS["1B"],{Q:Q_1}); Object.assign(SITS["2B"],{Q:Q_2}); SITS.W1.Q=Q_W; SITS.W2.Q=Q_W; SITS.G.Q=Q_G; SITS.H.Q=Q_H;
+  SITS.C0.Q=Q_C0; SITS.C1.Q=Q_C1; SITS.C2.Q=Q_C2;
+  SITS.F1.Q = [
+    {s:"Cut 1", q:"On Cut 1, who is the cut man?", a:"The second baseman", w:["The shortstop","The pitcher","The first baseman"], why:"On Cut 1, 2B sprints in front of the bag and is the cut."},
+    {s:"Cut 1", q:"Where does the 2B go?", a:"About 10 feet in front of the 2B bag", w:["To the 2B bag","Behind 2B to back up","To cover 1B"], why:"2B sprints from double-play depth to about 10 feet in front of the bag.", show:"home"},
+    {s:"Cut 1", q:"Where are the 2B's eyes while he gets there?", a:"On the runner at 3B", w:["On the runner stealing 2B","On the catcher","On the ball"], why:"His read on the runner at 3B decides everything."},
+    {s:"Cut 1", q:"The runner at 3B breaks for home on the throw down. What does 2B do?", a:"Cut it and throw him out at the plate", w:["Let it go to the SS","Cut it and throw to 3B","Cut it and hold it"], why:"Runner breaks → cut it and throw home.", show:"home"},
+    {s:"Cut 1", q:"The runner at 3B is too far off the bag. What can 2B do?", a:"Cut it and throw to 3B", w:["Let it go through","Throw home","Hold the ball"], why:"If he's too far off, cut it and catch him off the bag at 3B.", show:"third"},
+    {s:"Cut 1", q:"The runner at 3B has a short lead and doesn't budge. What does 2B do?", a:"Let the throw go through to the SS", w:["Cut it and throw home","Cut it and throw to 3B","Cut it and hold it"], why:"He doesn't budge → let it through, and SS tags the runner stealing 2B.", show:"hold"},
+    {s:"Cut 1", q:"Who covers 2B for the steal?", a:"The shortstop", w:["The second baseman","The center fielder","The pitcher"], why:"SS covers 2B while 2B is the cut."},
+    {s:"1st & 3rd", q:"Where does the catcher aim his throw down?", a:"On a line at the pitcher's head, as if he were still on the mound", w:["High over the pitcher","Right at the bag, on a bounce","Toward the shortstop's side"], why:"C throws on a line at the pitcher's head. The pitcher gets out of the lane."},
+    {s:"1st & 3rd", q:"When does the catcher NOT throw down to 2B?", a:"When he sees the runner from 3B breaking as he comes out of his stance", w:["When the runner from 1B gets a great jump","When the pitcher is in the way","Never. He always throws to 2B"], why:"If he sees the runner from 3B breaking, he pump fakes to 2B and/or throws right down to 3B.", show:"early"},
+    {s:"1st & 3rd", q:"You're the left fielder. What's your job?", a:"Back up throws to 3B, ready to join a rundown", w:["Hold your position","Back up 2B","Back up 1B"], why:"LF backs up 3B, and RF backs up 1B. Both are ready to join a rundown."},
+    {s:"1st & 3rd", q:"You're the right fielder. What's your job?", a:"Back up throws to 1B, ready to join a rundown", w:["Back up 2B","Hold your position","Back up 3B"], why:"RF backs up throws to 1B and is ready to join a rundown."},
+    {s:"Cut 1", q:"You're the center fielder. What's your job?", a:"Aggressively back up the throw to 2B", w:["Hold your position","Back up 3B","Cover 2B"], why:"CF needs to be aggressively backing up."}
+  ];
+  SITS.F2.Q = [
+    {s:"Cut 2", q:"On Cut 2, who is the cut man?", a:"The shortstop", w:["The second baseman","The pitcher","The third baseman"], why:"Cut 2 is the same play as Cut 1, but SS is the cut."},
+    {s:"Cut 2", q:"You're the SS. When the runner from 1B steals, where do you go?", a:"1 to 2 feet in front of the 2B bag", w:["10 feet in front of the bag","Right on the bag","Behind the bag"], why:"SS runs to 1 to 2 feet in front of the bag and looks at the runner at 3B.", show:"hold"},
+    {s:"Cut 2", q:"The runner at 3B breaks. What does SS do?", a:"Keep coming forward, intercept the throw and redirect it home", w:["Stay on the bag and tag","Let it go to 2B","Throw to 3B"], why:"Runner breaks → intercept and throw home.", show:"home"},
+    {s:"Cut 2", q:"The runner at 3B holds. What does SS do?", a:"Receive the throw and tag the runner stealing 2B", w:["Intercept it and throw home","Throw to 3B","Let it go to CF"], why:"Runner holds → receive it and make the tag.", show:"hold"},
+    {s:"Cut 2", q:"You're the second baseman. What's your job on Cut 2?", a:"Rotate behind 2B into your normal backup position", w:["Sprint in front of the bag","Cover 2B","Cover 1B"], why:"On Cut 2, 2B rotates behind the bag to back up."},
+    {s:"1st & 3rd", q:"Where does the catcher aim his throw down?", a:"On a line at the pitcher's head, as if he were still on the mound", w:["High over the pitcher","Right at the bag, on a bounce","Toward the shortstop's side"], why:"C throws on a line at the pitcher's head. The pitcher gets out of the lane."},
+    {s:"1st & 3rd", q:"When does the catcher NOT throw down to 2B?", a:"When he sees the runner from 3B breaking as he comes out of his stance", w:["When the runner from 1B gets a great jump","When the pitcher is in the way","Never. He always throws to 2B"], why:"If he sees the runner from 3B breaking, he pump fakes to 2B and/or throws right down to 3B.", show:"early"},
+    {s:"1st & 3rd", q:"You're the left fielder. What's your job?", a:"Back up throws to 3B, ready to join a rundown", w:["Hold your position","Back up 2B","Back up 1B"], why:"LF backs up 3B, and RF backs up 1B. Both are ready to join a rundown."},
+    {s:"1st & 3rd", q:"You're the right fielder. What's your job?", a:"Back up throws to 1B, ready to join a rundown", w:["Back up 2B","Hold your position","Back up 3B"], why:"RF backs up throws to 1B and is ready to join a rundown."},
+    {s:"Cut 1 vs Cut 2", q:"What's the difference between Cut 1 and Cut 2?", a:"Who the cut man is: 2B on Cut 1, SS on Cut 2", w:["Which runner is stealing","Whether the catcher throws","Where the pitcher goes"], why:"Same play. On Cut 1, 2B is the cut. On Cut 2, SS is."}
+  ];
+  SITS.T.Q = [
+    {s:"TBD", q:"When do we run this timing pick?", a:"Runners on 1st and 2nd, or bases loaded", w:["Runner on 1B only","Runner on 3B only","Nobody on"], why:"We run it with runners on 1st and 2nd or the bases loaded."},
+    {s:"TBD", q:"Who is involved in the timing?", a:"The P, C and 1B", w:["The P, SS and 2B","The C, 3B and SS","Everyone in the infield"], why:"It's a timing play between the pitcher, catcher and first baseman."},
+    {s:"TBD", q:"Where does the first baseman play before the pick?", a:"Behind the runner, to encourage a big lead", w:["On the bag, holding the runner","In front of the runner","Even with the bag"], why:"Playing behind the runner invites a big lead. That's the key to the play."},
+    {s:"TBD", q:"Where are the pitcher's eyes once he comes set?", a:"Locked on the catcher's glove", w:["On the runner at 1B","On the runner at 2B","On the batter"], why:"P locks his eyes on the catcher's glove and waits for it to drop."},
+    {s:"TBD", q:"You're the catcher. When do you drop your glove?", a:"As soon as the 1B's second step lands", w:["When the 1B gets to the bag","As soon as P comes set","On his first step"], why:"The glove drop comes the moment the second step lands. That's P's signal.", show:"pickT"},
+    {s:"TBD", q:"You're the first baseman. What's your move?", a:"Two big, slow steps forward like a prep step, then bolt for the bag", w:["Sprint straight to the bag","Fake a step toward home and stay put","Wait for the pitcher to look over"], why:"Two slow prep steps, then bolt. The pitcher's quick move should meet you at the bag.", show:"pickT"},
+    {s:"TBD", q:"You're the right fielder. What's your job on the timing pick?", a:"Crash into foul territory to back up the throw to 1B", w:["Hold your position","Back up 2B","Cover 1B"], why:"RF crashes into foul territory to back up the pickoff throw.", show:"pickT"},
+    {s:"TBD", q:"What does the pitcher do when the glove drops?", a:"His best quick move to 1B", w:["Step off and look","Throw home","Pick to 2B"], why:"The glove drop is his signal for his quickest move to 1B."}
+  ];
+  SITS.C4.Q = [
+    {s:"Double cut, runner on 1B", q:"Ball in the corner with runners on 1st and 2nd. Who are we focused on?", a:"The runner from 1B and the batter", w:["The runner from 2B","Only the batter","Only the runner from 2B"], why:"The runner from 2B scores no matter what. Our focus shifts to the runner from 1B and the batter."},
+    {s:"Double cut, runner on 1B", q:"Where is the relay line going?", a:"Home", w:["3B","2B","1B"], why:"With a runner on 1B and a ball in the corner, we set up the double cut for a play at the plate.", show:"RF"},
+    {s:"Double cut, runner on 1B", q:"You're the first baseman. Where do you most likely end up?", a:"Drop off the trail about halfway to 2B and sink to the mound area", w:["At the 2B bag","Back at 1B","Backing up home"], why:"1B sinks to the mound area, on the line from the SS to home, so he can cut the relay if needed.", show:"CF"},
+    {s:"Double cut, runner on 1B", q:"Why does the 1B sink to the mound area?", a:"To cut the relay if needed and go after the batter advancing to 3B", w:["To back up the catcher","To cover 2B","To get out of the way of the throw"], why:"If the runner from 1B is going to score, 1B cuts it and throws to 3B for the batter.", show:"cut1B"},
+    {s:"Double cut, runner on 1B", q:"Who is the relay man?", a:"The shortstop", w:["The second baseman","The first baseman","The third baseman"], why:"SS goes out and lines up between the outfielder and home, with 2B about 10 yards behind him."},
+    {s:"Double cut, runner on 1B", q:"Who takes the throw at 3B if 1B cuts the relay?", a:"The third baseman", w:["The shortstop","The left fielder","The pitcher"], why:"3B stays at his bag, so he's there for 1B's throw.", show:"cut1B"}
+  ];
+  SITS.C3.Q = [
+    {s:"Double cut", q:"When do we switch to the double cut?", a:"Ball hit way over the outfielders' heads or into the corner: a sure double, maybe a triple", w:["Any base hit to the outfield","Any ball hit to RF","Only with a runner on 1B"], why:"The double cut is for balls over their heads or in the corner."},
+    {s:"Double cut", q:"Who is the first cut to 3B?", a:"The shortstop", w:["The second baseman","The third baseman","The first baseman"], why:"SS goes out and lines up between the outfielder and 3B.", show:"LF"},
+    {s:"Double cut", q:"Where does the second baseman go?", a:"Join the line about 10 yards behind the SS", w:["Cover 2B","Cover 1B","Back up 3B"], why:"2B trails the SS in the line. If the outfielder overthrows the SS, 2B catches it on the fly and completes the relay.", show:"CF"},
+    {s:"Double cut", q:"Why is the 2B about 10 yards behind the SS?", a:"So he can catch an overthrow on the fly and complete the relay", w:["To cover 2B if the runner stops","To back up the throw to 3B","To get out of the way"], why:"If the outfielder overthrows the SS, 2B is right there."},
+    {s:"Double cut", q:"You're the first baseman. What's your job?", a:"Confirm he touches 1B, then trail him toward 2B for a back-pick", w:["Cover 2B","Go out as the cut","Stay at 1B"], why:"1B confirms the touch, then trails the runner in case he makes a big turn at 2B."},
+    {s:"Double cut", q:"Where does the pitcher go?", a:"Line up with the relay man, behind 3B", w:["Back up home","Cover 1B","Stay on the mound"], why:"P aligns himself with the relay man, behind 3B.", show:"RF"},
+    {s:"Double cut", q:"You're the left fielder and you're not going after the ball. What do you do?", a:"Shift down as a secondary backup at 3B", w:["Back up the CF","Cover 2B","Hold your spot"], why:"If LF isn't involved in getting the ball, he becomes a secondary backup at 3B.", show:"RF"},
+    {s:"Double cut · right-center gap", q:"Ball is in the right-center gap. CF and RF go get it. What does LF do?", a:"Shift down as a secondary backup at 3B", w:["Converge on the ball too","Cover 2B","Hold his spot"], why:"LF isn't involved, so he becomes a secondary backup at 3B.", show:"RC"},
+    {s:"Double cut", q:"Who covers 3B?", a:"The third baseman", w:["The shortstop","The pitcher","The left fielder"], why:"3B covers his bag. SS is out as the cut."}
+  ];
+  let order=[], qi=0, score=0, answered=false;
+  function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+  function startQuiz(){ Q = SITS[state.sit].Q; order=shuffle(Q); qi=0; score=0; renderQ(); }
+  function renderQ(){
+    const box=$("quiz");
+    if(qi>=order.length){
+      const pct=Math.round(score/order.length*100);
+      PB("Quiz", playName(state.sit), pct);
+      box.innerHTML=`<div class="label">${SITS[state.sit].kind} · ${SITS[state.sit].call}</div><div class="score">${score}/${order.length}</div>
+        <p style="font-size:16px;color:#ddd;margin:0 0 14px">${pct>=90?"Game-ready. You know RED.":pct>=70?"Close. Rewatch the branches you missed, then go again.":"Go back to Watch, pick your position, and play every branch. Then try again."}</p>
+        <div class="qnav"><button class="btn primary" id="again">Try again</button></div>`;
+      $("again").onclick=startQuiz; return;
+    }
+    answered=false;
+    const q=order[qi], opts=shuffle([q.a].concat(q.w));
+    box.innerHTML=`<div class="label">${SITS[state.sit].kind} · ${SITS[state.sit].call}</div><div class="qmeta"><span>Question ${qi+1} of ${order.length}</span><span>Score ${score}</span></div>
+      <div class="bar"><i style="width:${qi/order.length*100}%"></i></div>
+      <div class="qsit">${q.s}</div><p class="qtext">${q.q}</p>
+      <div class="opts">${opts.map(o=>`<button class="opt">${o}</button>`).join("")}</div>
+      <div class="fb" id="fb"></div>
+      <div class="qnav"><button class="btn primary hide" id="nextq">Next question →</button>${q.show?`<button class="btn hide" id="showme">Watch this play</button>`:""}</div>`;
+    box.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+      if(answered) return; answered=true;
+      const ok=b.textContent===q.a; if(ok) score++;
+      box.querySelectorAll(".opt").forEach(x=>{x.disabled=true; if(x.textContent===q.a) x.classList.add("right");});
+      if(!ok) b.classList.add("wrong");
+      const fb=$("fb"); fb.classList.add("show");
+      fb.innerHTML=`<b class="${ok?"r":"w"}">${ok?"Right.":"Not quite."}</b> ${q.why}`;
+      $("nextq").classList.remove("hide"); if($("showme")) $("showme").classList.remove("hide");
+    });
+    $("nextq").onclick=()=>{qi++; renderQ();};
+    if($("showme")) $("showme").onclick=()=>{
+      document.querySelector('.tab[data-view="watch"]').click();
+      setBranch(q.show); setTimeout(play,250);
+    };
+  }
+  window.__startQuiz=startQuiz;
+  PB("Viewed", playName(state.sit), "Watch");
+  startQuiz();
+})();
+</script>
+</body>
+</html>
