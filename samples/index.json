@@ -1,0 +1,128 @@
+[
+ {
+  "name": "stanforduniversity.html",
+  "url": "https://gostanford.com/sports/baseball/roster",
+  "final": "https://gostanford.com/sports/baseball/roster",
+  "status": 200,
+  "bytes": 1099566
+ },
+ {
+  "name": "clemsonuniversity.html",
+  "url": "https://clemsontigers.com/sports/baseball/roster",
+  "final": "https://clemsontigers.com/sports/baseball/roster",
+  "status": 200,
+  "bytes": 1253831
+ },
+ {
+  "name": "lsu.html",
+  "url": "https://lsusports.net/sports/bsb/roster",
+  "final": "https://lsusports.net/sports/bsb/roster",
+  "status": 200,
+  "bytes": 1163245
+ },
+ {
+  "name": "ucla.html",
+  "url": "https://uclabruins.com/sports/baseball/roster",
+  "final": "https://uclabruins.com/sports/baseball/roster",
+  "status": 200,
+  "bytes": 1154760
+ },
+ {
+  "name": "georgiatech.html",
+  "url": "https://ramblinwreck.com/sports/m-basebl/roster",
+  "final": "https://ramblinwreck.com/sports/m-basebl/roster",
+  "status": 200,
+  "bytes": 978793
+ },
+ {
+  "name": "montclair.html",
+  "url": "https://montclairathletics.com/sports/baseball/roster",
+  "final": "https://montclairathletics.com/sports/baseball/roster",
+  "status": 200,
+  "bytes": 489123
+ },
+ {
+  "name": "setonhill.html",
+  "url": "https://athletics.setonhill.edu/",
+  "final": "https://athletics.setonhill.edu/splash.aspx?id=splash_17",
+  "status": 200,
+  "bytes": 27105
+ },
+ {
+  "name": "knoxcollege.html",
+  "url": "https://prairiefire.knox.edu/",
+  "final": "https://prairiefire.knox.edu/",
+  "status": 200,
+  "bytes": 401714
+ },
+ {
+  "name": "kutztown.html",
+  "url": "https://kubears.com/sports/baseball/roster",
+  "final": "https://kubears.com/sports/baseball/roster",
+  "status": 200,
+  "bytes": 467906
+ },
+ {
+  "name": "hoodcollege.html",
+  "url": "https://hoodathletics.com/sports/baseball/roster",
+  "final": "https://hoodathletics.com/sports/baseball/roster",
+  "status": 200,
+  "bytes": 383171
+ },
+ {
+  "name": "chabotcollege.html",
+  "url": "https://www.chabotcollege.edu/sports/baseball/roster",
+  "final": "https://www.chabotcollege.edu/sports/baseball/roster",
+  "status": 200,
+  "bytes": 47144
+ },
+ {
+  "name": "southfloridastatecollege.html",
+  "url": "https://www.southflorida.edu/community/athletics/baseball/roster",
+  "final": "https://www.southflorida.edu/community/athletics/baseball/roster",
+  "status": 200,
+  "bytes": 144745
+ },
+ {
+  "name": "vernoncollege.html",
+  "url": "https://www.vernoncollege.edu/sports/baseball/roster",
+  "final": "https://www.vernoncollege.edu/sports/baseball/roster",
+  "status": 200,
+  "bytes": 81597
+ },
+ {
+  "name": "kingsboroughcommunitycollege.html",
+  "url": "https://kccathletics.com/sports/baseball/roster",
+  "final": "https://kccathletics.com/sports/baseball/roster",
+  "status": 200,
+  "bytes": 361522
+ },
+ {
+  "name": "universityofalabama.html",
+  "url": "https://rolltide.com/sports/baseball/roster",
+  "final": "https://rolltide.com/sports/baseball/roster",
+  "status": 200,
+  "bytes": 995223
+ },
+ {
+  "name": "pascohernandostatecollege.html",
+  "url": "https://bobcats.phsc.edu/sports/baseball/roster",
+  "final": "https://bobcats.phsc.edu/sports/baseball/roster",
+  "status": 200,
+  "bytes": 67050
+ },
+ {
+  "name": "thomascollege.html",
+  "url": "https://athletics.thomas.edu/sports/baseball/roster",
+  "final": "https://athletics.thomas.edu/sports/baseball/roster",
+  "status": 200,
+  "bytes": 444395
+ },
+ {
+  "name": "universityofsouthcarolinasal.html",
+  "url": "https://www.uscsalkathletics.com/sports/baseball/roster",
+  "final": "https://www.uscsalkathletics.com/sports/baseball/roster",
+  "status": 200,
+  "bytes": 749782
+ }
+]
