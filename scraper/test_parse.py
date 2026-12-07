@@ -77,6 +77,29 @@ def test_clean_roster():
     assert clean_roster(kept) == "Sam York|INF|Jr|El Dorado, AR\nJo Lee||So|Ada, OK"
 
 
+def test_header_row_without_th():
+    html = """<table><tr><td><strong>Jersey #</strong></td><td><strong>Name</strong></td><td><strong>Position</strong></td><td><strong>Class</strong></td></tr>
+    <tr><td>1</td><td>Elijah Harrell</td><td>Infield</td><td>Freshman</td></tr></table>"""
+    assert parse_sidearm_roster(html)[1] == ["Elijah Harrell|Infield|Fr|"]
+
+
+def test_wmt_nuxt_roster():
+    # flat Nuxt payload as WMT Digital sites embed it: objects point at their values by index
+    import json
+    d = [{"roster": 1}, ["ShallowReactive", 2], {"players": 3}, [4, 12],
+         {"id": 5, "player": 6, "roster_id": 9, "roster": 10, "player_position": 16, "class_level": 17},
+         1, {"full_name": 7, "hometown": 8, "class_level": 18, "player_position": 16}, "Roch Cholowsky", "Chandler, Ariz.", 1,
+         {"name": 11}, "2026 Baseball Roster",
+         {"id": 13, "player": 14, "roster_id": 9, "roster": 10, "player_position": 19, "class_level": 20},
+         2, {"full_name": 15, "hometown": 21, "class_level": 20, "player_position": 19}, "Cal Randall",
+         {"abbreviation": "INF", "name": "INF"}, {"name": "Jr.", "abbreviation": "Jr."}, {"name": "Fr.", "abbreviation": None},
+         {"abbreviation": "RHP", "name": "RHP"}, {"name": "R-So.", "abbreviation": None}, "Discovery Bay, Calif."]
+    html = f'<div class="roster-list-item"></div><script type="application/json" id="__NUXT_DATA__" data-ssr="true">{json.dumps(d)}</script>'
+    season, rows = parse_sidearm_roster(html)
+    assert season == "2026", season
+    assert rows == ["Roch Cholowsky|INF|Jr|Chandler, AZ", "Cal Randall|RHP|So|Discovery Bay, CA"], rows
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

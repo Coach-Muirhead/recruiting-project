@@ -11,7 +11,7 @@ stockton,Stockton University,Stockton,"Galloway, NJ",D3,NJAC,39.49,-74.53,sidear
 tcnj,The College of New Jersey,TCNJ,"Ewing, NJ",D3,NJAC,40.27,-74.78,sidearm,https://tcnjathletics.com,187134,,,,
 wpu,William Paterson University,William Paterson,"Wayne, NJ",D3,NJAC,40.95,-74.20,sidearm,https://www.wpupioneers.com,187444,,,,
 montereypeninsulacollege,Monterey Peninsula College,Monterey Peninsula College,"Monterey, CA",JUCO,CCCAA,36.591,-121.885,table,https://athletics.mpc.edu,119067,/teams/mens-sports/baseball/team-roster.html,/teams/mens-sports/baseball/coaching-staff.html,,
-chabotcollege,Chabot College,Chabot College,"Hayward, CA",JUCO,,37.642,-122.106,sidearm,https://www.chabotcollege.edu,111920,/sports/baseball/roster,,,
+chabotcollege,Chabot College,Chabot College,"Hayward, CA",JUCO,,37.642,-122.106,listing,https://www.chabotcollege.edu,111920,,,,We couldn't find this program's roster online in a format we can read.
 albany,University at Albany,Albany,"Albany, NY",D1,America East,42.685,-73.825,sidearm,https://ualbanysports.com,196060,/sports/baseball/roster,,,
 binghamtonuniversity,Binghamton University,Binghamton University,"Vestal, NY",D1,America East,42.088,-75.967,sidearm,https://binghamtonbearcats.com,196079,/sports/baseball/roster,,,
 bryantuniversity,Bryant University,Bryant University,"Smithfield, RI",D1,America East,41.92,-71.54,sidearm,https://bryantbulldogs.com,217165,/sports/baseball/roster,,,
@@ -295,7 +295,7 @@ abilenechristianuniversity,Abilene Christian University,Abilene Christian Univer
 austinpeay,Austin Peay State University,Austin Peay,"Clarksville, TN",D1,United Athletic,36.533,-87.354,sidearm,https://letsgopeay.com,219602,/sports/baseball/roster,,,
 universityofcentralarkansas,University of Central Arkansas,University of Central Arkansas,"Conway, AR",D1,United Athletic,35.078,-92.458,sidearm,https://ucasports.com,106704,/sports/baseball/roster,,,
 eku,Eastern Kentucky University,EKU,"Richmond, KY",D1,United Athletic,37.741,-84.301,sidearm,https://ekusports.com,156620,/sports/baseball/roster,,,
-littlerock,University of Arkansas at Little Rock,Little Rock,"Little Rock, AR",D1,United Athletic,34.723,-92.34,sidearm,https://lrtrojans.com,106245,/sports/baseball/roster,,,
+littlerock,University of Arkansas at Little Rock,Little Rock,"Little Rock, AR",D1,United Athletic,34.723,-92.34,listing,https://lrtrojans.com,106245,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
 universityofnorthalabama,University of North Alabama,University of North Alabama,"Florence, AL",D1,United Athletic,34.807,-87.68,sidearm,https://roarlions.com,101879,/sports/baseball/roster,,,
 tarletonstateuniversity,Tarleton State University,Tarleton State University,"Stephenville, TX",D1,United Athletic,32.218,-98.219,sidearm,https://tarletonsports.com,228529,/sports/baseball/roster,,,
 utarlingtonuta,The University of Texas at Arlington,UT Arlington/UTA,"Arlington, TX",D1,United Athletic,32.73,-97.113,sidearm,https://utamavs.com,228769,/sports/baseball/roster,,,
@@ -410,7 +410,7 @@ harding,Harding University,Harding,"Searcy, AR",D2,GAC,35.247,-91.726,sidearm,ht
 hawaiihilo,University of Hawaii at Hilo,Hawaiʻi–Hilo,"Hilo, HI",D2,PacWest,19.701,-155.081,sidearm,https://hiloathletics.com,141565,/sports/baseball/roster,,,
 hawaiipacific,Hawaii Pacific University,Hawaiʻi Pacific,"Honolulu, HI",D2,PacWest,21.31,-157.86,sidearm,https://hpusharks.com,141644,/sports/baseball/roster,,,
 hendersonstate,Henderson State University,Henderson State,"Arkadelphia, AR",D2,GAC,34.128,-93.06,sidearm,https://hsusports.com,107071,/sports/baseball/roster,,,
-hillsdale,Hillsdale College,Hillsdale,"Hillsdale, MI",D2,G-MAC,41.934,-84.633,sidearm,https://hillsdalechargers.com,170286,/sports/baseball/roster,,,
+hillsdale,Hillsdale College,Hillsdale,"Hillsdale, MI",D2,G-MAC,41.934,-84.633,listing,https://hillsdalechargers.com,170286,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
 holyfamily,Holy Family University,Holy Family,"Philadelphia, PA",D2,CACC,40.061,-74.986,sidearm,https://athletics.holyfamily.edu,212984,/sports/baseball/roster,,,
 indianapolis,University of Indianapolis,Indianapolis,"Indianapolis, IN",D2,GLVC,39.71,-86.134,sidearm,https://athletics.uindy.edu,151263,/sports/baseball/roster,,,
 iup,Indiana University of Pennsylvania,IUP,"Indiana, PA",D2,PSAC,40.618,-79.159,sidearm,https://iupathletics.com,213020,/sports/baseball/roster,,,
@@ -495,7 +495,7 @@ stmarys,St. Mary's University,St. Mary's,"San Antonio, TX",D2,Lone Star,29.453,-
 saintmichaels,Saint Michael's College,Saint Michael's,"Colchester, VT",D2,NE-10,44.495,-73.167,sidearm,https://smcathletics.com,231059,/sports/baseball/roster,,,
 sanfranciscostate,San Francisco State University,San Francisco State,"San Francisco, CA",D2,CCAA,37.721,-122.477,sidearm,https://sfstategators.com,122597,/sports/baseball/roster,,,
 savannahstate,Savannah State University,Savannah State,"Savannah, GA",D2,SIAC,32.025,-81.063,sidearm,https://ssuathletics.com,140960,/sports/baseball/roster,,,
-setonhill,Seton Hill University,Seton Hill,"Greensburg, PA",D2,PSAC,40.309,-79.557,sidearm,https://athletics.setonhill.edu,215947,/,,,
+setonhill,Seton Hill University,Seton Hill,"Greensburg, PA",D2,PSAC,40.309,-79.557,sidearm,https://athletics.setonhill.edu,215947,/sports/baseball/roster,,,
 shawneestate,Shawnee State University,Shawnee State,"Portsmouth, OH",D2,MEC,38.731,-82.994,sidearm,https://ssubears.com,205443,/sports/baseball/roster,,,
 shepherd,Shepherd University,Shepherd,"Shepherdstown, WV",D2,PSAC,39.433,-77.804,sidearm,https://shepherdrams.com,237792,/sports/baseball/roster,,,
 shippensburg,Shippensburg University of Pennsylvania,Shippensburg,"Shippensburg, PA",D2,PSAC,40.058,-77.522,sidearm,https://shipraiders.com,216010,/sports/baseball/roster,,,
@@ -613,7 +613,7 @@ concordiauniversitytexas,Concordia University Texas,Concordia University Texas,"
 concordiauniversitywisconsin,Concordia University-Wisconsin,Concordia University Wisconsin,"Mequon, WI",D3,Northern Athletics Collegiate Conference ( College Conference of Illinois and Wisconsin in 2027),43.253,-87.916,sidearm,https://cuwfalcons.com,238616,/sports/baseball/roster,,,
 cornellcollege,Cornell College,Cornell College,"Mount Vernon, IA",D3,Midwest Conference,41.925,-91.424,sidearm,https://cornellrams.com,153162,/sports/baseball/roster,,,
 covenantcollege,Covenant College,Covenant College,"Lookout Mountain, GA",D3,Collegiate Conference of the South,34.965,-85.375,sidearm,https://athletics.covenant.edu,139393,/sports/baseball/roster,,,
-crowncollege,Crown College,Crown College,"St. Bonifacius, MN",D3,Upper Midwest Athletic Conference,44.885,-93.743,sidearm,https://athletics.crown.edu,174862,/sports/baseball/roster,,,
+crowncollege,Crown College,Crown College,"St. Bonifacius, MN",D3,Upper Midwest Athletic Conference,44.885,-93.743,listing,https://athletics.crown.edu,174862,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
 universityofdallas,University of Dallas,University of Dallas,"Irving, TX",D3,Southern Collegiate Athletic Conference,32.846,-96.92,sidearm,https://udallasathletics.com,224323,/sports/baseball/roster,,,
 deancollege,Dean College,Dean College,"Franklin, MA",D3,Great Northeast Athletic Conference,42.086,-71.398,sidearm,https://deanbulldogs.com,165574,/sports/baseball/roster,,,
 denisonuniversity,Denison University,Denison University,"Granville, OH",D3,North Coast Athletic Conference,40.072,-82.523,sidearm,https://bigred.denison.edu,202523,/sports/baseball/roster,,,
@@ -673,7 +673,7 @@ keenestatecollege,Keene State College,Keene State College,"Keene, NH",D3,Little 
 kenyoncollege,Kenyon College,Kenyon College,"Gambier, OH",D3,North Coast Athletic Conference,40.374,-82.398,sidearm,https://athletics.kenyon.edu,203535,/sports/baseball/roster,,,
 keukacollege,Keuka College,Keuka College,"Keuka Park, NY",D3,Empire 8 ( Allegheny Mountain Collegiate Conference in 2027),42.615,-77.091,sidearm,https://keukaathletics.com,192192,/sports/baseball/roster,,,
 kingscollege,King's College,King's College,"Wilkes-Barre, PA",D3,MAC Freedom,41.25,-75.88,sidearm,https://kingscollegeathletics.com,213321,/sports/baseball/roster,,,
-knoxcollege,Knox College,Knox College,"Galesburg, IL",D3,Midwest Conference,40.943,-90.373,sidearm,https://prairiefire.knox.edu,146427,/,,,
+knoxcollege,Knox College,Knox College,"Galesburg, IL",D3,Midwest Conference,40.943,-90.373,sidearm,https://prairiefire.knox.edu,146427,/sports/baseball/roster,,,
 lagrangecollege,LaGrange College,LaGrange College,"LaGrange, GA",D3,Collegiate Conference of the South,33.039,-85.043,sidearm,https://lagrangepanthers.com,140234,/sports/baseball/roster,,,
 lakelanduniversity,Lakeland University,Lakeland University,"Sheboygan, WI",D3,Northern Athletics Collegiate Conference,43.842,-87.883,sidearm,https://lakelandmuskies.com,238980,/sports/baseball/roster,,,
 lancasterbiblecollege,Lancaster Bible College,Lancaster Bible College,"Lancaster, PA",D3,United East Conference,40.075,-76.288,sidearm,https://lbcchargers.com,213400,/sports/baseball/roster,,,
@@ -709,7 +709,7 @@ millikinuniversity,Millikin University,Millikin University,"Decatur, IL",D3,Coll
 millsapscollege,Millsaps College,Millsaps College,"Jackson, MS",D3,Southern Athletic Association ( Southern Collegiate Athletic Conference in 2027),32.323,-90.18,sidearm,https://gomajors.com,175980,/sports/baseball/roster,,,
 milwaukeeschoolofengineering,Milwaukee School of Engineering,Milwaukee School of Engineering,"Milwaukee, WI",D3,Northern Athletics Collegiate Conference,43.045,-87.908,sidearm,https://msoeraiders.com,239318,/sports/baseball/roster,,,
 universityofminnesotamorris,University of Minnesota-Morris,University of Minnesota Morris,"Morris, MN",D3,Upper Midwest Athletic Conference,45.59,-95.9,sidearm,https://morriscougars.com,174251,/sports/baseball/roster,,,
-misericordiauniversity,Misericordia University,Misericordia University,"Dallas, PA",D3,MAC Freedom,41.345,-75.972,sidearm,https://athletics.misericordia.edu,214069,/sports/baseball/roster,,,
+misericordiauniversity,Misericordia University,Misericordia University,"Dallas, PA",D3,MAC Freedom,41.345,-75.972,listing,https://athletics.misericordia.edu,214069,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
 mississippiuniversityforwome,Mississippi University for Women,Mississippi University for Women,"Columbus, MS",D3,St. Louis Intercollegiate Athletic Conference,33.493,-88.419,sidearm,https://owlsathletics.com,176035,/sports/baseball/roster,,,
 monmouthcollege,Monmouth College,Monmouth College,"Monmouth, IL",D3,Midwest Conference,40.915,-90.637,sidearm,https://monmouthscots.com,147341,/sports/baseball/roster,,,
 mountaloysiuscollege,Mount Aloysius College,Mount Aloysius College,"Cresson, PA",D3,Allegheny Mountain Collegiate Conference,40.46,-78.601,sidearm,https://mountieathletics.com,214166,/sports/baseball/roster,,,
@@ -790,7 +790,7 @@ skidmorecollege,Skidmore College,Skidmore College,"Saratoga Springs, NY",D3,Libe
 universityofsouthernmaine,University of Southern Maine,University of Southern Maine,"Portland, ME",D3,Little East Conference,43.663,-70.274,sidearm,https://southernmainehuskies.com,161554,/sports/baseball/roster,,,
 southernvirginiauniversity,Southern Virginia University,Southern Virginia University,"Buena Vista, VA",D3,USA South Athletic Conference,37.74,-79.35,sidearm,https://knightathletics.com,233611,/sports/baseball/roster,,,
 southwesternuniversity,Southwestern University,Southwestern University,"Georgetown, TX",D3,Southern Athletic Association ( Southern Collegiate Athletic Conference in 2027),30.634,-97.666,sidearm,https://southwesternpirates.com,228343,/sports/baseball/roster,,,
-spaldinguniversity,Spalding University,Spalding University,"Louisville, KY",D3,St. Louis Intercollegiate Athletic Conference,38.242,-85.758,sidearm,https://spaldingathletics.com,157757,/sports/baseball/roster,,,
+spaldinguniversity,Spalding University,Spalding University,"Louisville, KY",D3,St. Louis Intercollegiate Athletic Conference,38.242,-85.758,listing,https://spaldingathletics.com,157757,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
 springfieldcollege,Springfield College,Springfield College,"Springfield, MA",D3,New England Women's and Men's Athletic Conference,42.102,-72.557,sidearm,https://springfieldcollegepride.com,167899,/sports/baseball/roster,,,
 stevensinstituteoftechnology,Stevens Institute of Technology,Stevens Institute of Technology,"Hoboken, NJ",D3,MAC Freedom,40.745,-74.025,sidearm,https://stevensducks.com,186867,/sports/baseball/roster,,,
 stevensonuniversity,Stevenson University,Stevenson University,"Stevenson, MD",D3,MAC Commonwealth,39.426,-76.776,sidearm,https://gomustangsports.com,164173,/sports/baseball/roster,,,
@@ -942,7 +942,7 @@ wallacecommunitycollege,George C Wallace Community College-Dothan,Wallace Commun
 coloradonorthwesterncommunit,Colorado Northwestern Community College,Colorado Northwestern Community College,"Rangely, CO",JUCO,NJCAA Division I,40.081,-108.79,sidearm,https://athletics.cncc.edu,126748,/sports/baseball/roster,,,
 polkstatecollege,Polk State College,Polk State College,"Winter Haven, FL",JUCO,NJCAA Division I,28.032,-81.712,sidearm,https://polkeagles.com,136516,/sports/baseball/roster,,,
 seminolestatecollegeofflorid,Seminole State College of Florida,Seminole State College of Florida,"Sanford, FL",JUCO,NJCAA Division I,28.745,-81.308,sidearm,https://seminolestateraiders.com,137209,/sports/baseball/roster,,,
-southfloridastatecollege,South Florida State College,South Florida State College,"Avon Park, FL",JUCO,NJCAA Division I,27.57,-81.509,sidearm,https://www.southflorida.edu,137315,/community/athletics/baseball/roster,,,
+southfloridastatecollege,South Florida State College,South Florida State College,"Avon Park, FL",JUCO,NJCAA Division I,27.57,-81.509,table,https://www.southflorida.edu,137315,/community/athletics/baseball/roster,,,
 collegeofsouthernidaho,College of Southern Idaho,College of Southern Idaho,"Twin Falls, ID",JUCO,NJCAA Division I,42.58,-114.474,sidearm,https://athletics.csi.edu,142559,/sports/baseball/roster,,,
 tritoncollege,Triton College,Triton College,"River Grove, IL",JUCO,NJCAA Division I,41.916,-87.841,sidearm,https://tritonathletics.com,149532,/sports/baseball/roster,,,
 cloudcountycommunitycollege,Cloud County Community College,Cloud County Community College,"Concordia, KS",JUCO,NJCAA Division I,39.554,-97.664,sidearm,https://cloudtbirds.com,154907,/sports/baseball/roster,,,
@@ -958,7 +958,7 @@ southwestmississippicommunit,Southwest Mississippi Community College,Southwest M
 collegeofsouthernnevada,College of Southern Nevada,College of Southern Nevada,"Henderson, NV",JUCO,NJCAA Division I,36.158,-115.233,sidearm,https://csncoyotes.com,182005,/sports/baseball/roster,,,
 murraystatecollege,Murray State College,Murray State College,"Tishomingo, OK",JUCO,NJCAA Division I,34.223,-96.678,sidearm,https://mscaggies.com,207236,/sports/baseball/roster,,,
 universityofsouthcarolinalan,University of South Carolina-Lancaster,University of South Carolina Lancaster,"Lancaster, SC",JUCO,NJCAA Division I,34.736,-80.787,sidearm,https://usclathletics.com,218672,/sports/baseball/roster,,,
-universityofsouthcarolinasal,University of South Carolina-Salkehatchie,University of South Carolina Salkehatchie,"Allendale, SC",JUCO,NJCAA Division I,33.014,-81.302,sidearm,https://www.uscsalkathletics.com,218681,/sports/baseball/roster,,,
+universityofsouthcarolinasal,University of South Carolina-Salkehatchie,University of South Carolina Salkehatchie,"Allendale, SC",JUCO,NJCAA Division I,33.014,-81.302,listing,https://www.uscsalkathletics.com,218681,,,,We couldn't find this program's roster online in a format we can read.
 blinncollege,Blinn College District,Blinn College,"Brenham, TX",JUCO,NJCAA Division I,30.16,-96.409,sidearm,https://buccaneersports.com,223427,/sports/baseball/roster,,,
 navarrocollege,Navarro College,Navarro College,"Corsicana, TX",JUCO,NJCAA Division I,32.076,-96.499,sidearm,https://navarrobulldogs.com,227146,/sports/baseball/roster,,,
 northeasttexascommunitycolle,Northeast Texas Community College,Northeast Texas Community College,"Mount Pleasant, TX",JUCO,NJCAA Division I,33.105,-94.882,table,https://ntcceagles.com,227225,/baseball/roster?season=fall_2026,,,
@@ -966,16 +966,16 @@ saltlakecommunitycollege,Salt Lake Community College,Salt Lake Community College
 citycollegesofchicagokennedy,City Colleges of Chicago-Kennedy-King College,City Colleges of Chicago-Kennedy-King College,"Chicago, IL",JUCO,,41.78,-87.643,sidearm,https://citycollegeofchicagoathletics.com,144157,/sports/baseball/roster,,,
 highlandcommunitycollege,Highland Community College,Highland Community College,"Freeport, IL",JUCO,,42.283,-89.673,sidearm,https://highlandcougars.com,145521,/sports/baseball/roster,,,
 highlandcommunitycollegeks,Highland Community College,Highland Community College,"Highland, KS",JUCO,,39.86,-95.272,sidearm,https://scottieathletics.com,155186,/sports/baseball/roster,,,
-vernoncollege,Vernon College,Vernon College,"Vernon, TX",JUCO,,34.159,-99.319,sidearm,https://www.vernoncollege.edu,229504,/sports/baseball/roster,,,
+vernoncollege,Vernon College,Vernon College,"Vernon, TX",JUCO,,34.159,-99.319,listing,https://www.vernoncollege.edu,229504,,,,We couldn't find this program's roster online in a format we can read.
 northarkansascollege,North Arkansas College,North Arkansas College,"Harrison, AR",JUCO,NJCAA Division II,36.22,-93.088,table,https://www.northark.edu,107460,/athletics/baseball/,/athletics/baseball/baseball-coaches,,
-pascohernandostatecollege,Pasco-Hernando State College,Pasco–Hernando State College,"New Port Richey, FL",JUCO,NJCAA Division II,28.275,-82.647,sidearm,https://bobcats.phsc.edu,136400,/sports/baseball/roster,,,
+pascohernandostatecollege,Pasco-Hernando State College,Pasco–Hernando State College,"New Port Richey, FL",JUCO,NJCAA Division II,28.275,-82.647,listing,https://bobcats.phsc.edu,136400,,,,We couldn't find this program's roster online in a format we can read.
 danvilleareacommunitycollege,Danville Area Community College,Danville Area Community College,"Danville, IL",JUCO,NJCAA Division II,40.128,-87.588,sidearm,https://danvillejaguars.com,144564,/sports/baseball/roster,,,
 heartlandcommunitycollege,Heartland Community College,Heartland Community College,"Normal, IL",JUCO,NJCAA Division II,40.533,-89.015,sidearm,https://heartlandhawks.com,384342,/sports/baseball/roster,,,
 mortoncollege,Morton College,Morton College,"Cicero, IL",JUCO,NJCAA Division II,41.824,-87.762,sidearm,https://gomcpanthers.com,147411,/sports/baseball/roster,,,
 parklandcollege,Parkland College,Parkland College,"Champaign, IL",JUCO,NJCAA Division II,40.132,-88.29,sidearm,https://athletics.parkland.edu,147916,/sports/baseball/roster,,,
 prairiestatecollege,Prairie State College,Prairie State College,"Chicago Heights, IL",JUCO,NJCAA Division II,41.525,-87.639,sidearm,https://prairiestateathletics.com,148007,/sports/baseball/roster,,,
 macombcommunitycollege,Macomb Community College,Macomb Community College,"Warren, MI",JUCO,NJCAA Division II,42.506,-82.972,sidearm,https://macombmonarchs.com,170790,/sports/baseball/roster,,,
-harcumcollege,Harcum College,Harcum College,"Bryn Mawr, PA",JUCO,NJCAA Division II,40.023,-75.315,sidearm,https://www.harcum.edu,212869,/s/1044/bp20/interior.aspx,,,
+harcumcollege,Harcum College,Harcum College,"Bryn Mawr, PA",JUCO,NJCAA Division II,40.023,-75.315,listing,https://www.harcum.edu,212869,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
 rockvalleycollege,Rock Valley College,Rock Valley College,"Rockford, IL",JUCO,,42.306,-88.994,sidearm,https://rvcsports.com,148380,/sports/baseball/roster,,,
 eastcentralcollege,East Central College,East Central College,"Union, MO",JUCO,,38.432,-90.978,table,https://sports.eastcentral.edu,177250,/mens-baseball/roster/,/mens-baseball/coaching-staff/,,
 madisonareatechnicalcollege,Madison Area Technical College,Madison Area Technical College,"Madison, WI",JUCO,,43.122,-89.328,sidearm,https://madisoncollegeathletics.com,238263,/sports/baseball/roster,,,
@@ -1611,12 +1611,12 @@ treasurevalleycommunitycolle,Treasure Valley Community College,Treasure Valley C
 umpquacommunitycollege,Umpqua Community College,Umpqua Community College,"Winchester, OR",JUCO,NWAC – Southern,43.289,-123.332,listing,https://www.uccriverhawks.com,210270,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
 wallawallacommunitycollege,Walla Walla Community College,Walla Walla Community College,"Walla Walla, WA",JUCO,NWAC – Eastern,46.079,-118.277,listing,https://warriors.wwcc.edu,236887,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
 spokanefallscommunitycollege,Spokane Falls Community College,Spokane Falls Community College,"Spokane, WA",JUCO,,47.677,-117.464,listing,https://sfcc.spokane.edu/,236708,,,,We couldn't find this program's roster online in a format we can read.
-enterpriseozarkcommunitycoll,Enterprise State Community College,Enterprise-Ozark Community College,"Enterprise, AL",JUCO,NJCAA Division I,31.297,-85.837,presto,https://escc.prestosports.com,101143,/sports/bsb/2026-27/roster,,,
-indianriverstatecollege,Indian River State College,Indian River State College,"Fort Pierce, FL",JUCO,NJCAA Division I,27.424,-80.359,presto,https://irsc.prestosports.com,134608,/sports/bsb/2026-27/roster,,,
-columbiastatecommunitycolleg,Columbia State Community College,Columbia State Community College,"Columbia, TN",JUCO,NJCAA Division I,35.617,-87.102,presto,https://columbiastatecc.prestosports.com,219888,/sports/bsb/2026-27/roster,,,
+enterpriseozarkcommunitycoll,Enterprise State Community College,Enterprise-Ozark Community College,"Enterprise, AL",JUCO,NJCAA Division I,31.297,-85.837,listing,https://escc.prestosports.com,101143,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
+indianriverstatecollege,Indian River State College,Indian River State College,"Fort Pierce, FL",JUCO,NJCAA Division I,27.424,-80.359,listing,https://irsc.prestosports.com,134608,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
+columbiastatecommunitycolleg,Columbia State Community College,Columbia State Community College,"Columbia, TN",JUCO,NJCAA Division I,35.617,-87.102,listing,https://columbiastatecc.prestosports.com,219888,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
 oliveharveycollege,City Colleges of Chicago-Olive-Harvey College,Olive-Harvey College,"Chicago, IL",JUCO,NJCAA Division II,41.71,-87.589,sidearm,https://citycollegeofchicagoathletics.com,144175,/sports/baseball/roster,,,
-canadacollege,Canada College,Canada College,"Redwood City, CA",JUCO,CCCAA,37.449,-122.265,presto,https://canadacollege.prestosports.com,111434,/sports/bsb/2025-26/roster,,,
-mtsanantoniocollege,Mt San Antonio College,Mt San Antonio College,"Walnut, CA",JUCO,CCCAA,34.048,-117.847,presto,https://www.mtsacathletics.com,119164,/sports/bsb/2026-27/roster,,,
-sanbernardinovalleycollege,San Bernardino Valley College,San Bernardino Valley College,"San Bernardino, CA",JUCO,CCCAA,34.086,-117.313,presto,https://sbvc.prestosports.com,123527,/sports/bsb/2026-27/roster,,,
+canadacollege,Canada College,Canada College,"Redwood City, CA",JUCO,CCCAA,37.449,-122.265,listing,https://canadacollege.prestosports.com,111434,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
+mtsanantoniocollege,Mt San Antonio College,Mt San Antonio College,"Walnut, CA",JUCO,CCCAA,34.048,-117.847,listing,https://www.mtsacathletics.com,119164,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
+sanbernardinovalleycollege,San Bernardino Valley College,San Bernardino Valley College,"San Bernardino, CA",JUCO,CCCAA,34.086,-117.313,listing,https://sbvc.prestosports.com,123527,,,,"This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
 grovecitycollege,Grove City College,Grove City College,"Grove City, PA",D3,Presidents' Athletic Conference,41.156,-80.081,sidearm,https://athletics.gcc.edu,212805,/sports/baseball/roster,,,
 illinoisinstituteoftechnolog,Illinois Institute of Technology,Illinois Institute of Technology,"Chicago, IL",D3,Northern Athletics Collegiate Conference,41.831,-87.627,sidearm,https://illinoistechathletics.com,145725,/sports/baseball/roster,,,

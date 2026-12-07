@@ -35,6 +35,7 @@ import re
 import sys
 import time
 import urllib.robotparser
+from collections import Counter
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
@@ -171,6 +172,8 @@ def parse_sidearm_roster(html: str) -> tuple[str | None, list[str]]:
     # 1) table view: map columns by header text so column order never matters
     for table in soup.find_all("table"):
         heads = [clean(th.get_text()) for th in table.find_all("th")]
+        if not heads and table.find("tr"):  # some sites put the headers in the first row as plain cells
+            heads = [clean(td.get_text()) for td in table.find("tr").find_all("td")]
         idx = {}
         for k, rx in HEADER_KEYS.items():
             for i, h in enumerate(heads):
@@ -214,7 +217,58 @@ def parse_sidearm_roster(html: str) -> tuple[str | None, list[str]]:
             staff = re.search(r"\b(director|coordinator|trainer|dietitian|manager|coach|strength|equipment|communications|phone)\b|@", name, re.I)
             if name and (pos or yr) and not staff:  # staff cards share this layout but have no position or class year
                 rows.append("|".join([name, pos, norm_year(yr), split_hometown(home)]))
+
+    # 4) WMT Digital sites (gostanford.com, lsusports.net, ...): the page carries the roster as Nuxt data
+    if not rows:
+        wmt_season, rows = parse_wmt_roster(html)
+        season = wmt_season or season
     return season, rows
+
+
+def parse_wmt_roster(html: str) -> tuple[str | None, list[str]]:
+    """Reads the roster from the __NUXT_DATA__ payload WMT Digital sites embed in the page.
+    The payload is one flat JSON array; objects point at their values by index."""
+    m = re.search(r'<script[^>]*id="__NUXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    if not m:
+        return None, []
+    try:
+        d = json.loads(m.group(1))
+    except ValueError:
+        return None, []
+
+    def val(i):
+        v = d[i] if isinstance(i, int) and not isinstance(i, bool) and 0 <= i < len(d) else i
+        while isinstance(v, list) and len(v) == 2 and v[0] in ("Reactive", "ShallowReactive", "Ref", "ShallowRef"):
+            v = val(v[1])
+        return v
+
+    def field(obj, *keys) -> str:
+        for k in keys:
+            v = val(obj.get(k)) if isinstance(obj, dict) else None
+            if isinstance(v, (str, int)) and not isinstance(v, bool) and str(v).strip():
+                return clean(str(v))
+        return ""
+
+    # one entry per player on a season's roster; class year and position are the season's, not the player's first
+    entries = [x for x in d if isinstance(x, dict) and {"player", "roster_id", "class_level", "player_position"} <= x.keys()]
+    if not entries:
+        return None, []
+    main = Counter(val(x["roster_id"]) for x in entries).most_common(1)[0][0]
+    rows, seen = [], set()
+    for x in entries:
+        if val(x["roster_id"]) != main:
+            continue
+        p = val(x["player"])
+        name = field(p, "full_name") or " ".join(filter(None, [field(p, "first_name"), field(p, "last_name")]))
+        if not name or name in seen:
+            continue
+        seen.add(name)
+        pos = val(x["player_position"]) or (val(p.get("player_position")) if isinstance(p, dict) else None)
+        yr = val(x["class_level"]) or (val(p.get("class_level")) if isinstance(p, dict) else None)
+        rows.append("|".join([name, field(pos, "abbreviation", "name"), norm_year(field(yr, "abbreviation", "name")), split_hometown(field(p, "hometown"))]))
+    roster = val(next(x for x in entries if val(x["roster_id"]) == main).get("roster"))
+    sm = re.search(r"(20\d\d)", field(roster, "name"))
+    return (sm.group(1) if sm else None), rows
 
 
 SUPPORT = re.compile(r"trainer|communications|manager|nutrition|psycholog|strength|academic|equipment|video|intern|sport administrator|student-athlete development", re.I)
