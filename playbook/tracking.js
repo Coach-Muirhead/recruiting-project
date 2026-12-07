@@ -5,7 +5,7 @@
    To connect it: paste the script's web app URL (ends in /exec) between the quotes below.
    With no URL, the playbook works normally and nothing is tracked. */
 (function () {
-  const LOG_URL = "";
+  const LOG_URL = "https://script.google.com/macros/s/AKfycbz7DuBFTTv7De2eq5lkuyQoRBUizUPs55M7N_egM3GOLIJ79lGZNY9qPn5vRcn1ahfS/exec";
 
   const KEY = "pb_player";
   const qs = new URLSearchParams(location.search);
