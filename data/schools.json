@@ -735,8 +735,8 @@
   "lat": 37.642,
   "lon": -122.106,
   "checked": "2026-12-07",
-  "rosterUrl": "https://www.chabotcollege.edu/sports/baseball/roster",
-  "coachUrl": "https://www.chabotcollege.edu/sports/baseball/coaches",
+  "rosterUrl": "https://www.chabotcollege.edu",
+  "coachUrl": "https://www.chabotcollege.edu",
   "roster": "",
   "camps": [],
   "enroll": 11392,
@@ -751,8 +751,10 @@
    "unitid": 111920
   },
   "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+   "We couldn't find this program's roster online in a format we can read. Use the link to see them on the school's own site."
+  ],
+  "coaches": [],
+  "listing": "We couldn't find this program's roster online in a format we can read."
  },
  {
   "id": "albany",
@@ -1591,7 +1593,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://goutsa.com/sports/baseball/roster",
   "coachUrl": "https://goutsa.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Damian Montanez|OF|Fr|Killeen, TX\nJordan Ballin|INF|So|Boerne, TX\nJacob Silva|UT|So|San Antonio, TX\nTye Odom|OF|Jr|Bishop, TX\nDiego Diaz|INF|Jr|Pharr, TX\nChristian Hallmark|OF|So|San Antonio, TX\nAidan Eshelman|INF|Fr|Houston, TX\nNathan Hodge|UT|So|College Station, TX\nJalen Owens|P|Fr|Elgin, TX\nNathan Johnson|P/OF|Fr|Katy, TX\nChristopher Gutierrez|P|Fr|Cypress, TX\nCody Demont|P|Jr|Cibolo, TX\nRyan Self|P|Fr|San Antonio, TX\nCaden Miller|UT|So|Madisonville, TX\nRyan Jester|P|So|Spring Branch, TX\nRyan Mason|P|Fr|San Antonio, TX\nJake Qualia|P|Fr|Lubbock, TX\nTyler Dobbs|P|Jr|Lewisville, TX\nKade Davis|OF|Jr|Cedar Park, TX\nBrock DeYoung|UTL|Jr|Katy, TX\nJosh Hernandez|C|Fr|Corpus Christi, TX\nLuke Meredith|OF|Jr|Kansas City, MO\nDavidenko Rodriguez|INF|Fr|Katy, TX\nConnor Lovin|LHP|Jr|Columbia, TX\nJorge De Los Santos|UTL|Jr|Monterrey, Mexico\nAntonio Solis|RHP|Fr|Mercedes, TX\nRonin Vicenti|RHP|Jr|Blue Springs, MO\nCole Neatherlin|OF|Jr|Midland, TX\nEasten Smith|RHP|Gr|Glenn Heights, TX\nColton Sikes|RHP|Fr|Huntsville, TX\nAdam Guazzo|RHP|Gr|Huntley, IL\nJason Berglund|LHP|Jr|Parker, CO\nJack Frankel|RHP|So|Plano, TX\nLuke Williams|RHP|Fr|New Braunfels, TX\nGarland Whitehead|INF|Fr|Boerne, TX\nKason Hullum|LHP|Fr|Driftwood, TX\nKeller Lindeman|RHP|Jr|Rockwall, TX\nJackson Grimes|LHP|Fr|Boerne, TX\nAidan Huante|C|Jr|40\nShane Jessen|RHP|Jr|Houston, TX\nZeke Bullard|INF|Fr|College Station, TX\nDrew Johnson|RHP||Spring, TX",
   "enroll": 30580,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -1603,9 +1605,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 229027
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2027"
  },
  {
   "id": "wichitastateuniversity",
@@ -1817,7 +1818,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://clemsontigers.com/sports/baseball/roster",
   "coachUrl": "https://clemsontigers.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Eston Simpson|RHP|So|Jefferson, GA\nDylan Harrison|RHP/INF|So|Fontana, CA\nJake Morris|LHP|So|Lugoff, SC\nLandon Fowler|RHP|So|Easley, SC\nDanny Nelson|RHP|So|Hershey, PA\nDan Margolies|LHP|So|Cheshire, CT\nJackson Moore|OF|So|Hartsville, SC\nNick Frusco|LHP|So|Miller Place, NY\nJackson Taylor|INF|So|Marietta, GA\nTyler Lichtenberger|INF|Jr|Boca Raton, FL\nDane Moehler|RHP|Jr|Marietta, GA\nLuke Gaffney|INF/C|Gr|Danville, KY\nDion Brown|RHP|Jr|York, SC\nBrendon Bennett|LHP|Jr|Novi, MI\nChance Fitzgerald|RHP|Sr|Sanford, FL\nTryston McCladdie|INF/OF|Sr|Harlem, GA\nTy Marshall|C|Sr|Cayce, SC\nJacob McGovern|LHP|Sr|Seneca, SC\nJarren Purify|INF|Sr|Detroit, MI\nAidan Knaak|RHP|Sr|Fort Myers, FL\nEthan Offing|UT|Fr|Irmo, SC\nBennett Edwards|C/OF|So|Laurens, SC\nKailen Hackmann|RHP|So|Arlington, VA\nLouis Hernandez Jr.|INF|Fr|Sanford, FL\nLandon White|RHP|Gr|Wallingford, CT\nCarson Adomnik|RHP|Fr|Hiram, GA\nKayden McGlauflin|RHP|Fr|Matthews, NC\nEthan Trivison|LHP|Fr|Jupiter, FL\nJaxon Matthews|OF|Fr|Davidson, NC\nIsaac Incinelli|INF|So|Winter Park, FL\nIsaac Cadena|C|Sr|Placentia, CA\nJackson Miller|LHP|So|White Lake, MI\nLucas Cannady|UT|Fr|Tallahassee, FL\nJamie Daly|OF|Jr|Evans, GA\nParker Davis|LHP|Fr|Simpsonville, SC\nJack Schuman|OF|Fr|Bonn, Germany\nChase Kiker|RHP/INF|Fr|Indian Trail, NC\nTroy Sudbrook|INF|Gr|Avon, OH\nSterling Coaxum|OF|Fr|Charleston, SC",
   "enroll": 23300,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -1829,9 +1830,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 217882
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2026"
  },
  {
   "id": "dukeuniversity",
@@ -1963,7 +1963,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://ramblinwreck.com/sports/m-basebl/roster",
   "coachUrl": "https://ramblinwreck.com/sports/m-basebl/coaches",
-  "roster": "",
+  "roster": "Judson Hartwell|INF/OF|So|Watkinsville, GA\nCooper Underwood|LHP|So|Acworth, GA\nJustin Shadek|RHP|Sr|Kinnelon, NJ\nColeman Lewis|OF|So|Lake Park, GA\nRyan Zuckerman|INF|Sr|Yardley, PA\nJamie Vicens|RHP|So|Atlanta, GA\nDylan Loy|LHP|Sr|Pigeon Forge, TN\nAdam McKelvey|LHP|Jr|Roswell, GA\nKent Schmidt|INF|Sr|Marietta, GA\nJake Lankie|RHP|Sr|Alpharetta, GA\nCaleb Daniel|OF|Jr|Cartersville, GA\nWill Baker|INF|Jr|Upper Coomera, Queensland, Australia\nDrew Rogers|C/INF|Jr|Tempe, AZ\nJackson Blakely|RHP|Jr|Thomaston, GA\nDimitri Angelakos|RHP|Jr|Woodstock, GA\nNathanael Coupet|C/INF|Sr|Boynton Beach, FL\nCarson Ballard|RHP|Gr|Alpharetta, GA\nCaden Gaudette|RHP|Gr|Alpharetta, GA\nJayden Stroman|RHP|So|Medford, NY\nCooper Blauser|INF|Gr|Alpharetta, GA\nJordan Lodise|INF|So|Brunswick, GA\nEzekiel Lara|OF|Fr|Cerritos, CA\nKolby Martin|INF|Fr|Canton, GA\nJack Richerson|INF|Fr|Brookhaven, GA\nIsaiah Galason|INF|Fr|Kathleen, GA\nEli Stephens|C/OF|Jr|Warner Robins, GA\nLuke Nitkowski|RHP|Fr|Alpharetta, GA\nJosh Gunther|RHP|Sr|Fairhope, AL\nLogan Keilen|C|Jr|St. Johns, MI\nHolden Pantier|INF|Jr|Erie, CO\nJackson Morgan|OF|Jr|Alpharetta, GA\nReid Gainous|RHP|Fr|Cairo, GA\nPatrick Walsh|INF|So|Huntersville, NC\nMichael Nottleman|LHP/OF|Fr|Columbus, GA\nTyler Guerin|RHP|Jr|Shoreview, MN\nBrett Slymen|RHP|Fr|Aliso Viejo, CA\nBrady Fox|LHP|Jr|Hockessin, DE\nRyan Engle|LHP/OF|Fr|Kernersville, NC",
   "enroll": 18785,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -1975,9 +1975,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 139755
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2027"
  },
  {
   "id": "universityoflouisville",
@@ -2045,7 +2044,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://miamihurricanes.com/sports/baseball/roster",
   "coachUrl": "https://miamihurricanes.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Vance Sheahan|Infield|Sr|Lake Worth, FL\nBrandon DeGoti|Infield|Jr|Miami, FL\nDylan Dubovik|Outfield|So|Coral Springs, FL\nFabio Peralta|Outfield|Jr|Miami, FL\nTJ Coats|Right-handed pitcher|Sr|Overland Park, KS\nMichael Taylor|Right-handed pitcher|Gr|Santa Clarita, CA\nGabriel Milano|Infield|So|Miami, FL\nFrank Menendez|Left-handed Pitcher|Sr|Miami, FL\nMichael Torres|Outfield|Jr|Miami, FL\nAlonzo Alvarez|Catcher|So|Brentwood, CA\nBrixton Lofgren|Right-handed pitcher|Sr|Miami, FL\nJack Durso|Left-handed pitcher|So|Seaford, NY\nAJ Ciscar|Right-handed pitcher|Jr|Weston, FL\nSebastian Santos-Olson|Left-handed pitcher|So|Port Chester, NY\nLazaro Collera|Right-handed pitcher|Jr|Miami, FL\nRookie Shepard|Infield|Fr|Las Vegas, NV\nTrey King|Infield|Sr|Peachtree City, GA\nBlake Morningstar|Right-handed pitcher|Sr|Wyalusing, PA\nJack Ensell|Right-handed pitcher|Jr|Jacksonville, FL\nJon Mora|Outfield|Fr|Tamarac, FL\nAnthony Murphy|Outfield|Fr|Corona, CA\nJose Lopez|Catcher/Infield|So|Miami, FL\nBraeden Schnabel|Outfield|Sr|Tempe, AZ\nSkyler Hutto|Right-handed pitcher|Gr|Trinity, AL\nMason Horwat|Right-handed pitcher|Sr|Pittsburgh, PA\nChase Swift|Left-handed pitcher|Jr|Chester, VA\nKaden Varela-Payne|Right-handed pitcher|Fourth-Year Junior|Raleigh, NC\nDaniel Lopez|Right-handed pitcher|Jr|El Paso, TX\nEaston Kitura|Infield/Outfield|Fr|Alberta, Canada\nTrenton Ramsey|Left-handed pitcher|Fr|Ocala, FL\nDevin Diaz|Catcher|Fr|Yorktown Heights, NY\nDylan Mulcahy|Right-handed pitcher|Sr|Austin, TX\nTrent Caraway|Infield|Sr|Dana Point, CA\nBrody Kelly|Right-handed pitcher|Jr|New Smyrna Beach, FL\nAndrew Gette|Right-handed pitcher|Fr|North Oaks, MN\nRJ Diaz|Infield|Fr|Miami, FL\nIvan Sabater|Right-handed pitcher|Fr|Hollywood, FL\nRandy Vega|Catcher|Jr|Kissimmee, FL\nMichal Kovala|Right-handed pitcher|Fourth-Year Junior|Ostrava, Czech Republic",
   "enroll": 12913,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -2057,9 +2056,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 135726
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2026"
  },
  {
   "id": "northcarolinacarolina",
@@ -2255,7 +2253,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://gostanford.com/sports/baseball/roster",
   "coachUrl": "https://gostanford.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Luke Lavin|C|Sr|Laguna Beach, CA\nBrady Reynolds|OF|Sr|Bakersfield, CA\nJack Svinth|RHP|Sr|Rancho Santa Margarita, CA\nBen Reimers|RHP|Sr|Aliso Viejo, CA\nChristian Lim|LHP|Sr|Nashville, TN\nAustin Steeves|LHP|Jr|Petaluma, CA\nTatum Marsh|OF|Jr|San Jose, CA\nCharlie Bates|INF|Jr|Palo Alto, CA\nCohen Gomez|RHP|Jr|Anaheim Hills, CA\nLiam Golden|RHP|Jr|Sacramento, CA\nJJ Moran|INF|Jr|Carlsbad, CA\nParker Warner|RHP|Jr|Livermore, CA\nPhilip Cheong|OF|So|Richmond Hill, Ontario, Canada\nMike Erspamer|LHP|So|San Clemente, CA\nBraden Guentz|RHP|Sr|Clovis, CA\nRashad Hayes Jr.|INF|So|Oakland, CA\nBrock Ketelsen|OF/LHP|So|Scotts Valley, CA\nQuinten Marsh|LHP|So|San Jose, CA\nHenry McDonald|C|Jr|South Pasadena, CA\nColt Peterson|RHP|So|Orange, CA\nBrock Sell|OF/INF|So|Stockton, CA\nAndrew Shaw|LHP|So|Woodstock, GA\nNolan Stoll|C|So|Stevenson Ranch, CA\nTeddy Tokheim|INF/OF|So|Seattle, WA\nDillon Moss|C|Fr|Bradenton, FL\nHunter Harrington|OF|Fr|San Diego, CA\nAlex Harrington|INF|Fr|San Diego, CA\nMatt Maxon|RHP/OF|Fr|Carmel, CA\nAaron Dierks|RHP|Fr|Springfield, VA\nEvan Alexander|P|Fr|Santa Monica, CA\nBryce Hill|RHP|Fr|Greenwich, CT\nAlika Ahu|INF|Fr|Honolulu, HI\nGraham Schlicht|RHP|Fr|Lafayette, CA\nJulian Cazares|RHP|Fr|Los Banos, CA\nCody Kiemele|LHP|So|Riverside, CA\nArcher Horn|RHP/INF|Fr|San Mateo, CA",
   "enroll": 7554,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -2267,9 +2265,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 243744
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2027"
  },
  {
   "id": "universityofvirginia",
@@ -2283,7 +2280,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://virginiasports.com/sports/baseball/roster",
   "coachUrl": "https://virginiasports.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Will Broderick|C|3rd Year|San Antonio, TX\nNoah Murray|INF|4th Year|Crozet, VA\nWill Yow|INF|1st Year|Charlottesville, VA\nReid Howard|INF|3rd Year|Ferdinand, IN\nMichael Elko|INF|Gr|College Station, TX\nRJ Holmes|INF|2nd Year|Menifee, CA\nSal Mineo|OF|3rd Year|Prospect, PA\nJordan Crosland|OF|4th Year|Suffolk, VA\nThomas O’Connell|C|2nd Year|West Hartford, CT\nHenry Zatkowski|LHP|3rd Year|Clarksville, MD\nSal Garcia|INF|1st Year|Summit, NJ\nCharlie Oschell|RHP|4th Year|Phoenixville, PA\nZach Jackson|OF|3rd Year|Smyrma, GA\nWill Mahala|OF|2nd Year|Far Hills, NJ\nJake Weatherspoon|C|4th Year|Melbourne, FL\nBradley McCafferty|C|1st Year|Beverly, MA\nSam Harris|1B/OF|4th Year|Urbandale, IA\nJohn Downing|LHP|Gr|New Hyde Park, NY\nNoah Yoder|RHP|2nd Year|Mechanicsville, VA\nLee Sowers|INF|3rd Year|Glen Allen, VA\nColton Guillot|INF/RHP|1st Year|Gulf Breeze, FL\nJohn Paone|RHP|2nd Year|Lexington, MA\nMax Stammel|LHP|3rd Year|Dallas, TX\nSerigne Sarré|LHP|3rd Year|Silver Spring, MD\nBryant James|INF|1st Year|Annandale, VA\nBrendan Cowen|LHP|3rd Year|Leesburg, VA\nQuinn Showalter|RHP|1st Year|Collierville, TN\nCannon Murtagh|OF|1st Year|Tampa, FL\nBryce Neely|INF/OF|2nd Year|Midlothian, VA\nBarrett Bucholz|OF/C|1st Year|Mechanicsville, VA\nMichael Yeager|RHP|3rd Year|Greenwich, CT\nWyatt Clatur|RHP|1st Year|Nolensville, TN\nTommy Roldan|LHP|4th Year|Poolesville, MD\nPierce Quinn|RHP|1st Year|Havre de Grace, MD\nRyan Prior|RHP|2nd Year|Sea Girt, NJ\nSean Loggie|LHP|1st Year|Westfield, NJ\nThomas Stewart|RHP|2nd Year|Lakewood, CO\nGriffin Loy|RHP|1st Year|Nancy, KY\nAntonio Perrotta|1B/OF|4th Year|Rockville, MD\nRobbie Lee|RHP|Gr|Washington, DC\nChristian Lucarelli|RHP|2nd Year|Beaver Falls, PA\nNate Bassett|RHP|4th Year|Bristow, VA\nCole Duhaime|LHP|1st Year|Clarkston, MI\nJoey Giordano|LHP|3rd Year|Montvale, NJ",
   "enroll": 17597,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -2295,9 +2292,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 234076
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2026"
  },
  {
   "id": "virginiatech",
@@ -2311,7 +2307,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://hokiesports.com/sports/baseball/roster",
   "coachUrl": "https://hokiesports.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Pete Daniel|IF|Sr|Nashville, TN\nJohn Michael Szefc|IF|Fr|Blacksburg, VA\nSam Grube|IF/OF|Jr|Mechanicsburg, PA\nEvan Hankins|IF|So|Bristol, VA\nNick Locurto|OF|Sr|Garnerville, NY\nClay Grady|IF|Gr|Suffolk, VA\nEthan Grim|P|So|Mohnton, PA\nEthan Ball|IF|So|McLean, VA\nEthan Gibson|IF|Sr|Abingdon, VA\nCJ Oxendine|C|So|North Myrtle Beach, SC\nCaleb Strawhecker|C|Jr|West Grove, PA\nHudson Lutterman|IF|Jr|Knoxville, TN\nNate Bennett|P|Jr|London, Ontario\nNic Abraham|P|Jr|Elk Grove, CA\nConnor Guy|OF|Jr|Keystone Heights, FL\nMike Staiano|P|Sr|RIdgewood, NJ\nAJ Camp|P|Sr|Stallings, NC\nDaniel Powell|P|Sr|Roswell, GA\nKaden Hilburger|P|Gr|Yorktown, VA\nDanny Lazaro|P|Sr|Tampa, FL\nEthan Lee|P|Fr|West Nyack, NY\nOwen Green|P/OF|Fr|Ballantyne, NC\nAiden Arnett|OF|Fr|Stoughton, WI\nJustin Muñoz|C|Fr|Hackensack, NJ\nWill Vetter|P|Fr|Cary, NC\nTalan McConnell|P|Jr|Belmont, NC\nBrooks Carter|C/INF|Sr|Shallowater, TX\nKaiden Lopez|P|Jr|Orlando, FL\nDrake Purvis|P|Jr|Siler City, NC\nBrady Elrod|OF|Fr|Mechanicsville, VA\nLucas Delacruz|IF|Fr|Charlotte, NC\nCam Hayworth|P|Fr|Kingsport, TN\nPalmer Hornick|IF|Fr|Spartanburg, SC\nWillie Hurt|IF|So|Midlothian, VA\nLogan Eisenreich|P|Jr|South Riding, VA\nRyan Walsh|P|So|Pittsburgh, PA\nAlex Hoffman|P/UT|Fr|Charlotte, NC\nBrantley Truitt|IF/OF|Sr|Charlotte, NC\nDax Hammett|P|Fr|Haskell, AR\nTre Cole|P|Fr|Champaign, IL",
   "enroll": 30923,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -2323,9 +2319,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 233921
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2026"
  },
  {
   "id": "wakeforestuniversity",
@@ -2631,7 +2626,7 @@
    ],
    [
     "Parker Bangs",
-    "Assistant Pitching Coach",
+    "Assistant Coach",
     "p.bangs@unf.edu"
    ],
    [
@@ -2729,7 +2724,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://gohatters.com/sports/baseball/roster",
   "coachUrl": "https://gohatters.com/sports/baseball/coaches",
-  "roster": "Wade Shelley|OF|Fr|Webb, AL\nDaniel Garcia|INF|Fr|Maitland, FL\nCade Centracchio|INF|So|Cumming, GA\nJack Harley|INF|So|Mendham, NJ\nBenjamin Rogozinski Jr.|C/OF|Fr|Grayson, GA\nFabian Antonsanti-Soto|INF|Fr|Minneola, FL\nPaul Napolitano|INF|Sr|Rockville Centre, NY\nEsteban Dessureault|INF|So|Trois-Rivieres, Quebec\nZach Bender|OF|Fr|Cary, NC\nDanny Perez|C|Jr|Hialeah, FL\nAaron Hernandez|LHP|Fr|Miami, FL\nBJ Gibson|OF|Jr|Rochelle, GA\nTripp Rosenberger|RHP|Fr|Winter Springs, FL\nAkhil Nimmala|UTL|Jr|Valrico, FL\nYodelkis Quevedo|UTL|Fr|Hialeah, FL\nJoel Core|RHP|Sr|Orlando, FL\nJosh Martinez|RHP|Fr|Utica, NY\nAnthony Filice|RHP|So|Orlando, FL\nJohn Carter|INF|Jr|Milan, TN\nJosh Vinciguerra|OF|So|Orange City, FL\nTJ Melani|RHP|Gr|Sanford, FL\nThomas Achey|LHP|So|Orlando, FL\nBrayden Toro|RHP|Jr|Oviedo, FL\nBryce Gluckman|RHP|Jr|Winter Garden, FL\nCameron Johnson|LHP|Jr|Burlington, Ontario, Canada\nJose Roig|RHP|Jr|Miami, FL\nAidan Ray|RHP|Jr|Anchorage, AK\nAndrew Ezell|OF|So|DeLand, FL\nAndre Modugno|RHP|Jr|Upper Saddle River, NJ\nParker Mangano|RHP|Fr|Hoschton, GA\nCannon Feazell|RHP|So|Orlando, FL\nGrant McMeekin|RHP|So|Glendale, AZ\nSamuel Fernandez|C|So|Tampa, FL\nChase Jackson|INF|Jr|McDonough, GA\nPaul Janeczko|RHP|Jr|St. Augustine, FL\nDanilo Soto|INF|Fr|St. Petersburg, FL\nTrace Hartman|RHP|Sr|Baltimore, OH\nHolden Brauner|OF|Jr|Orlando, FL",
+  "roster": "Wade Shelley|OF|Fr|Webb, AL\nDaniel Garcia|INF|Fr|Maitland, FL\nCade Centracchio|INF|So|Cumming, GA\nJack Harley|INF|So|Mendham, NJ\nBenjamin Rogozinski Jr.|C/OF|Fr|Grayson, GA\nFabian Antonsanti-Soto|INF|Fr|Minneola, FL\nPaul Napolitano|INF|Sr|Rockville Centre, NY\nEsteban Dessureault|INF|So|Trois-Rivieres, Quebec\nZach Bender|OF|Fr|Cary, NC\nDanny Perez|C|Jr|Hialeah, FL\nAaron Hernandez|LHP|Fr|Miami, FL\nBJ Gibson|OF|Jr|Rochelle, GA\nTripp Rosenberger|RHP|Fr|Winter Springs, FL\nAkhil Nimmala|UTL|Jr|Valrico, FL\nYodelkis Quevedo|UTL|Fr|Hialeah, FL\nJoel Core|RHP|Sr|Orlando, FL\nJosh Martinez|RHP|Fr|Utica, NY\nAnthony Filice|RHP|So|Orlando, FL\nJosh Vinciguerra|OF|So|Orange City, FL\nTJ Melani|RHP|Gr|Sanford, FL\nThomas Achey|LHP|So|Orlando, FL\nBrayden Toro|RHP|Jr|Oviedo, FL\nBryce Gluckman|RHP|Jr|Winter Garden, FL\nCameron Johnson|LHP|Jr|Burlington, Ontario, Canada\nJose Roig|RHP|Jr|Miami, FL\nAidan Ray|RHP|Jr|Anchorage, AK\nAndrew Ezell|OF|So|DeLand, FL\nAndre Modugno|RHP|Jr|Upper Saddle River, NJ\nParker Mangano|RHP|Fr|Hoschton, GA\nCannon Feazell|RHP|So|Orlando, FL\nGrant McMeekin|RHP|So|Glendale, AZ\nSamuel Fernandez|C|So|Tampa, FL\nChase Jackson|INF|Jr|McDonough, GA\nPaul Janeczko|RHP|Jr|St. Augustine, FL\nTrace Hartman|RHP|Sr|Baltimore, OH\nHolden Brauner|OF|Jr|Orlando, FL",
   "season": "2027",
   "coaches": [
    [
@@ -3485,7 +3480,9 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 181002
   },
-  "flags": []
+  "flags": [
+   "The roster page couldn't be reached today; showing the last good copy."
+  ]
  },
  {
   "id": "georgetownuniversity",
@@ -3874,7 +3871,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://highpointpanthers.com/sports/baseball/roster",
   "coachUrl": "https://highpointpanthers.com/sports/baseball/coaches",
-  "roster": "Cohen Bettencourt|C|So|Charlotte, NC\nFrank Kelly|INF|Sr|Lexington, SC\nMarcus Martin|P/INF|Jr|Olney, MD\nLance Morgan|INF|Fr|\nJustin Silverstein|P|Jr|Shelton, CT\nJack Clark|OF|Jr|Tampa, FL\nJace Kohler|INF|Jr|Clearwater, FL\nWill Tyrrell|OF|Jr|Nashville, TN\nNoah Zimmerman|P|Sr|Lititz, PA\nDiego Garcia|INF|Jr|Caguas, Puerto Rico\nAdam Schreiber|RHP|Fr|\nEli Smith|C/RHP|Fr|\nJustin Ruiz|C|Sr|Miami, FL\nKaden Budke|INF|Jr|Salina, KS\nWill Taylor|LHP|Gr|Webster, NY\nDylan Story|P|Sr|Lexington, NC\nJack Carey|P|Sr|Denver, CO\nAidan Paul|P|Sr|Medina, NY\nMateo Wells|P|Jr|Zionsville, IN\nLane Allen|INF|Sr|Corinth, TX\nCaleb Hammond|OF|Sr|High Point, NC\nE'mar Fleming ll|INF|So|Dallas, TX\nNicolas Lembo|OF|So|Danvers, MA\nGarrett Gandolfo|RHP|Fr|\nCharlie Wilson|OF|Fr|\nNic Turner|RHP|Fr|\nTyler Shafer|P|Sr|High Point, NC\nBrett Connolly|OF/INF|So|Downingtown, PA\nCam Uzzillia|INF/OF|So|Tampa, FL\nWade Walton|P|Jr|Lithia, FL\nJT Williams|RHP|Fr|\nMisael Maldonado-Baez|OF|Jr|Santa Isabel, Puerto Rico\nMark Salicco|P|Sr|Waxhaw, NC\nKeaton Matlick|LHP|Sr|Paola, KS\nTy Davis|P|So|Denver, NC\nCharlie Jones|RHP|Sr|Rumson, NJ\nJoshua Martinez|C|Jr|Holly Sprins, NC",
+  "roster": "Cohen Bettencourt|C|So|Charlotte, NC\nFrank Kelly|INF|Sr|Lexington, SC\nMarcus Martin|P/INF|Jr|Olney, MD\nLance Morgan|INF|Fr|\nJustin Silverstein|P|Jr|Shelton, CT\nJack Clark|OF|Jr|Tampa, FL\nJace Kohler|INF|Jr|Clearwater, FL\nWill Tyrrell|OF|Jr|Nashville, TN\nNoah Zimmerman|P|Sr|Lititz, PA\nDiego Garcia|INF|Jr|Caguas, Puerto Rico\nAdam Schreiber|RHP|Fr|\nEli Smith|C/RHP|Fr|Charleston, WV\nJustin Ruiz|C|Sr|Miami, FL\nKaden Budke|INF|Jr|Salina, KS\nWill Taylor|LHP|Gr|Webster, NY\nDylan Story|P|Sr|Lexington, NC\nJack Carey|P|Sr|Denver, CO\nAidan Paul|P|Sr|Medina, NY\nMateo Wells|P|Jr|Zionsville, IN\nLane Allen|INF|Sr|Corinth, TX\nCaleb Hammond|OF|Sr|High Point, NC\nE'mar Fleming ll|INF|So|Dallas, TX\nNicolas Lembo|OF|So|Danvers, MA\nGarrett Gandolfo|RHP|Fr|\nCharlie Wilson|OF|Fr|\nNic Turner|RHP|Fr|Oak Ridge, NC\nTyler Shafer|P|Sr|High Point, NC\nBrett Connolly|OF/INF|So|Downingtown, PA\nCam Uzzillia|INF/OF|So|Tampa, FL\nWade Walton|P|Jr|Lithia, FL\nJT Williams|RHP|Fr|\nMisael Maldonado-Baez|OF|Jr|Santa Isabel, Puerto Rico\nMark Salicco|P|Sr|Waxhaw, NC\nKeaton Matlick|LHP|Sr|Paola, KS\nTy Davis|P|So|Denver, NC\nCharlie Jones|RHP|Sr|Rumson, NJ\nJoshua Martinez|C|Jr|Holly Sprins, NC",
   "season": "2027",
   "coaches": [
    [
@@ -4404,7 +4401,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://hawkeyesports.com/sports/baseball/roster",
   "coachUrl": "https://hawkeyesports.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Max Burt|C|4th|Mason City, IA\nKyle Alivo|IF/RHP|3rd|Franklin, WI\nJaylen Ziegler|OF|Gr|Urbandale, IA\nCarter Geffre|C|3rd|Ames, IA\nJaixen Frost|IF|4th|Kellerton, IA\nJaron Bleeker|RHP|3rd|Sergeant Bluff, IA\nKellen Strohmeyer|UTIL|Gr|Dubuque, IA\nNick Heitman|RHP|3rd|McCordsville, IN\nBrady Ferguson|RHP|2nd|Omaha, NE\nMaddux Frese|RHP|4th|Norway, IA\nBrolan Frost|LHP|2nd|Waterford, WI\nBrody Irlbeck|LHP/OF|2nd|Kansas City, MO\nBeau Leisure|RHP|4th|Knoxville, IA\nTate Slagle|UTIL/RHP|2nd|Algona, IA\nNick Terhaar|RHP|2nd|Saginaw, MN\nBen Toft|OF|2nd|Wilmette, IL\nTrevor Vande Hey|OF|2nd|De Pere, WI\nBrett White|UTIL|3rd|North Liberty, IA\nCarter Wilcox|LHP|2nd|Aurora, CO\nGarrett Luett|IF|1st|Underwood, IA\nTy Mikkelsen|RHP|3rd|Grimes, IA\nWrigley Matthys|OF|3rd|Davenport, IA\nCarson Crider|RHP|1st|Wake Forest, NC\nNathan Hopkins|IF|4th|Parker, CO\nGavin de Jesus|IF|1st|West Des Moines, IA\nLuke Manderson|RHP/OF|1st|Jacksonville, FL\nBrooks McCarty|LHP|1st|Orange City, IA\nDiego Frey|IF|Gr|Covina, CA\nRyan Stedman|RHP|1st|West Des Moines, IA\nSawyer Stein|1B|3rd|Eau Claire, WI\nReid Burkle|RHP|3rd|Cedar Rapids, IA\nMyles Davis|IF|3rd|Marion, IA\nAustin Dean|LHP|2nd|Alexandria, VA\nRowan Donels|RHP|4th|Cedar Rapids, IA\nAaron Holland|C|Gr|Wheaton, IL\nWill Pierro|RHP|2nd|Dubuque, IA\nDrew Rerick|RHP|3rd|Fargo, ND",
   "enroll": 22264,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -4416,9 +4413,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 153658
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2026"
  },
  {
   "id": "universityofmarylandcollegep",
@@ -4703,7 +4699,7 @@
   "rosterUrl": "https://ohiostatebuckeyes.com/sports/baseball/roster",
   "coachUrl": "https://ohiostatebuckeyes.com/sports/baseball/coaches",
   "roster": "Sam York|INF|Jr|El Dorado, AR\nAndrew Fulmer|INF|So|Tullahoma, TN\nAlex Bemis|OF|Sr|Monroe, OH\nJordan Serrano|OF|So|Somerdale, NJ\nZak Sigman|RHP|Sr|Grove City, OH\nAddison Binnie|OF|Sr|Clinton, IA\nCJ Reid|INF|Sr|Colorado Springs, CO\nBrock Moore|C|Jr|Urbandale, IA\nConnor Fuhrer|RHP|So|Loveland, OH\nWilson Wells|RHP/OF|Fr|Granville, OH\nGavin West|INF|Sr|Macon, GA\nJacob Parr|OF|So|Lemont, IL\nSahil Patel|LHP|Gr|Buford, GA\nOwen Graf|RHP|So|Toledo, OH\nJack Cecil|RHP|Jr|Lebanon, OH\nDane Harvey|1B|Sr|Warfordsburg, PA\nChris Domke|RHP|Sr|North Royalton, OH\nJake Michalak|RHP|Sr|North Royalton, OH\nPierce Herrenbruck|RHP|Sr|Evansville, IN\nJude Fisher|RHP|So|Cleveland, OH\nNathan Bryant|RHP|Fr|Akron, OH\nKayden Campbell|INF|Fr|Kennesaw, GA\nMartin Serrano|C|Jr|Pocatello, ID\nLandon Thiel|LHP|Fr|Massillon, OH\nMack Hieber|RHP|Fr|Hamler, OH\nRyder Hernandez|INF|Gr|Cedar Park, TX\nLincoln McVicker|RHP|Sr|Highlands Ranch, CO\nAustin Rose|C|So|Newark, OH\nChance Key|LHP|Gr|Waverly, IA\nJaxon Murray|INF|Fr|Beallsville, OH\nRyan Zamora|RHP|Gr|Elk Grove, CA\nLogan Cole|RHP|Fr|Liberty Township, OH\nKellan Klosterman|RHP|Jr|Loveland, OH\nBrady Lester|OF|Sr|Fredericktown, OH\nGavin Kuzniewski|RHP|Jr|Fishers, IN\nNick Sawyer|RHP|Sr|Upper Arlington, OH",
-  "season": "2026",
+  "season": "2027",
   "coaches": [
    [
     "Justin Haire",
@@ -4896,7 +4892,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://uclabruins.com/sports/baseball/roster",
   "coachUrl": "https://uclabruins.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Roch Cholowsky|INF|Jr|Chandler, AZ\nAidan Espinoza|OF|So|Huntington Beach, CA\nMichael Cunningham|OF|Gr|Los Angeles, CA\nPhoenix Call|INF|Jr|Porter Ranch, CA\nKasen Khansarinia|C|So|Chino Hills, CA\nDominic Cadiz|INF|Fr|Sherman Oaks, CA\nRoman Martin|INF|Jr|Whittier, CA\nWill Gasparino|OF|Jr|Los Angeles, CA\nIan May|LHP|Sr|Laguna Niguel, CA\nPayton Brennan|OF|Jr|Rocklin, CA\nZach Strickland|RHP|Fr|Arcadia, CA\nLandon Stump|RHP|Jr|Morgan Hill, CA\nJake Swenson|RHP|Jr|Camas, WA\nDavid Mysza|INF|Fr|Sierra Madre, CA\nWylan Moss|RHP|So|Tustin, CA\nJack O'Connor|RHP|Sr|Palos Verdes, CA\nJarrod Hocking|OF|Sr|Anaheim Hills, CA\nJustin Lee|RHP|Jr|Los Angeles, CA\nMaverek Russell|INF|Fr|Whittier, CA\nLogan Reddemann|RHP|Jr|Palmdale, CA\nCJ Bott|RHP|So|Scottsdale, AZ\nAiden Aguayo|INF|Fr|Whittier, CA\nEaston Hawk|RHP|So|Granada Hills, CA\nFinn McIlroy|RHP|Sr|Carlsbad, CA\nHayden George|RHP|Fr|San Clemente, CA\nBlake Balsz|C|Jr|Rancho Santa Margarita, CA\nMack Edwards|LHP|Fr|Reno, NV\nChris Aldrich|RHP|Gr|Oak Park, CA\nTyler Dunning|INF|Fr|Rancho Santa Margarita, CA\nDean West|OF|Jr|Woodland Hills, CA\nTrey Gudoy|OF|Fr|Escondido, CA\nChris Grothues|LHP|Jr|Anaheim Hills, CA\nCashel Dugger|C|Jr|Castle Pines, CO\nElai Iwanaga|RHP|Fr|Mililani, HI\nMulivai Levu|1B|Jr|Huntington Beach, CA\nIan Fisher|LHP|Fr|Carlsbad, CA\nAngel Cervantes|RHP|Fr|Lynwood, CA\nMichael Barnett|RHP|Sr|Lafayette, CA\nWill Crain|RHP|Fr|Mercer Island, WA\nCal Randall|RHP|Jr|Discovery Bay, CA",
   "enroll": 33475,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -4908,9 +4904,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 110662
   },
-  "flags": [
-   "The 2026 roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2026"
  },
  {
   "id": "uscsoutherncal",
@@ -5103,7 +5098,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://thesundevils.com/sports/baseball/roster",
   "coachUrl": "https://thesundevils.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Brody Briggs|C|Sr|Tulsa, OK\nEaston Barrett|LHP|Jr|Springville, UT\nJosh Butler|RHP|Sr|Phoenix, AZ\nEli Buxton|RHP|Jr|Sand Springs, OK\nLandon Hairston|INF|Jr|Queen Creek, AZ\nTaylor Penn|RHP|Jr|Versailles, KY\nAusten Roellig|IF|Sr|Rancho Cucamonga, CA\nDominic Smaldino|INF|Sr|Ladera Ranch, CA\nSam Myers|OF|Sr|Cypress, TX\nRyan Caruso|RHP|So|Tempe, AZ\nAshton Higgins|RHP|So|Scottsdale, AZ\nAustin Musso|RHP|So|Mascoutah, IL\nFinn Leach|INF|So|Seattle, WA\nBrenden Lewis|INF|So|Santee, CA\nDavid Hogg II|IF|Jr|Mansfield, TX\nDavis Perkins|INF/RHP|So|Southlake, TX\nJet Berry|INF|Fr|Queen Creek, AZ\nPreston Newberry|OF|Sr|Tyler, TX\nAlex Valentin|LHP|Sr|Hollywood, FL\nCaden Sheridan|C|Jr|Thornville, OH\nEvan O'Connor|LHP|Fr|Weatherford, TX\nJackson Weber|C/IF|Fr|Scottsdale, AZ\nJames Hays|RHP|Sr|Hawkinsville, GA\nDylan Wood|RHP|So|Elk Grove, CA\nJacob Bardwell|OF/LHP|Jr|Fort Wayne, IN\nEli Curtis|RHP/UTL|Fr|Groves, TX\nJackson Hotchkiss|OF|Jr|Battle Ground, WA\nLiam Roche|LHP|Jr|Overland Park, KS\nJoey McMannis|RHP|Jr|Emmitsburg, MD\nJaxen Maxey|RHP|Fr|Chandler, AZ\nJohnny Stacy|RHP|Sr|San Antonio, TX\nMason Henry|RHP|Fr|Pleasant Grove, UT\nJC Pacheco|SS/RHP|Fr|Wayne, NJ\nLuke Wiltrakis|RHP|Sr|Sandy Springs, GA\nDeclan Fitzgerald|RHP|Fr|Fullerton, CA\nOliver Boone|RHP|Jr|North Hollywood, CA\nJordan Ransom|IF/OF|Fr|Gilbert, AZ\nAdolfo Pacheco|C/UTL|So|Laveen, AZ\nJett Wright|RHP|So|Dallas, TX\nJake Escalante|OF/LHP|Fr|Aptos, CA",
   "enroll": 64674,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -5115,9 +5110,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 104151
   },
-  "flags": [
-   "The 2027 roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2027"
  },
  {
   "id": "bayloruniversity",
@@ -5217,7 +5211,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://gobearcats.com/sports/baseball/roster",
   "coachUrl": "https://gobearcats.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Parker McDaniels|C|Jr|Lewis Center, OH\nLuke Sefcik|INF|Sixth Year|Palos Heights, IL\nCharlie Niehaus|INF|Sr|West Chester, OH\nQuinton Coats|INF|Jr|Olathe, KS\nGavin Brewer|C|Jr|Knoxville, TN\nCarson Marsh|RHP|Sr|West Chester, OH\nRyan Tyranski|INF/OF|Jr|Birmingham, MI\nAdam Buczkowski|RHP|Jr|Carmel, IN\nTommy Boba|RHP|Gr|Wheaton, IL\nDerrick Pitts|OF|Jr|St. Louis, MO\nBrenden Garula|LHP|Gr|Mason, OH\nConlan Daniel|OF|Jr|Cincinnati, OH\nJackson Reardon|INF|So|Hebron, KY\nEnzo Infelise|C|So|New Lenox, IL\nBrennan Eager|LHP|Jr|West Monroe, LA\nLuke Kosko|OF|So|Pittsburgh, PA\nJackson Smith|INF|Jr|Channahon, IL\nTucker King|RHP|So|Western Springs, IL\nBen Voegele|INF|So|Hamilton, OH\nJoe DuSell|OF|So|Elgin, IL\nConnor Blue|RHP|So|O'Fallon, IL\nAlex Gonzalez|RHP|So|McLean, VA\nScott DiMarco|RHP|So|Medina, OH\nChad Brown|RHP|So|Hemlock, MI\nJamir Johnson|OF|Fr|Locust Grove, GA\nRyan Morel|OF|Fr|West Nyack, NY\nDylan Fairchild|INF|Fr|Wixom, MI\nGary Gibson II|RHP/OF|Fr|Lexington, KY\nHarrison Pollina|RHP|Fr|Arlington, TN\nZach Robinson|RHP|Sr|Salisbury, MD\nLandyn Dykes|C|Fr|Statham, GA\nNathan O'Donnell|RHP|So|New Lenox, IL\nAndrew Mahoney|LHP|Fr|Novi, MI\nSeb Shulsky|RHP|Fr|Canonsburg, PA\nGavin Michaels|UTL|Fr|Bloomington, IL\nConnor Osier|RHP|Jr|Rochester, NY\nCam Anderson|RHP|Fr|Amelia, OH\nCole Adams|LHP|Fr|West Liberty, KY\nPaul Toovalian|RHP|So|Commerce, MI\nNolan Bernard|RHP|Jr|Walden, TN\nBeckett Doane|LHP|Fr|Noblesville, IN\nOwen Wilczek|RHP|Fr|Big Lake, MN",
   "enroll": 29882,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -5229,9 +5223,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 201885
   },
-  "flags": [
-   "The 2027 roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2027"
  },
  {
   "id": "universityofhouston",
@@ -6455,7 +6448,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://gocamels.com/sports/baseball/roster",
   "coachUrl": "https://gocamels.com/sports/baseball/coaches",
-  "roster": "Mike Murphy|OF|Sr|Minooka, IL\nLuke Collier|INF|Gr|Asheville, NC\nIan Haines|C|Jr|Buckeye, AZ\nNick Biasi|LHP|Gr|Hazel Township, PA\nEli Selga|OF/INF|Jr|Chula Vista, CA\nPierce Bouwman|INF|Sr|Sanford, NC\nAndrew Schuldt|C|Gr|Cornelius, NC\nDarnell Parker Jr.|INF|Sr|Carrollton, VA\nJaden Rose|OF/INF|Jr|Overland Park, KS\nLleyton Grubich|LHP|Sr|Mchenry, IL\nKade Durnin|RHP|Jr|Linn Creek, MO\nJordan Kuhnau|INF|Gr|Alexandria, MN\nLogan Chapman|INF|Sr|Apopka, FL\nMason Smith|RHP|Gr|Denver, NC\nJulio Guerrero|OF|Sr|Zionsville, IN\nConner Berry|RHP|Fr|Greenville, NC\nLogen Sutton|INF|Gr|Knoxville, TN\nCaden Richardson|RHP|Jr|Frisco, TX\nLukas Schramm|OF|Gr|Apex, NC\nLandon Miller|RHP|Jr|Leander, TX\nTristan Bristow|RHP|Jr|San Antonio, TX\nJosh Castellani|INF|Jr|St. Petersburg, FL\nEthan Snyder|RHP|Sr|Welcome, NC\nKaden Schoenly|INF/LHP/OF|So|Enola, PA\nBeckett Howie|RHP|Fr|Matthews, NC\nOwen Simmons|RHP|Sr|Greensboro, NC\nHarrison Lewis|RHP|Sr|Winston-Salem, NC\nAndrew Keller|OF/C|Jr|Fuquay-Varina, NC\nZac Martin|RHP|Gr|Hickory, NC\nAiden Denlinger|RHP|Gr|Cape Coral, FL\nSteve Polizzi|C|Jr|Weston, CT\nBraxton Shaffer|RHP|Sr|Grinnell, IA\nCaden Roth|RHP|Jr|Pleasanton, CA\nBeau Brailey|RHP|Sr|Hoschton, GA\nJett Music|OF/RHP|Jr|Clayton, NC\nBryce Koch|RHP|Jr|Barrington, IL\nLayton Babb|RHP|Jr|Lillington, NC\nJorge Roman|LHP|Jr|Chandler, AZ\nParker Webb|RHP|Gr|Fayetteville, TN\nBrody Cox|LHP|Fr|Gilbert, AZ\nFischer Hendershot|RHP|Jr|Flushing, MI",
+  "roster": "Mike Murphy|OF|Sr|Minooka, IL\nLuke Collier|INF|Gr|Asheville, NC\nIan Haines|C|Jr|Buckeye, AZ\nNick Biasi|LHP|Gr|Hazle Township, PA\nEli Selga|OF/INF|Jr|Chula Vista, CA\nPierce Bouwman|INF|Sr|Sanford, NC\nAndrew Schuldt|C|Gr|Cornelius, NC\nDarnell Parker Jr.|INF|Sr|Carrollton, VA\nJaden Rose|OF/INF|Jr|Overland Park, KS\nLleyton Grubich|LHP|Sr|Mchenry, IL\nKade Durnin|RHP|Jr|Linn Creek, MO\nJordan Kuhnau|INF|Gr|Alexandria, MN\nLogan Chapman|INF|Sr|Apopka, FL\nMason Smith|RHP|Gr|Denver, NC\nJulio Guerrero|OF|Sr|Zionsville, IN\nConner Berry|RHP|Fr|Greenville, NC\nLogen Sutton|INF|Gr|Knoxville, TN\nCaden Richardson|RHP|Jr|Frisco, TX\nLukas Schramm|OF|Gr|Apex, NC\nLandon Miller|RHP|Jr|Leander, TX\nTristan Bristow|RHP|Jr|San Antonio, TX\nJosh Castellani|INF|Jr|St. Petersburg, FL\nEthan Snyder|RHP|Sr|Welcome, NC\nKaden Schoenly|INF/LHP/OF|So|Enola, PA\nBeckett Howie|RHP|Fr|Matthews, NC\nOwen Simmons|RHP|Sr|Greensboro, NC\nHarrison Lewis|RHP|Sr|Winston-Salem, NC\nAndrew Keller|OF/C|Jr|Fuquay-Varina, NC\nZac Martin|RHP|Gr|Hickory, NC\nAiden Denlinger|RHP|Gr|Cape Coral, FL\nSteve Polizzi|C|Jr|Weston, CT\nBraxton Shaffer|RHP|Sr|Grinnell, IA\nCaden Roth|RHP|Jr|Pleasanton, CA\nBeau Brailey|RHP|Sr|Hoschton, GA\nJett Music|OF/RHP|Jr|Clayton, NC\nBryce Koch|RHP|Jr|Barrington, IL\nLayton Babb|RHP|Jr|Lillington, NC\nJorge Roman|LHP|Jr|Chandler, AZ\nParker Webb|RHP|Gr|Fayetteville, TN\nBrody Cox|LHP|Fr|Gilbert, AZ\nFischer Hendershot|RHP|Jr|Flushing, MI",
   "season": "2027",
   "coaches": [
    [
@@ -6827,7 +6820,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://stonybrookathletics.com/sports/baseball/roster",
   "coachUrl": "https://stonybrookathletics.com/sports/baseball/coaches",
-  "roster": "Nick Zampieron|OF|Jr|Port Jefferson Station, NY\nNicholas Rizzo|LHP|Sr|East Islip, NY\nJohn Miedreich|INF|Fr|Greer, SC\nChris Carson|1B/OF|Sr|Lindenhurst, NY\nHunter Colagrande|RHP|So|Kings Park, NY\nShane Meehan|C|Fr|Sayville, NY\nReilly Bridges|RHP|So|Ridgewood, NJ\nTy Panariello|RHP|Sr|Bay Shore, NY\nMike Cervoni|INF|So|Locust Valley, NY\nAlexander Apicella|INF|Jr|Holbrook, NY\nMike Villani|INF|Jr|Thornwood, NJ\nJalen Josey|OF|Fr|Baldwin, NY\nTyler Jones|UTL|Jr|New Hyde Park, NY\nJames Schaffer|INF|Jr|Yardley, PA\nDylan Henshaw|RHP|So|Bardonia, NY\nLuca Mannino|RHP|So|Wrightstown, NJ\nJude McDonald|RHP|Fr|Jacksonville, FL\nNicholas Dromboski|OF|So|Columbus, NJ\nJT Caruso|LHP|Sr|Mount Sinai, NY\nJacob Vaccariello|RHP/INF|Fr|Miller Place, NY\nPat Diaz|INF|Fr|Bronx, NY\nBobby Wescott|1B|Fr|Massapequa, NY\nRJ James|RHP|Jr|Toronto, Ontario\nJohn Pericolosi|INF|Fr|Rockville Centre, NY\nPatrick Boldt|C|Jr|Southport, NC\nChristian Martinez|RHP|Sr|Corpus Christi, TX\nChance Flor|OF|Fr|Boiling Springs, PA\nToufic Khabie|1B/DH|Jr|Aventura, FL\nRichie Heyder|OF|Gr|Holbrook, NY\nLuke Szepek|C|Sr|Albany, NY\nKaleb Hetzel|LHP|Fr|Tappan, NY",
+  "roster": "Nick Zampieron|OF|Jr|Port Jefferson Station, NY\nNicholas Rizzo|LHP|Sr|East Islip, NY\nJohn Miedreich|INF|Fr|Greer, SC\nChris Carson|1B/OF|Sr|Lindenhurst, NY\nHunter Colagrande|RHP|So|Kings Park, NY\nShane Meehan|C|Fr|Sayville, NY\nReilly Bridges|RHP|So|Ridgewood, NJ\nTy Panariello|RHP|Sr|Bay Shore, NY\nMike Cervoni|INF|So|Locust Valley, NY\nAlexander Apicella|INF|Jr|Holbrook, NY\nMike Villani|INF|Jr|Thornwood, NJ\nJalen Josey|OF|Fr|Baldwin, NY\nTyler Jones|UTL|Jr|New Hyde Park, NY\nJames Schaffer|INF|Jr|Yardley, PA\nDylan Henshaw|RHP|So|Bardonia, NY\nLuca Mannino|RHP|So|Wrightstown, NJ\nJude McDonald|RHP|Fr|Jacksonville, FL\nNicholas Dromboski|OF|So|Columbus, NJ\nJT Caruso|LHP|Sr|Mount Sinai, NY\nJacob Vaccariello|RHP/INF|Fr|Miller Place, NY\nPat Diaz|INF|Fr|Bronx, NY\nBobby Wescott|1B|Fr|Massapequa, NY\nRJ James|RHP|Jr|Toronto, Ontario\nJohn Pericolosi|INF|Fr|Rockville Centre, NY\nPatrick Boldt|C|Jr|Southport, NC\nChristian Martinez|RHP|Sr|Corpus Christi, TX\nChance Flor|OF|Fr|Boiling Springs, PA\nToufic Khabie|1B/DH|Jr|Aventura, FL\nLuke Szepek|C|Sr|Albany, NY\nKaleb Hetzel|LHP|Fr|Tappan, NY",
   "season": "2027",
   "coaches": [
    [
@@ -7214,7 +7207,7 @@
   "rosterUrl": "https://libertyflames.com/sports/baseball/roster",
   "coachUrl": "https://libertyflames.com/sports/baseball/coaches",
   "roster": "Tanner Marsh|INF|Jr|Asheboro, NC\nDylan Grabowski|INF/RHP|Jr|Trafford, PA\nRiley Gibson|RHP|Fr|Southern Shores, NC\nJaxon Sorenson|INF|Sr|Idaho Falls, ID\nBradley Zayac|RHP|So|Chesapeake, VA\nLandon Scilley|RHP/INF|So|Maysville, KY\nEthan Barnes|C/INF|Fr|Hernando, MS\nJohn Simmons|INF|Sr|Forest, VA\nKyle Hvidsten|C|Sr|Jordan, MN\nXavier McCoury|INF|Fr|Charlotte, NC\nAnderson Fulk|OF|Gr|York, SC\nJaxon Lucas|RHP|Jr|Garner, NC\nBen Blair|RHP|Jr|Gretna, VA\nNick Barone|OF|Sr|Montoursville, PA\nJordan Jaffe|INF|Sr|Moorpark, CA\nMatt Porter|LHP|Gr|Crystal Lake, IL\nTristan Dietrich|LHP|Jr|Phoenixville, PA\nJake Potts|RHP|Gr|Glen Mills, PA\nKaleb Williams|INF|Fr|Springfield, VA\nTucker Moore|OF/C|Jr|Castle Rock, CO\nTyler August|RHP|Jr|New Castle, DE\nJosh McCusker|RHP|Sr|Myrtle Beach, SC\nCharlie Brinkman|C/OF|So|King George, VA\nJosh Campos|OF|Jr|Carrboro, NC\nKaleb Smith|LHP|Fr|Mechanicsville, VA\nJackson Evans|RHP|Fr|Durham, NC\nCooper Harrington|RHP|So|Sanford, NC\nRiley DeCandido|INF|Jr|Virginia Beach, VA\nRyan Drumm|OF|Jr|Madison, WI\nSpencer Williams|LHP|Sr|Forest, VA\nSeth Way|RHP|So|Asheboro, VA\nBrandon Dahlman|RHP|Sr|Chesapeake, VA\nBraden Weaver|OF|So|Forest, VA\nJosh Swink|LHP|Jr|Newton, NC\nEaston Swofford|INF|Sr|Bee Branch, AR\nAydan Decker-Petty|RHP|Sr|New Castle, IN",
-  "season": "2026",
+  "season": "2027",
   "coaches": [
    [
     "Bradley LeCroy",
@@ -7326,7 +7319,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://missouristatebears.com/sports/baseball/roster",
   "coachUrl": "https://missouristatebears.com/sports/baseball/coaches",
-  "roster": "Bowen Tabola|C/UT|Sr|Castle Rock, CO\nKaden Peer|OF|Sr|Chesterfield, MO\nJax Ryan|MIF|Sr|Verdigris, OK\nMichael Rodriguez|OF|Sr|Pembroke Pines, FL\nLogan Fyffe|IF|Jr|Springfield, OH\nNick Riordan|MIF|Fr|Knoxville, TN\nBrady Davidson|IF|Sr|Kenosha, WI\nMichael Yusypchuk|RHP|Jr|Edmonton, Alberta\nSimon Baker|OF/RHP|Jr|Cochrane, Alberta\nAdyn Schell|3B/RHP|So|Toronto, Ontario\nBrody Wilson|RHP|Fr|Springfield, MO\nEthan Lindor|OF|Fr|Pembroke Pines, FL\nCharlie Carter|C|Sr|Little Rock, AR\nTrent Ash|RHP|Sr|Springville, UT\nCaden Sammler|C|Sr|Urbandale, IA\nMax Knight|LHP/UT|Sr|Bixby, OK\nNick Slogik|1B|Jr|Lititz, PA\nChristian Iriotakis|OF/1B|Fr|Toronto, Ontario\nDrew Wedgeworth|LHP|Jr|Springfield, MO\nTristan Hunter|RHP|Jr|Forsyth, MO\nHazen Wright|RHP|Jr|Carlsbad, NM\nFisher Cantrell|RHP|Jr|Shiloh, GA\nAiden Redmond|RHP|So|St. Genevieve, MO\nBrock Adamson|LHP|Sr|Ankeny, IA\nRoss Felder|RHP|Jr|Springdale, AR\nCole Teltschik|C|Fr|Colorado Springs, CO\nCharlie Spoonhour|RHP|Jr|St. Louis, MO\nCooper Kauffman|OF/LHP|Fr|Hollister, MO\nCole Milliken|UT|Fr|Lebanon, MO\nJett Sutton|RHP|Sr|Marion, AR\nJaylen Hernandez|UT|Sr|Brooklyn, NY\nAdrian Bermudez|RHP|Fr|Miramar, FL\nCurry Sutherland|3B/RHP|Sr|Rogersville, MO\nTommy Kramkowski|RHP|So|Swansea, IL\nOwen Slater|RHP|Jr|Brooklin, Ontario",
+  "roster": "Bowen Tabola|C/UT|Sr|Castle Rock, CO\nKaden Peer|OF|Sr|Chesterfield, MO\nJax Ryan|MIF|Sr|Verdigris, OK\nMichael Rodriguez|OF|Sr|Pembroke Pines, FL\nLogan Fyffe|IF|Jr|Springfield, OH\nNick Riordan|MIF|Fr|Knoxville, TN\nBrady Davidson|IF|Sr|Kenosha, WI\nMichael Yusypchuk|RHP|Jr|Edmonton, Alberta\nSimon Baker|OF/RHP|Jr|Cochrane, Alberta\nAdyn Schell|3B/RHP|So|Toronto, Ontario\nBrody Wilson|RHP|Fr|Springfield, MO\nEthan Lindor|OF|Fr|Pembroke Pines, FL\nCharlie Carter|C|Sr|Little Rock, AR\nTrent Ash|RHP|Sr|Springville, UT\nCaden Sammler|C|Sr|Urbandale, IA\nMax Knight|LHP/UT|Sr|Bixby, OK\nNick Slogik|1B|Jr|Lititz, PA\nChristian Iriotakis|OF/1B|Fr|Toronto, Ontario\nDrew Wedgeworth|LHP|Jr|Springfield, MO\nTristan Hunter|RHP|Jr|Forsyth, MO\nHazen Wright|RHP|Jr|Carlsbad, NM\nFisher Cantrell|RHP|Jr|Shiloh, GA\nAiden Redmond|RHP|So|St. Genevieve, MO\nBrock Adamson|LHP|Sr|Ankeny, IA\nRoss Felder|RHP|Jr|Springdale, AR\nCole Teltschik|C|Fr|Colorado Springs, CO\nCharlie Spoonhour|RHP|Jr|St. Louis, MO\nJett Sutton|RHP|Sr|Marion, AR\nJaylen Hernandez|UT|Sr|Brooklyn, NY\nCooper Kauffman|OF/LHP|Fr|Hollister, MO\nCurry Sutherland|3B/RHP|Sr|Rogersville, MO\nTommy Kramkowski|RHP|So|Swansea, IL\nOwen Slater|RHP|Jr|Brooklin, Ontario",
   "season": "2027",
   "coaches": [
    [
@@ -7356,11 +7349,6 @@
    ],
    [
     "Brant Kragel",
-    "Student Assistant",
-    ""
-   ],
-   [
-    "Daniel Wissler",
     "Student Assistant",
     ""
    ]
@@ -8160,7 +8148,7 @@
   "rosterUrl": "https://goprincetontigers.com/sports/baseball/roster",
   "coachUrl": "https://goprincetontigers.com/sports/baseball/coaches",
   "roster": "Isaac Lamson|INF|So|Stow, MA\nJames Beasley|P|So|Herndon, VA\nJake Koonin|INF|Sr|Winston Salem, NC\nJoseph Zorc|INF|So|Sterling, VA\nBryce Gayan|OF|Jr|Seattle, WA\nJustin Kim|P|Sr|Cypress, TX\nTommy Googins|INF|Jr|Cincinnati, OH\nCharlie Wolf|P|Jr|Chicago, IL\nChristian Clarke|OF|Fr|Wesley Chapel, FL\nBrady Kaufman|P/UTL|Fr|Dresden, OH\nDylan Zdunek|C/UTL|Jr|San Gabriel, CA\nWill Sword|P|Sr|Cary, NC\nBennett Crerar|INF|Fr|Cheshire, CT\nKasey Gilman|P|Jr|Staten Island, NY\nTomas Cernius|1B/OF|Fr|Yorba Linda, CA\nGrant Werdesheim|INF|So|Studio City, CA\nNick Shenefelt|UTL|So|Birmingham, MI\nJackson Baldrate|P|Jr|McLean, VA\nJay Mentink|OF|Jr|Lake Tapps, WA\nLiam Kinneen|P|So|Lexington, MA\nWill Robbins|C|So|Hillsborough, CA\nParker Codington|P|Fr|Virginia Beach, VA\nVince Menard|P|Fr|Newport Beach, CA\nEthan Hsu|P|Sr|San Ramon Calif.\nElliott Eaton|P|Jr|Washington, DC\nJake Kernodle|INF|Jr|Charlotte, NC\nJoe Montembeau|UTL|Fr|Brookhaven, GA\nRyan Penney|P|Fr|Scottsdale, AZ",
-  "season": "2026",
+  "season": "2027",
   "coaches": [
    [
     "Ryan Forrest",
@@ -10162,7 +10150,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://golobos.com/sports/baseball/roster",
   "coachUrl": "https://golobos.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Talan Barraza|Infielder|3rd year|Albuquerque, NM\nReid Jacobson|Infielder|2nd year|Albuquerque, NM\nZakye Hawkins|Infielder|3rd year|Las Cruces, NM\nAustin Frye|Outfielder|3rd year|McKinney, TX\nShane Miller|Infielder|3rd year|Gilbert, AZ\nDavid Hernandez|Infielder|3rd year|Highland Village, TX\nAustin Godwin|Infielder|3rd year|Cypress, TX\nDiego Alvarez|Pitcher|Gr|Sahuarita, AZ\nAntonio Gianni|Infielder/Outfielder|4th year|Cave Creek, AZ\nEthin Woltz|Right-handed Pitcher|2nd year|Aurora, CO\nTim Hudson|Right-handed Pitcher|3rd year|Henderson, NC\nLucas Moore|Right-handed Pitcher|4th year|Katy, TX\nEthan Guzman|Catcher|2nd year|Abilene, TX\nRyder Melsa|Right-handed Pitcher|3rd year|Austin, TX\nWillie Cornejo-Farmer|Utility|3rd year|Ahwatukee, AZ\nKai Fitak|Right-handed Pitcher|4th year|Rio Rancho, NM\nCristian Mogen|Right-handed Pitcher|4th year|Peoria, AZ\nEduardo Torres|Right-handed Pitcher|3rd year|Monterrey, Mexico\nLachlan Maude|Catcher|4th year|Toronto, Ontario\nGiuseppe Salvatore|Catcher|3rd year|Johnstown, CO\nReed McConnell|Right-handed Pitcher|3rd year|Castle Rock, CO\nEthan Califf|Right-handed Pitcher|4th year|Taylors, SC\nJackson Glueck|Infielder|3rd year|Kansas City, MO\nSkyler Daniel|Infielder|1st year|Louisville, CO\nLuke Feist|Right-handed Pitcher|1st year|Albuquerque, NM\nCarson Munroe|Right-handed Pitcher|1st year|Parker, CO\nIan Lemus|Right-handed Pitcher|3rd year|Tucson, AZ\nAlex Altmann|Outfielder|4th year|Buffalo, MN\nTyler Do|Right-handed Pitcher|4th year|Sugar Land, TX\nRyan Castillo|Right-handed Pitcher|4th year|Los Lunas, NM\nHolden Harris|Right-handed Pitcher|4th year|Leander, TX\nMatvey Yudaev|Left-handed Pitcher|3rd year|Moscow, Russia\nDiego Rodriguez|Right-handed Pitcher|4th year|Espanola, NM\nAidan Kuni|Utility|Gr|Flower Mound, TX\nJacob Gergen|Right-handed Pitcher|2nd year|Albuquerque, NM\nMatthew Castillo|Right-handed Pitcher|2nd year|Los Lunas, NM",
   "enroll": 17244,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -10174,9 +10162,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 187985
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2026"
  },
  {
   "id": "sanjosestateuniversity",
@@ -10190,7 +10177,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://sjsuspartans.com/sports/baseball/roster",
   "coachUrl": "https://sjsuspartans.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Trevor Wilson|OF|Jr|Fresno, CA\nWade Mountz|RHP|So|Morgan Hill, CA\nAlan Ramirez|INF|Sr|Santa Clara, CA\nVincent Gamberdella|C|Sr|Santa Barbara, CA\nAnthony Scheppler|UTL|Jr|Novato, CA\nLandon Marchetti|LHP|Sr|Brentwood, CA\nRohne Klein|INF|Jr|Renton, WA\nSpencer Kratt|RHP|Sr|Woodland Hills, CA\nCam Carignan|IF|Sr|Rutland, MA\nDylan Jackson|C/1B|Jr|Thousand Oaks, CA\nMario Ricci|INF|Sr|Los Gatos, CA\nJack O'Malley|RHP|Jr|Irvine, CA\nLuka Pintar|LHP|Jr|San Jose, CA\nPeyton Rowles|IF|So|Benicia, CA\nPeter Herrick|RHP|Sr|Auburn, WA\nDylan Adelman|RHP|So|San Francisco, CA\nMason Ravera|RHP|Fr|Livermore, CA\nJake Maroney|C|Sr|Frisco, TX\nCooper Wood|OF|Jr|Santa Rosa, CA\nAmari Yolas|RHP|Sr|Los Angeles, CA\nReid Montgomery|OF|Jr|Mission Viejo, CA\nKyler Bittner|INF|Sr|San Jose, CA\nBraden Wellen|RHP|Sr|Aliso Viejo, CA\nJosh Martin|INF|Sr|Novato, CA\nJackson Pace|RHP|Sr|Hollister, CA\nTitus Wheelock|INF|Sr|Riverbank, CA\nEvan Rolbiecki|OF|Sr|Brea, CA\nDominic Poole|C|Jr|San Jose, CA\nHarry Pelzman|LHP|Jr|Redwood City, CA\nErik Rodriguez|RHP|Sr|Moreno Valley, CA\nLogan Borboa|RHP|Sr|Fresno, CA\nKieran Subramanian|RHP|Jr|San Jose, CA\nJosh Martinez|LHP|Sr|Menifee, CA\nTyson Bobo|RHP/OF|Fr|San Diego, CA\nKalani Jauregui|RHP/INF|So|Chula Vista, CA\nLiam Thatcher|RHP|Jr|Altadena, CA\nJamie Mullin|INF|Jr|Concord, CA\nDiego Emerling|RHP|Jr|Martinez, CA",
   "enroll": 27601,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -10202,9 +10189,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 122755
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2027"
  },
  {
   "id": "ucdavis",
@@ -11510,7 +11496,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://goaztecs.com/sports/baseball/roster",
   "coachUrl": "https://goaztecs.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Dawson Santana|IF|Sr|Lake Oswego, OR\nAdam Magpoc|OF|Sr|Torrance, CA\nDrew Rutter|OF|Sr|Trabuco Canyon, CA\nAndrew Parker|RHP|Jr|Santa Ana, CA\nJabin Trosky|IF|Gr|Carmel, CA\nJoey Monetti|C|Fr|Santee, CA\nMax Farrell|IF/OF|So|Carlsbad, CA\nLevi Jones|IF/OF|Jr|Portland, OR\nBryce McKnight|RHP|Sr|Phoenix, AZ\nJake Frohn|RHP|So|Huntington Beach, CA\nAlito McBean|LHP|Jr|Hermosa Beach, CA\nRyan Jackson|OF|Fr|San Diego, CA\nChris Canavan|LHP|Sr|Hermosa Beach, CA\nConnor Shaw|LHP|Jr|San Diego, CA\nZach Justice|C|Jr|Oakland, CA\nZane Kelly|OF|Sr|Las Vegas, NV\nAlec Belardes|RHP|Sr|San Jose, CA\nReeve Boyd|UTL|Sr|Seattle, WA\nEvan Miranda|RHP|Sr|Fontana, CA\nDrew Talavs|RHP|Sr|West Linn, OR\nTrey Telfer|RHP|So|San Diego, CA\nRyall Campbell|IF/RHP|Fr|Escondido, CA\nBrady Petit|3B/1B|Jr|Encinitas, CA\nElias Duncan|C/IF|Sr|Palo Alto, CA\nDylan Slakey|OF|Fr|Clovis, CA\nLandon Dodge|RHP|Jr|Vacaville, CA\nNico Newhan|IF|Sr|San Diego, CA\nTyler Holley|3B/1B|Jr|La Verne, CA\nGarren Rizzo|RHP|Sr|Palos Verdes, CA\nMateo Villanueva|RHP|Fr|San Diego, CA\nMatthew Morrell|RHP|Sr|Placentia, CA\nJustin Gaisford|1B|Fr|Valencia, CA\nJustin Gladfelter|IF/OF|Jr|Sunnyvale, CA\nSawyer Deering|RHP|So|Kimberly, WI\nKai Yovanovich|RHP|Gr|Richmond, CA\nParker Kristall|OF/RHP|Jr|Perris, CA\nJaden Noot|RHP|Sr|Oak Park, CA\nLukas Sarantos|RHP|Jr|San Clemente, CA\nBradley Gilbert|RHP|Jr|Redlands, CA\nTommy Belle|OF|Fr|Seattle, WA",
   "enroll": 35377,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -11522,9 +11508,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 122409
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2027"
  },
  {
   "id": "texasstateuniversity",
@@ -11598,7 +11583,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://wsucougars.com/sports/baseball/roster",
   "coachUrl": "https://wsucougars.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Brock Blatter|RHP|Jr|Billings, MT\nOllie Obenour|INF|Jr|San Jose, CA\nRylan Haider|RHP|Sr|Olympia, WA\nCole Watterson|OF|Sr|Smithfield, UT\nNick Lewis|LHP|Jr|Corona, CA\nTaber Fast|LHP/OF|Sr|Chehalis, WA\nDane Chavez|INF|So|Kennewick, WA\nCam Macleod|C|Sr|Vancouver, B.C.\nJoey Hecker|OF|Fr|Pullman, WA\nKyler Northrop|INF|Jr|Billings, MT\nRyan Falke|RHP|So|Greenwood Village, CO\nMatt Priest|OF|So|San Diego, CA\nOwen Harper|LHP|Jr|Phoenix, AZ\nDustin Robinson|OF|Jr|Brea, CA\nTrevor Smith|OF|So|El Cajon, CA\nMason Pirello|OF|So|Sammamish, WA\nScott Rienguette|RHP|Sr|Sudbury, Ontario, Canada\nAugust Richie|RHP|Sr|Tucson, AZ\nJoel Fernandez|C|Jr|Yakima, WA\nLuke Bailey|RHP|Fr|El Cajon, CA\nTaron Carlson|INF/RHP|Fr|Kennewick, WA\nConnor Coleman|LHP|Fr|Chehalis, WA\nDylan Croall|RHP|Fr|Spokane, WA\nNoah Hunter|RHP|Fr|Huntington Beach, CA\nHarvey Lieberman|LHP|Fr|Seattle, WA\nConner Luetto|RHP|Jr|Chino Hills, CA\nJack MacIntosh|RHP|Sr|Summerland, B.C.\nCameron O'Neil|RHP|Jr|Torrance, CA\nBeau Ramsey|RHP|So|Middleton, ID\nBrandon Stone|INF/RHP|Fr|Yakima, WA\nMarcus Galvan|C|Sr|Chino, CA\nMarwin Yu|C|So|Yilan, Taiwan\nBlake Crancer|IF|Jr|Normal, IL\nJacob Hayes|1B|Jr|Anacortes, WA\nCole Ide|1B|Jr|Honolulu, HI\nGage Reeser|INF|Jr|Lacey, WA\nRonan Scoffield|OF|Fr|Kirkland, WA\nPayson Lee|RHP|Jr|Tucson, AZ",
   "enroll": 21099,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -11610,9 +11595,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 236939
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2026"
  },
  {
   "id": "army",
@@ -11998,7 +11982,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://auburntigers.com/sports/baseball/roster",
   "coachUrl": "https://auburntigers.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Andreas Alvarez|RHP|Jr|Seminole, FL\nChristian Chatterton|RHP|Jr|Killen, AL\nConnor Gatwood|RHP|Jr|Mobile, AL\nGriffin Graves|LHP|Sr|Jackson, TN\nJackson Sanders|LHP|Jr|Opelika, AL\nChase Fralick|C/IF|Jr|Peachtree City, GA\nBrandon McCraine|IF/OF|Jr|Salem, AL\nTanner Waldrop|C/IF|Jr|Auburn, AL\nCade Belyeu|OF|Sr|Auburn, AL\nBub Terrell|OF/IF|Jr|Meridian, MS\nClayton Armah|RHP|So|Great Falls, VA\nEthin Bingaman|UTL/RHP|So|Redlands, CA\nLJ Cormier|RHP|So|Tuscaloosa, AL\nMarcel Kulik|RHP|Jr|Eastchester, NY\nJake Marciano|LHP|Jr|Bayville, NJ\nTaylor Belza|C/IF|So|Grafton, OH\nCaiden Combs|IF|So|Gardendale, AL\nRyne Farber|IF|Sr|San Antonio, TX\nEddie Madrigal|IF/OF|Gr|Elk Grove, CA\nMason McCraine|OF/LHP|So|Salem, AL\nJohn Beverley|OF|Jr|Lawrenceville, GA\nGuy Lynam|IF|Fr|Gloucester City, NJ\nCooper Sheff|IF|Sr|Las Vegas, NV\nMatthew Kerrigan|OF/LHP|Fr|Valdosta, GA\nLevi Nickoli|IF|Fr|Birmingham, AL\nDeacon Nelson|IF|Fr|Twinsburg, OH\nBen Swails|IF|Gr|West Liberty, IA\nJohn Stowers|C|Fr|Mobile, AL\nCorey Kling|RHP|Sr|Delray Beach, FL\nNick Bradley|RHP|Fr|Clarks Summit, PA\nCarson Liedel|RHP|Fr|Monroe, MI\nZach Stevens|RHP|Sr|Millbrook, AL\nParker Granse|LHP|Fr|Pensacola, FL\nBrayden Bergman|RHP|Jr|Parker, TX\nJosh Sibley|LHP|Gr|Sharpsburg, GA\nJack Pezzolo|LHP|So|Petaluma, CA\nDane Burns|LHP|Jr|Celina, TX\nTy Tillery|RHP|Fr|Madison, GA",
   "enroll": 26816,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -12010,9 +11994,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 100858
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2027"
  },
  {
   "id": "universityofflorida",
@@ -12166,7 +12149,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://lsusports.net/sports/bsb/roster",
   "coachUrl": "https://lsusports.net/sports/bsb/coaches",
-  "roster": "",
+  "roster": "Cade Arrambide|Catcher|Jr|Tomball, TX\nSteven Milam|Infield|Sr|Las Cruces, NM\nWilliam Schmidt|Right-Handed Pitcher|Jr|Baton Rouge, LA\nCooper Moore|Right-Handed Pitcher|Jr|Bixby, OK\nJohn Pearson|Infield|Jr|West Monroe, LA\nEdward Yamin IV|Catcher / Utility|Gr|West Sand Lake, NY\nMason Braun|First Base / Outfield|So|South Bend, IN\nCasan Evans|Right-Handed Pitcher|Jr|Houston, TX\nWilliam Patrick|Outfield|So|Monroe, LA\nOmar Serna Jr.|Catcher|So|Houston, TX\nDanny Lachenmayer|Left-Handed Pitcher|Jr|Eagan, MN\nCooper Williams|Left-Handed Pitcher|Jr|Alvin, TX\nJack Ruckert|Infield / Utility|So|Baton Rouge, LA\nReagan Ricken|Right-Handed Pitcher|So|Temecula, CA\nEthan Plog|Left-Handed Pitcher|Jr|Green Bay, WI\nJonah Aase|Left-Handed Pitcher|Fr|Ferndale, WA\nZion Theophilus|Right-Handed Pitcher|So|Cincinnati, OH\nNate Davis-Cleary|Outfield|Fr|Orlando, FL\nMalachi Washington|Infield / Outfield|Fr|Stone Mountain, GA\nDawson Park|Infield|Jr|Magnolia, TX\nCade Kurland|Infield|Gr|Tampa, FL\nLandon Hood|Right-Handed Pitcher|So|Goodyear, AZ\nColeton Brady|Right-Handed Pitcher|Fr|Buffalo, NY\nDylan Minnatee|First Base / Outfield|Fr|Elk Grove, CA\nParker Loew|Infield|Fr|Jacksonville, FL\nJason Wachs|Outfield|Jr|Pembrooke Pines, FL\nBraydon Wisener|Right-Handed Pitcher|Fr|Huffman, TX\nBino Watters|Outfield / First Base|Jr|Rochester Hills, MI\nLogan Schmidt|Left-Handed Pitcher|Fr|Aliso Viejo, CA\nBradyn Cupit|Left-Handed Pitcher|Fr|West Monroe, LA\nJordan Martinez|Infield / Right-Handed Pitcher|Fr|Jacksonville, FL\nDominic Santarelli|First Base / Outfield|Fr|Pleasant Prairie, WI\nCooper Sides|Right-Handed Pitcher|Fr|Red Bluff, CA\nKolby Stringer|Right-Handed Pitcher|Fr|Foxworth, MS\nKaden Smith|Right-Handed Pitcher|Jr|Ocala, FL\nAngel Laya|Outfield|So|San Diego, CA\nBraxton Beaty|Left-Handed Pitcher|Fr|Angleton, TX\nLucas Nawrocki|Left-Handed Pitcher / Outfield|Fr|Aledo, TX\nDiego Velazquez|Right-Handed Pitcher|So|Reseda, CA",
   "enroll": 30594,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -12178,9 +12161,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 159391
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2027"
  },
  {
   "id": "olemiss",
@@ -12652,7 +12634,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://etsubucs.com/sports/baseball/roster",
   "coachUrl": "https://etsubucs.com/sports/baseball/coaches",
-  "roster": "Axel Melendez|OF|Jr|Cidra, Puerto Rico\nHenry Ferguson|INF|Jr|Knoxville, TN\nVaughn Osting|RHP/3B|Fr|Lithia, FL\nLex Wesscott|INF|Jr|Harrington, DE\nGriffin Sorrow|INF|Sr|Fayetteville, GA\nMason Ault|C|So|Ancaster, Ontario, Canada\nLogan Grass|RHP|Jr|Acworth, GA\nLuke Matlock|INF|Sr|Cypress, CA\nReese Guertin|LHP/OF|So|Charlotte, NC\nAndrew Palmer|OF|So|Mount Pleasant, SC\nIan Guanzon|INF|Gr|Chico, CA\nTrey Baker|INF|Fr|Murfreesboro, TN\nBrady McHugh|RHP|Fr|Macon, GA\nEvan Rolison|RHP|Sr|Flower Mound, TX\nTyler Kropis|LHP|So|Seekonk, MA\nNate Conner|OF|Sr|Johnson City, TN\nThomas Costarelli|LHP|So|Islip Terrace, NY\nStratton Scott|RHP|Jr|Knoxville, TN\nTrey Martin|C|Jr|Haddonfield, NJ\nTyler Fetterman|OF/LHP|Sr|Aldie, VA\nJackson Cionek|C|Jr|Lexington, SC\nBrody Smith|OF|So|Tampa, FL\nReid Brosnan|RHP|Jr|Atlanta, GA\nAaron Ritenour|OF|Fr|Woodbridge, VA\nBrady Cooper|1B|Jr|Clarksville, TN\nTadan Bell|LHP|Gr|Columbus, NE\nKade Hyde|RHP|Fr|Athens, TN\nChap Cook|1B|Jr|Canton, MS\nCarson Umphries|OF|So|Great Bend, KS\nJace Hyde|RHP|Sr|Athens, TN\nAdrian Gomez|LHP|Fr|Murfreesboro, TN\nCooper Jones|RHP|So|Hixson, TN\nReilly Byers|LHP|Sr|Knoxville, TN\nJarrett Stewart|RHP|So|Louisville, KY\nZach Ireland|RHP|Jr|Irvine, CA\nKaleb Narcisse|RHP|Fr|Acworth, GA",
+  "roster": "Axel Melendez|OF|Jr|Cidra, Puerto Rico\nHenry Ferguson|INF|Jr|Knoxville, TN\nVaughn Osting|RHP/3B|Fr|Lithia, FL\nLex Wescott|INF|Jr|Harrington, DE\nGriffin Sorrow|INF|Sr|Fayetteville, GA\nMason Ault|C|So|Ancaster, Ontario, Canada\nLogan Grass|RHP|Jr|Acworth, GA\nLuke Matlock|INF|Sr|Cypress, CA\nReese Guertin|LHP/OF|So|Charlotte, NC\nAndrew Palmer|OF|So|Mount Pleasant, SC\nIan Guanzon|INF|Gr|Chico, CA\nTrey Baker|INF|Fr|Murfreesboro, TN\nBrady McHugh|RHP|Fr|Macon, GA\nEvan Rolison|RHP|Sr|Flower Mound, TX\nTyler Kropis|LHP|So|Seekonk, MA\nNate Conner|OF|Sr|Johnson City, TN\nThomas Costarelli|LHP|So|Islip Terrace, NY\nStratton Scott|RHP|Jr|Knoxville, TN\nTrey Martin|C|Jr|Haddonfield, NJ\nTyler Fetterman|OF/LHP|Sr|Aldie, VA\nJackson Cionek|C|Jr|Lexington, SC\nBrody Smith|OF|So|Tampa, FL\nReid Brosnan|RHP|Jr|Atlanta, GA\nAaron Ritenour|OF|Fr|Woodbridge, VA\nBrady Cooper|1B|Jr|Clarksville, TN\nTadan Bell|LHP|Gr|Columbus, NE\nKade Hyde|RHP|Fr|Athens, TN\nChap Cook|1B|Jr|Canton, MS\nCarson Umphries|OF|So|Great Bend, KS\nJace Hyde|RHP|Sr|Athens, TN\nAdrian Gomez|LHP|Fr|Murfreesboro, TN\nCooper Jones|RHP|So|Hixson, TN\nReilly Byers|LHP|Sr|Knoxville, TN\nJarrett Stewart|RHP|So|Louisville, KY\nZach Ireland|RHP|Jr|Irvine, CA\nKaleb Narcisse|RHP|Fr|Acworth, GA",
   "season": "2027",
   "coaches": [
    [
@@ -15468,8 +15450,8 @@
   "lat": 34.723,
   "lon": -92.34,
   "checked": "2026-12-07",
-  "rosterUrl": "https://lrtrojans.com/sports/baseball/roster",
-  "coachUrl": "https://lrtrojans.com/sports/baseball/coaches",
+  "rosterUrl": "https://lrtrojans.com",
+  "coachUrl": "https://lrtrojans.com",
   "enroll": 4949,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -15482,9 +15464,12 @@
    "unitid": 106245
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "universityofnorthalabama",
@@ -16131,7 +16116,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://goseattleu.com/sports/baseball/roster",
   "coachUrl": "https://goseattleu.com/sports/baseball/coaches",
-  "roster": "",
+  "roster": "Preston Armstrong|C|So|Goodyear, AZ\nDuncan Bos|LHP|So|Bainbridge Island, WA\nJosh Cunnigan|C|Jr|Corona, CA\nCash Erdman|OF|So|Kirkland, WA\nPatrick Galvin|RHP|Jr|Seattle, WA\nMicah Hagler|RHP|Sr|Burien, WA\nHarrison Hoffarth|LHP|So|Vancouver, WA\nTyler Jackson|UTL|So|Las Vegas, NV\nKenneth Rhein|INF|Sr|Tucson, AZ\nBrandon Stinnett|INF|Sr|Lyons, OR\nWill Cahill|OF|So|Seattle, WA\nJoaquin Stuart|INF|Jr|Albany, CA\nNicholas Cucchi|UTL|Jr|Tampa, FL\nJack Meissner|INF|Jr|Phoenix, AZ\nBrendan Comerford|INF|Jr|Pleasanton, CA\nCJ Snowden|OF|Jr|Chandler, AZ\nJoseph Perillo|LHP|So|Houston, TX\nLuke McGuire|LHP|So|Chewelah, WA\nHarley Eschliman|RHP|Sr|Mill Valley, CA\nCole Leschak|INF|Jr|Oakland, CA\nAustin Cupic|UTL|Sr|Mercer Island, WA\nNoah Everly|UTL|Fr|Pasadena, CA\nLucas Coma|INF|Jr|Seattle, WA\nBobby Trigg|UTL|Jr|Seattle, WA\nJackson Rankin|C|Fr|Bellevue, WA\nDaichi Furuhata|INF|Jr|Shiojiri, Nagano, Japan\nJames Colella|UTL|Fr|Toronto, Ontario, CA\nLuke Sterkel|RHP|Jr|Ellensburg, WA\nColin Fraser|LHP|Jr|Snoqualmie, WA\nQuade Gonzalez|RHP|Fr|Othello, WA\nBrock Silvers|UTL|So|Middleton, ID\nBaird Brewer|INF|Fr|Mount Vernon, WA\nCaden Klouda|RHP|Fr|West Linn, OR\nBrandon Brust|RHP|Gr|\nJack Gripentrog|RHP|Fr|Brier, WA",
   "enroll": 4062,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -16143,9 +16128,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 236595
   },
-  "flags": [
-   "The 2027 roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": "2027"
  },
  {
   "id": "tennesseestateuniversity",
@@ -16382,7 +16366,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://jaxstatesports.com/sports/baseball/roster",
   "coachUrl": "https://jaxstatesports.com/sports/baseball/coaches",
-  "roster": "Jake McGhee|OF|Jr|Fenton, MO\nFinley Bates|INF|Sr|Castle Rock, CO\nCooper Jarvis|INF|Jr|Gardendale, AL\nMichael Politte|INF|Jr|St. Louis, MO\nLuke Williams|OF|Sr|Tuscaloosa, AL\nHutson Chance|OF|So|Brentwood, TN\nNico Williams|OF|Jr|Gulfport, MS\nMatthew Cash|INF/C|Jr|Centreville, AL\nNoel Rivera|INF|Jr|Brooklyn, NY\nDrew Abney|C|Fr|Marietta, GA\nEvan Williams|RHP/OF|Jr|Tuscaloosa, AL\nJaxon Pate|INF|So|Calhoun, GA\nTrey Majette|OF|Jr|Lawrenceville, GA\nHunter High|INF/OF|Sr|Crieve Hall, TN\nCade Miles|INF|Jr|Decatur, AL\nEthan Crook|C|Jr|Alabaster, AL\nJackson Whitcomb|RHP/INF|Fr|Meridian, MS\nJameson Scissum|RHP|So|Attalla, AL\nCole Miles|OF|Fr|Decatur, AL\nRyan Stevens|1B|Sr|Eureka, MO\nBarron Sawyer|RHP|Gr|Abbeville, LA\nDonnie Edgar|RHP|Jr|Saginaw, TX\nAri Bethea|RHP|So|Collierville, TN\nChristian Aiello|LHP|Gr|Hewitt, NJ\nHudson Barton|RHP|Jr|Franklin, TN\nBeau Pasteur|RHP|Jr|Pittsburg, KS\nKai Rempel|RHP|Jr|Calgary, Alberta, Canada\nCole Flanagan|LHP|So|Moss Bluff, LA\nKarson Bonaparte|RHP|Gr|Lincoln, IL\nDalton Graham|RHP|So|Decatur, MS\nJosh Halcisak|RHP|Sr|Hazle Township, PA\nEli Dickey|RHP|Fr|Franklin, TN\nTanay Vyas|INF|So|Sugar Land, TX\nConnor Brooks|RHP|Gr|Brandon, MS\nRyan Herrod|LHP|Sr|San Diego, CA\nJosh Holst|LHP|So|Libertyville, IL\nBryce Krines|RHP|Fr|Ashland, VA\nMadden Tatum|RHP|Fr|Jonesboro, AR\nCooper Antalek|RHP|Fr|Land O' Lakes, FL\nBrendan Lysik|LHP|Gr|Waldwick, NJ",
+  "roster": "Finley Bates|INF|Sr|Castle Rock, CO\nCooper Jarvis|INF|Jr|Gardendale, AL\nMichael Politte|INF|Jr|St. Louis, MO\nLuke Williams|OF|Sr|Tuscaloosa, AL\nHutson Chance|OF|So|Brentwood, TN\nNico Williams|OF|Jr|Gulfport, MS\nMatthew Cash|INF/C|Jr|Centreville, AL\nNoel Rivera|INF|Jr|Brooklyn, NY\nDrew Abney|C|Fr|Marietta, GA\nEvan Williams|RHP/OF|Jr|Tuscaloosa, AL\nJaxon Pate|INF|So|Calhoun, GA\nTrey Majette|OF|Jr|Lawrenceville, GA\nHunter High|INF/OF|Sr|Crieve Hall, TN\nCade Miles|INF|Jr|Decatur, AL\nEthan Crook|C|Jr|Alabaster, AL\nJackson Whitcomb|RHP/INF|Fr|Meridian, MS\nJameson Scissum|RHP|So|Attalla, AL\nCole Miles|OF|Fr|Decatur, AL\nRyan Stevens|1B|Sr|Eureka, MO\nBarron Sawyer|RHP|Gr|Abbeville, LA\nDonnie Edgar|RHP|Jr|Saginaw, TX\nAri Bethea|RHP|So|Collierville, TN\nChristian Aiello|LHP|Gr|Hewitt, NJ\nHudson Barton|RHP|Jr|Franklin, TN\nBeau Pasteur|RHP|Jr|Pittsburg, KS\nKai Rempel|RHP|Jr|Calgary, Alberta, Canada\nCole Flanagan|LHP|So|Moss Bluff, LA\nKarson Bonaparte|RHP|Gr|Lincoln, IL\nDalton Graham|RHP|So|Decatur, MS\nJosh Halcisak|RHP|Sr|Hazle Township, PA\nEli Dickey|RHP|Fr|Franklin, TN\nTanay Vyas|INF|So|Sugar Land, TX\nConnor Brooks|RHP|Gr|Brandon, MS\nRyan Herrod|LHP|Sr|San Diego, CA\nJosh Holst|LHP|So|Libertyville, IL\nBryce Krines|RHP|Fr|Ashland, VA\nCooper Antalek|RHP|Fr|Land O' Lakes, FL\nBrendan Lysik|LHP|Gr|Waldwick, NJ",
   "season": "2027",
   "coaches": [
    [
@@ -16853,7 +16837,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://asugoldenrams.com/sports/baseball/roster",
   "coachUrl": "https://asugoldenrams.com/sports/baseball/coaches",
-  "roster": "Camden Houston|IF|So|Columbus, GA\nDavid Cooper|OF|Jr|Sylvester, GA\nTony Dinkins|C|So|Valdosta, GA\nArin Chevers|OF|So|Albany, GA\nTalen Pugh|IF/RHP|So|Albany, GA\nAiden Payne|OF|Sr|Haddock, GA\nTerick Bumgarner|IF|Gr|Newton, NC\nAvery Kilcrease|RHP|Fr|Poulan, GA\nIsaiah Haygood|IF/LHP|Jr|Valdosata, GA\nMylon Uribe|IF|So|Woodstock, GA\nKaiden Perez|LHP|Jr|Casselberry, FL\nDalton Smith|IF|Jr|Valdosta, GA\nAndrew Keown|RHP|So|Colquitt, GA\nArmando Nunez|LHP|Sr|Panama City Beach, FL\nStephen Little|OF|Fr|Hahira, GA\nSebastian Tabares|OF|Fr|Saint Cloud, FL\nIsaiah Walkin|RHP|Fr|Winter Springs, FL\nChristian Whitaker|IF|So|Shilo, GA\nDereck Foster|RHP|So|Ellenwood, GA\nColin Loeffler|RHP|So|Cartersville, GA\nLane Sceals|RHP|Fr|Albany, GA\nDozier Swain|RHP|Jr|Leesburg, GA\nLuke Hayes|RHP|Sr|St. Augustine, FL\nBryce Moe|C|Fr|Lutz, FL\nSamuel Summerlin|C|Fr|Camilla, GA\nJulian Smith|C|Fr|Longwood, FL\nChase Ledger|RHP|Jr|Leslie, GA\nPerry Usher|UTIL|Jr|Americus, GA\nWyatt Visnovske|IF|Fr|Calvary, GA\nJordan Williams|UTIL|So|Jackson, GA\nMichael Campbell|C|Fr|Covington, GA\nLuke Smith|UTIL|So|Sylvester, GA",
+  "roster": "Camden Houston|IF|So|Columbus, GA\nDavid Cooper|OF|Jr|Sylvester, GA\nTony Dinkins|C|So|Valdosta, GA\nArin Chevers|OF|So|Albany, GA\nTalen Pugh|IF/RHP|So|Albany, GA\nAiden Payne|OF|Sr|Haddock, GA\nTerick Bumgarner|IF|Gr|Newton, NC\nAvery Kilcrease|RHP|Fr|Poulan, GA\nIsaiah Haygood|IF/LHP|Jr|Valdosata, GA\nMylon Uribe|IF|So|Woodstock, GA\nKaiden Perez|LHP|Jr|Casselberry, FL\nDalton Smith|IF|Jr|Valdosta, GA\nAndrew Keown|RHP|So|Colquitt, GA\nArmando Nunez|LHP|Sr|Panama City Beach, FL\nStephen Little|OF|Fr|Hahira, GA\nSebastian Tabares|OF|Fr|Saint Cloud, FL\nIsaiah Walkin|RHP|Fr|Winter Springs, FL\nChristian Whitaker|IF|So|Shilo, GA\nDereck Foster|RHP|So|Ellenwood, GA\nColin Loeffler|RHP|So|Cartersville, GA\nLane Sceals|RHP|Fr|Albany, GA\nDozier Swain|RHP|Jr|Leesburg, GA\nLuke Hayes|RHP|Sr|St. Augustine, FL\nBryce Moe|C|Fr|Lutz, FL\nSamuel Summerlin|C|Fr|Camilla, GA\nJulian Smith|C|Fr|Longwood, FL\nChase Ledger|RHP|Jr|Leslie, GA\nPerry Usher|UTIL|Jr|Americus, GA\nWyatt Visnovske|IF|Fr|Calvary, GA\nJordan Williams|UTIL|So|Jackson, GA\nLuke Smith|UTIL|So|Sylvester, GA",
   "season": "2027",
   "coaches": [
    [
@@ -18508,7 +18492,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://ucmathletics.com/sports/baseball/roster",
   "coachUrl": "https://ucmathletics.com/sports/baseball/coaches",
-  "roster": "Kaleb Ceola|C|Jr|Springdale, AR\nCole Funkhouser|INF|Sr|Glen Carbon, IL\nDrew Veatch|OF|Sr|Andover, KS\nRyker Edwards|OF|Sr|Smithville, MO\nEvan Vienhage|INF|Sr|Springfield, MO\nCollin Dobson|INF|Jr|Lee's Summit, MO\nWill Godfrey|INF|So|Lee's Summit, MO\nCole Kreisel|INF|Jr|Warrensburg, MO\nGrant Hollister|INF|Jr|Blue Springs, MO\nTreyton DesLauriers|LHP|So|Olathe, KS\nJack Kreisman|RHP|Sr|Overland Park, KS\nPayton Messer|LHP|Sr|Columbia, MO\nGavin Killion|RHP|Sr|Hughesville, MO\nTrey Jozwiakowski|INF|So|St. Louis, MO\nIsaac Nieters|RHP|Sr|Hughesville, MO\nSpencer Steutermann|C|So|Lee's Summit, MO\nKyle Rehg|INF/OF|So|Wildwood, MO\nGavin Williams|RHP|So|St. Elizabeth, MO\nAndrew Hendrickson|RHP|Sr|Edwardsville, IL\nKasey Crawford|RHP|Sr|Olathe, KS\nLiam Bryan|LHP|Sr|Lee's Summit, MO\nReid Plum|RHP|Gr|Liberty, MO\nLandon Krohn|RHP|Jr|Princeton, MO\nHayes Allen|RHP|So|Wichita, KS\nHaden Terrill|RHP|So|Wellington, MO\nEgan Keeler|LHP|Sr|Jensen Beach, FL\nLandon Jaynes|RHP|Jr|Grain Valley, MO\nSam Wyrick|RHP|Jr|Jefferson City, MO\nGauge Claunch|LHP|Jr|Warrensburg, MO\nBlaine Larkin|RHP|So|Lawrence, KS\nCarson Cooper|RHP|So|Edmond, OK\nEdgar Berge|LHP|Fr|Niles, IL\nJordan Black|INF|Gr|Merriam, KS\nCole Carter|OF|Sr|Dublin, OH\nKannon Crookes|C/1B|Fr|Warrensburg, MO\nJack Dilley|RHP|Jr|Olathe, KS\nTrent Gallagher|RHP|So|Knob Noster, MO\nYale Griffiths|RHP|Jr|Olathe, KS\nDane Hrasky|INF|So|O'Fallon, IL\nKayden Kohlberg|RHP|Jr|Imperial, MO\nConnor Larsen|C/INF|Jr|Spring Lake Park, MN\nKurt Leiber|INF|Jr|St. Louis, MO\nLuis Lopez|RHP|Fr|Salinas, Puerto Rico\nLevi Martin|RHP/1B|Fr|Pocahontas, AR\nCharlie Morgan|INF/OF|Fr|Warrensburg, MO\nJacob Mraz|C/OF|Jr|Mead, CO\nSam Polyock|RHP|Jr|Lake Geneva, WI\nCarter Rice|C|Jr|Sedalia, MO\nConnor Rice|INF|Jr|Sedalia, MO\nMaddux Schrupp|RHP|Jr|Cologne, MN\nAlex Snyder|RHP|Sr|Grain Valley, MO\nSteven Zimbelman|RHP|Fr|Basehor, KS",
+  "roster": "Kaleb Ceola|C|Jr|Springdale, AR\nCole Funkhouser|INF|Sr|Glen Carbon, IL\nDrew Veatch|OF|Sr|Andover, KS\nDane Hrasky|INF|So|O'Fallon, IL\nEvan Vienhage|INF|Sr|Springfield, MO\nCollin Dobson|INF|Jr|Lee's Summit, MO\nConnor Rice|INF|Jr|Sedalia, MO\nJacob Mraz|C/OF|Jr|Mead, CO\nWill Godfrey|INF|So|Lee's Summit, MO\nCole Kreisel|INF|Jr|Warrensburg, MO\nGrant Hollister|INF|Jr|Blue Springs, MO\nChris Massey|LHP|Sr|Springfield, MO\nLuis Lopez|RHP|Fr|Salinas, Puerto Rico\nCarter Rice|C|Jr|Sedalia, MO\nCole Carter|OF|Sr|Dublin, OH\nTreyton DesLauriers|LHP|So|Olathe, KS\nJack Kreisman|RHP|Sr|Overland Park, KS\nPayton Messer|LHP|Sr|Columbia, MO\nJordan Black|INF|Gr|Merriam, KS\nGavin Killion|RHP|Sr|Hughesville, MO\nRyker Edwards|OF|Sr|Smithville, MO\nYale Griffiths|RHP|Jr|Olathe, KS\nTrey Jozwiakowski|INF|So|St. Louis, MO\nSam Polyock|RHP|Jr|Lake Geneva, WI\nKurt Leiber|INF|Jr|St. Louis, MO\nSpencer Steutermann|C|So|Lee's Summit, MO\nKayden Kohlberg|RHP|Jr|Imperial, MO\nKyle Rehg|INF/OF|So|Wildwood, MO\nTrent Gallagher|RHP|So|Knob Noster, MO\nGavin Williams|RHP|So|St. Elizabeth, MO\nConnor Larsen|C/INF|Jr|Spring Lake Park, MN\nAndrew Hendrickson|RHP|Sr|Edwardsville, IL\nKasey Crawford|RHP|Sr|Olathe, KS\nLiam Bryan|LHP|Sr|Lee's Summit, MO\nAlex Snyder|RHP|Sr|Grain Valley, MO\nReid Plum|RHP|Gr|Liberty, MO\nLandon Krohn|RHP|Jr|Princeton, MO\nHayes Allen|RHP|So|Wichita, KS\nHaden Terrill|RHP|So|Wellington, MO\nSteven Zimbelman|RHP|Fr|Basehor, KS\nEgan Keeler|LHP|Sr|Jensen Beach, FL\nKannon Crookes|C/1B|Fr|Warrensburg, MO\nLandon Jaynes|RHP|Jr|Grain Valley, MO\nIsaac Nieters|RHP|Sr|Hughesville, MO\nCharlie Morgan|INF/OF|Fr|Warrensburg, MO\nSam Wyrick|RHP|Jr|Jefferson City, MO\nGauge Claunch|LHP|Jr|Warrensburg, MO\nBlaine Larkin|RHP|So|Lawrence, KS\nCarson Cooper|RHP|So|Edmond, OK\nEdgar Berge|LHP|Fr|Niles, IL\nLevi Martin|RHP/1B|Fr|Pocahontas, AR",
   "season": "2027",
   "coaches": [
    [
@@ -21436,8 +21420,8 @@
   "lat": 41.934,
   "lon": -84.633,
   "checked": "2026-12-07",
-  "rosterUrl": "https://hillsdalechargers.com/sports/baseball/roster",
-  "coachUrl": "https://hillsdalechargers.com/sports/baseball/coaches",
+  "rosterUrl": "https://hillsdalechargers.com",
+  "coachUrl": "https://hillsdalechargers.com",
   "enroll": 1573,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -21450,9 +21434,12 @@
    "unitid": 170286
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "holyfamily",
@@ -25470,7 +25457,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://scsuhuskies.com/sports/baseball/roster",
   "coachUrl": "https://scsuhuskies.com/sports/baseball/coaches",
-  "roster": "Isaac Lizarraga|IF|Gr|Phoenix, AZ\nSeandavid Loya|UTIL|Jr|Phoenix, AZ\nDylan Debilzen|OF|Jr|Parkers Prairie, MN\nMathieu Morin|OF|Sr|St. Albert, Alberta\nJonathan Pribula|C|Sr|Plymouth, MN\nEthan Henry|LHP|Sr|Caledona, MI\nBen Bridges|IF|Jr|St. Petersburg, FL\nDiego Mendez|IF|Jr|Cabo Rojo, Puerto Rico\nGavin Garnica|IF|So|Plainfield, IL\nKevin Arellano|OF|Jr|Phoenix, AZ\nJosh McGuin|OF|Gr|Toronto, Ontario\nCesar Montoya|C|Jr|Phoenix, AZ\nNick Ibrahim|IF|Gr|Woodbury, MN\nMike Clark|IF|Jr|Cranbrook, British Columbia\nWill Hess|RHP|Sr|Hartland, WI\nEli Wilbricht|OF|So|Tempe, AZ\nEthan Krueger|IF|Gr|Wauwatosa, WI\nJaden Madrid|UTL|Sr|Rochester, NY\nParker Lewin|RHP|Sr|Orono, MN\nHudson Hoy|IF|Jr|Spruce Grove, Alberta\nBrayden Simones|RHP|So|Sartell, MN\nMax Robinson|IF|Jr|St. Michael, MN\nJackson Thoma|RHP|Jr|Terre Haute, IN\nSawyer Fech|IF|Jr|Calgary, Alberta\nLogan Prater|RHP|So|Huntington, W.V.\nBrandon Hoftijzer|OF|Sr|Saveneta, Aruba\nBrayden Mitchell|OF|Jr|Erie, ND\nLogan Arndt|IF/OF|Sr|Oconomowoc, WI\nGrant Marshall|LHP|Sr|Bloomington, IL\nEli Johnston|LHP|Jr|Wahoo, NE\nFelix Arroyo|LHP|Jr|Toa Alta, Puerto Rico\nBen Ayala|RHP|Gr|Omaha, NE\nLandon McAlpine|OF|Sr|Frostburg, MD\nLogan Smith|RHP|Sr|Las Vegas, NV\nMartin Cubillan|C|Jr|Caja Seca, Venezuela\nNathan Bunyard|RHP|Jr|Santa Rosa, CA\nAydin Chippindall|LHP|Jr|Scottsdale, AZ\nVan Tellier|RHP|Fr|Hopkins, MN\nWyatt Throckmorton|LHP/OF|Jr|Albia, IA\nMax Fredin|RHP|Fr|Cold Spring, MN\nLuke Stachiowiak|UTL|So|Peru, IL\nAshton Blomberg|RHP|Jr|Marshall, MN\nJosh Smith|RHP|Fr|Wayzata, MN\nJonah Schneider|RHP|Jr|Royalton, MN\nNathan Zander|RHP|Jr|Maple Lake, MN\nYudai Ikushima|If|Jr|Tokyo, Japan\nBrandon Donohue|RHP|Sr|Las Vegas, NV",
+  "roster": "Isaac Lizarraga|IF|Gr|Phoenix, AZ\nSeandavid Loya|UTIL|Jr|Phoenix, AZ\nDylan Debilzen|OF|Jr|Parkers Prairie, MN\nMathieu Morin|OF|Sr|St. Albert, Alberta\nJonathan Pribula|C|Sr|Plymouth, MN\nEthan Henry|LHP|Sr|Caledona, MI\nBen Bridges|IF|Jr|St. Petersburg, FL\nDiego Mendez|IF|Jr|Cabo Rojo, Puerto Rico\nGavin Garnica|IF|So|Plainfield, IL\nKevin Arellano|OF|Jr|Phoenix, AZ\nJosh McGuin|OF|Gr|Toronto, Ontario\nCesar Montoya|C|Jr|Phoenix, AZ\nNick Ibrahim|IF|Gr|Woodbury, MN\nMike Clark|IF|Jr|Cranbrook, British Columbia\nWill Hess|RHP|Sr|Hartland, WI\nEli Wilbricht|OF|So|Tempe, AZ\nEthan Krueger|IF|Gr|Wauwatosa, WI\nJaden Madrid|UTL|Sr|Rochester, NY\nParker Lewin|RHP|Sr|Orono, MN\nHudson Hoy|IF|Jr|Spruce Grove, Alberta\nBrayden Simones|RHP|So|Sartell, MN\nMax Robinson|IF|Jr|St. Michael, MN\nJackson Thoma|RHP|Jr|Terre Haute, IN\nSawyer Fech|IF|Jr|Calgary, Alberta\nLogan Prater|RHP|So|Huntington, W.V.\nBrandon Hoftijzer|OF|Sr|Saveneta, Aruba\nBrayden Mitchell|OF|Jr|Erie, ND\nLogan Arndt|IF/OF|Sr|Oconomowoc, WI\nGrant Marshall|LHP|Sr|Bloomington, IL\nFelix Arroyo|LHP|Jr|Toa Alta, Puerto Rico\nBen Ayala|RHP|Gr|Omaha, NE\nLandon McAlpine|OF|Sr|Frostburg, MD\nLogan Smith|RHP|Sr|Las Vegas, NV\nMartin Cubillan|C|Jr|Caja Seca, Venezuela\nNathan Bunyard|RHP|Jr|Santa Rosa, CA\nAydin Chippindall|LHP|Jr|Scottsdale, AZ\nVan Tellier|RHP|Fr|Hopkins, MN\nWyatt Throckmorton|LHP/OF|Jr|Albia, IA\nMax Fredin|RHP|Fr|Cold Spring, MN\nLuke Stachiowiak|UTL|So|Peru, IL\nAshton Blomberg|RHP|Jr|Marshall, MN\nJosh Smith|RHP|Fr|Wayzata, MN\nJonah Schneider|RHP|Jr|Royalton, MN\nNathan Zander|RHP|Jr|Maple Lake, MN\nYudai Ikushima|If|Jr|Tokyo, Japan\nBrandon Donohue|RHP|Sr|Las Vegas, NV",
   "season": "2027",
   "coaches": [
    [
@@ -25893,9 +25880,9 @@
   "lat": 40.309,
   "lon": -79.557,
   "checked": "2026-12-07",
-  "rosterUrl": "https://athletics.setonhill.edu/",
-  "coachUrl": "https://athletics.setonhill.edu/",
-  "roster": "",
+  "rosterUrl": "https://athletics.setonhill.edu/sports/baseball/roster",
+  "coachUrl": "https://athletics.setonhill.edu/sports/baseball/coaches",
+  "roster": "Kolton Whitmire|IF|Fr|Wheeling, WV\nChase Beran|RHP|So|Pittsburgh, PA\nBrodie Kuzior|P/1B|Jr|Burgettstown, PA\nSean Williams|RHP|Jr|Springfield, PA\nEthan Janidlo|RHP|So|Windber, PA\nEli Mandler|OF/C|Fr|Pittsburgh, PA\nGage Wheaton|OF|Sr|Irwin, PA\nNate Simon|IF|So|Wheeling, WV\nBrady McGuire|IF|Jr|Pittsburgh, PA\nCooper Scharding|P/OF|Fr|Pittsburgh, PA\nBen Ryan|IF/P|Jr|Indiana, PA\nNate Silberman|IF|Fr|North Huntingdon, PA\nJoey Melendez|LHP|So|Elyria, OH\nJohn Kinter|P/IF|Fr|Wellington, OH\nJack Bracken|RHP|So|Cherry Tree, PA\nMichael Hanz|P/IF|Fr|Freeport, PA\nVince Campoli|IF/P|Fr|Erie, PA\nBrady Stone|IF|So|Penn Township, PA\nCody Norman|LHP|Fr|State College, PA\nZach Herb|RHP|Sr|New Castle, PA\nCody Thomas|IF|So|Morgantown, WV\nRyan Tatar|RHP|So|Pittsburgh, PA\nHeath Fetchik|C|Sr|Chardon, OH\nEric Kovach|LHP|So|Pittsburgh, PA\nLucas Turner|RHP|Fr|Johnstown, PA\nOwen Mandler|IF|Sr|Pittsburgh, PA\nLucas Manczka|RHP|Fr|Pittsburgh, PA\nZachary McLean|RHP|So|Monaca, PA\nNathan Klodowski|RHP|Gr|Burgettstown, PA\nAdam Horst|RHP|Sr|Greencastle, PA\nSantino Diulus|RHP|So|Pittsburgh, PA\nJR Rieg|LHP|So|Eighty Four, PA\nLuke McCoy|RHP|Sr|Hookstown, PA\nJohn Chalus|C|So|Pittsburgh, PA\nKolton Carlson|C|Fr|New Castle, PA\nBlake Butcher|LHP|Fr|Bridgeport, PA\nRichie Preston|RHP|Sr|West Middlesex. PA\nJoe Petrella|LHP|Fr|Ashburn, VA\nAustyn Winkleblech|OF/P|Sr|Canonsburg, PA\nCharlie Manzi|IF|Fr|Indiana, PA\nTim Birch|OF|Fr|Indiana, PA\nColton Tyburski|C|Fr|Harrison City, PA\nCal Oakley|RHP|Fr|Centreville, VA\nTony Buttari|RHP|Jr|Bay Village, OH\nJakob Haynes|C/1B|Sr|Claridge, PA\nLogan Matrisch|OF|Fr|Harrison City, PA\nNiko Heakins|OF|Fr|New Kensington, PA\nJacob Hunter|OF|Fr|Monaca, PA\nDane Barber|IF|Fr|Pittsburgh, PA\nNoah Lejeune|1B/C|Fr|Pittsburgh, PA",
   "camps": [],
   "enroll": 1492,
   "enrollNote": "undergraduates (College Scorecard)",
@@ -25908,8 +25895,29 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 215947
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
+  "flags": [],
+  "season": "2027",
+  "coaches": [
+   [
+    "Marc Marizzaldi",
+    "Head Coach",
+    "marizzaldi@setonhill.edu"
+   ],
+   [
+    "Mike Zito",
+    "Assistant Coach",
+    "mzito@setonhill.edu"
+   ],
+   [
+    "Christian Zilli",
+    "Assistant Coach",
+    "chzilli@setonhill.edu"
+   ],
+   [
+    "Derek Reddy",
+    "Volunteer Assistant",
+    ""
+   ]
   ]
  },
  {
@@ -26745,8 +26753,8 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://godustdevils.com/sports/baseball/roster",
   "coachUrl": "https://godustdevils.com/sports/baseball/coaches",
-  "roster": "Lane Atherton|3B|Sr|Corpus Christi, TX\nAlonso Barberena|P|Fr|Laredo, TX\nAdrian Beltran|P|Jr|El Paso, TX\nWilliam Boucher|P|Sr|Ottawa, Ontario, Canada\nJuan Briseño||Fr|Laredo, TX\nVinny Cano|LHP|Jr|McAllen, TX\nTristan Cavazos|P/INF|Sr|McAllen, TX\nIann Cobos|INF|Sr|Port Lavaca, TX\nLaureano De Leon|LHP|Fr|San Antonio, TX\nJose Duran|LHP|Sr|San Antonio, TX\nBlaine Elizalde|P|So|Houston, TX\nSebastian Escamilla|P|Fr|Brownsville, TX\nEduardo Espinoza|C/OF|Jr|Maturin, Monagas, Venezuela\nAlexander Everett|SS|Jr|Corpus Christi, TX\nJorge Figueroa|OF|So|Laredo, TX\nAshton Fitzpatrick|P|Jr|Toronto, Ontario, Canada\nArturo Garcia|P|Jr|Laredo, TX\nDerek Garcia|SS/INF|So|Brownsville, TX\nJavier Garcia|P|So|McAllen, TX\nTristian Garcia|C|Sr|Brownsville, TX\nZavier Garcia|P|So|McAllen, TX\nHomero Garcia Jr.|OF|Jr|Mission, TX\nLogan Garren|P|Jr|San Antonio, TX\nIsaiah Garza|OF|So|San Antonio, TX\nJustin Garza||Fr|McAllen, TX\nRichard Gonzales|P|Jr|San Antonio, TX\nRudy Guardiola|P|Sr|Laredo, TX\nLauro Guerra Jr.|P|Fr|Fort Worth, TX\nJeroným Hanuška|P|So|Prague, Czech Republic\nDylan Kinney|P|Sr|Polk County, FL\nHiram Lopez Jr.|P|Fr|Edinburg, TX\nRonaldo Lorenzo|P|Fr|Laredo, TX\nGiovanni Malatesta|UTL|Sr|Strasburg, PA\nDannel Marrero|P|Jr|La Havana, Cuba\nJayden Martinez|3B/2B|Jr|Weslaco, TX\nHayden McManus|P|So|Fredericksburg, VA\nGerardo Medina III|P|Jr|Laredo, TX\nAsahi Nakano|OF/P|Sr|Kawagoe, Saitama, Japan\nJaime Palacios|P|So|McAllen, TX\nDae Palomo|C|Jr|Dallas, TX\nEmanuel Reyes||So|Corpus Christi, TX\nJavier Rochin|OF|Sr|Yuma, AZ\nDerek Rodriguez|OF|So|Edinburg, TX\nDerek Ruiz|1B|Jr|Eagles Pass, TX\nFabrizio Salinas|INF/P|So|Mission, TX\nEiji Sawamura|CF|Sr|Tokyo, Japan\nJesus Sosa|SS|Sr|Camargo, Chihuahua, México\nSaul Soto|OF/1B|Sr|Mission, TX\nAustin Vasquez|3B/2B|So|Portland, TX\nDylan Vinson|RHP|Jr|Nacogdoches, TX",
-  "season": "2027",
+  "roster": "Iann Cobos|INF|Jr|Port Lavaca, TX\nIssac Stanwick|OF|Jr|Eagle Pass, TX\nAlan Vielma|2B|Sr|Eagle Pass, TX\nLane Atherton|3B|Jr|Corpus Christi, TX\nSaul Soto|OF/1B|Jr|Mission, TX\nDavid Benitez|C|Jr|Monterrey, Nuevo Leon, Mexico\nJose Duran|P|Sr|San Antonio, TX\nJesus Sosa|SS|Jr|Camargo, Chihuahua, México\nRJ Patrick|P|Sr|Pearland, TX\nBilly Winans|P|Sr|Laredo, TX\nGiovanni Malatesta|UTL|Jr|Strasburg, PA\nRoberto Chaparro|OF|Jr|El Paso, TX\nAngel Larrañaga|P|Jr|Nuevo Laredo, Tamp., Mexico\nAsahi Nakano|OF/P|Jr|Kawagoe, Saitama, Japan\nGerardo Medina III|P|So|Laredo, TX\nSota Inden|P|Sr|Japan\nDannel Marrero|P|So|La Havana, Cuba\nMark Chapa|P|Sr|Corpus Christi, TX\nRichard Gonzales|P|So|San Antonio, TX\nAJ Sanchez|P|So|Laredo, TX\nDerek Garcia|SS/INF|Fr|Brownsville, TX\nDylan Kinney|P|Jr|Polk County, FL\nFabrizio Salinas|P/INF|Fr|Mission, TX\nEduardo Espinoza|C/OF|So|Maturin, Monagas, Venezuela\nEddie Saenz|INF|Sr|Laredo, TX\nJacob Angell|OF|Jr|Saint-Lazare, Quebec, Canada\nWilliam Boucher|P|Jr|Ottawa, Ontario, Canada\nAustin Vasquez|3B/2B|Fr|Portland, TX\nRudy Guardiola|P|Jr|Laredo, TX\nHomero Garcia Jr.|OF|So|Mission, TX\nCiro Benavides|2B|Sr|Laredo, TX\nChristopher Sauceda|P|Sr|Brownsville, TX\nTristan Cavazos|P/INF|Jr|McAllen, TX\nRoberto Robles|C|Jr|Manati, Puerto Rico\nDerek Ruiz|1B|So|Eagles Pass, TX\nBlaine Elizalde|P|Fr|Houston, TX\nEduardo Guerrero|P|Sr|McAllen, TX\nHayden McManus|P|Fr|Fredericksburg, VA\nTristian Garcia|C|Jr|Brownsville, TX\nJeroným Hanuška|P|Fr|Prague, Czech Republic\nDerek Rodriguez|OF|Fr|Edinburg, TX\nIsaiah Garza|OF|Fr|San Antonio, TX\nArturo Garcia|P|So|Laredo, TX\nValentin Barrios|LHP|Fr|Laredo, TX\nJorge Figueroa|OF|Fr|Laredo, TX\nChristian Garcia|P|Fr|Portland, TX\nBrian Navarro|3B|So|San Antonio, TX\nRaul Trevino|P|Fr|Corpus Christi, TX",
+  "season": "2026",
   "coaches": [
    [
     "Ruben Rodriguez",
@@ -26845,7 +26853,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://thomasmoresaints.com/sports/baseball/roster",
   "coachUrl": "https://thomasmoresaints.com/sports/baseball/coaches",
-  "roster": "Cameron Snider|RHP|Jr|Amelia, OH\nDylan Thompson|RHP|Jr|Cincinnati, OH\nAaron Wichmann|LHP|Jr|Burlington, KY\nKarson Adkins|RHP|Jr|Centerville, OH\nTy Cunningham|OF|Sr|Fairfield, OH\nDrew Barth|C|Jr|Fort Thomas, KY\nAdam Forton|INF/RHP|So|Fort Thomas, KY\nTheodore Bosio|INF|So|Grand Rapids, MI\nLogan Cones|RHP|Jr|Independence, KY\nAyden Holden|INF|So|Williamsburg, OH\nMatt Resing|OF|Sr|Independence, KY\nBrady Marushi|C|Fr|Ashland, KY\nKaden Dickhaut|RHP/INF|Fr|Prospect, KY\nIan Mann|OF|So|Newport, KY\nFinn O'Keefe|RHP|So|Loveland, OH\nCaelin Bradford|INF|Fr|Kansas City, MO\nBrant Stiles|RHP|Fr|Villa Hills, KY\nAustin Tippie|RHP/1B|Fr|Pleasant Hill, OH\nEli Wolpert|OF/INF|Fr|Hamilton, OH\nJoe Stone|RHP|Jr|Waynesville, OH\nNoah McCarty|INF|Sr|Louisville, KY\nJack Geers|INF|So|Harrison, OH\nLucas Flack|C|Fr|Delaware, OH\nSam LoParo|RHP|Fr|Westlake, OH\nKyle Flynn|RHP|Fr|Edgewood, KY\nBrogan Hanna|RHP|Fr|Bloomington, IN\nDrew Edrich|1B/OF|Jr|Cleves, OH\nHunter Kelly|RHP|Fr|Batavia, OH\nJared Lammers|INF/OF|Fr|Cincinnati, OH\nKeeton Bach|RHP|So|Augusta, KY\nChase Maggard|LHP|So|Hamilton, OH\nNolan Krekeler|INF|Sr|Loveland, OH\nMiles Whitesell|RHP|Jr|Centerville, OH\nSean O'Donnell|OF|So|Pittsburgh, PA\nTatem Donels|INF/OF|Fr|Cincinnati, OH\nParker Shannon|INF|Jr|Beavercreek, OH\nTyler Zimmerman|1B|Fr|Cincinnati, OH\nJohn Zangrilli|OF|Fr|Carmel, IN\nGriffin Zavislak|OF|Fr|Westerville, OH\nJoe Rice|RHP|Fr|Fort Mitchell, KY\nTeagan Cumberland|1B/OF|Fr|Milford, OH\nElliot Davis|RHP|Fr|Hamilton, OH\nGrayson Begnoche|INF|Fr|Elsmere, KY",
+  "roster": "Cameron Snider|RHP|Jr|Amelia, OH\nDylan Thompson|RHP|Jr|Cincinnati, OH\nAaron Wichmann|LHP|Jr|Burlington, KY\nKarson Adkins|RHP|Jr|Centerville, OH\nTy Cunningham|OF|Sr|Fairfield, OH\nDrew Barth|C|Jr|Fort Thomas, KY\nAdam Forton|INF/RHP|So|Fort Thomas, KY\nTheodore Bosio|INF|So|Grand Rapids, MI\nLogan Cones|RHP|Jr|Independence, KY\nAyden Holden|INF|So|Williamsburg, OH\nMatt Resing|OF|Sr|Independence, KY\nBrady Marushi|C|Fr|Ashland, KY\nKaden Dickhaut|RHP/INF|Fr|Prospect, KY\nIan Mann|OF|So|Newport, KY\nFinn O'Keefe|RHP|So|Loveland, OH\nCaelin Bradford|INF|Fr|Kansas City, MO\nBrant Stiles|RHP|Fr|Villa Hills, KY\nAustin Tippie|RHP/1B|Fr|Pleasant Hill, OH\nEli Wolpert|OF/INF|Fr|Hamilton, OH\nJoe Stone|RHP|Jr|Waynesville, OH\nNoah McCarty|INF|Sr|Louisville, KY\nJack Geers|INF|So|Harrison, OH\nLucas Flack|C|Fr|Delaware, OH\nSam LoParo|RHP|Fr|Westlake, OH\nKyle Flynn|RHP|Fr|Edgewood, KY\nDrew Edrich|1B/OF|Jr|Cleves, OH\nHunter Kelly|RHP|Fr|Batavia, OH\nJared Lammers|INF/OF|Fr|Cincinnati, OH\nBrogan Hanna|RHP|Fr|Bloomington, IN\nKeeton Bach|RHP|So|Augusta, KY\nChase Maggard|LHP|So|Hamilton, OH\nNolan Krekeler|INF|Sr|Loveland, OH\nMiles Whitesell|RHP|Jr|Centerville, OH\nSean O'Donnell|OF|So|Pittsburgh, PA\nTatem Donels|INF/OF|Fr|Cincinnati, OH\nParker Shannon|INF|Jr|Beavercreek, OH\nTyler Zimmerman|1B|Fr|Cincinnati, OH\nJohn Zangrilli|OF|Fr|Carmel, IN\nGriffin Zavislak|OF|Fr|Westerville, OH\nJoe Rice|RHP|Fr|Fort Mitchell, KY\nTeagan Cumberland|1B/OF|Fr|Milford, OH\nElliot Davis|RHP|Fr|Hamilton, OH\nGrayson Begnoche|INF|Fr|Elsmere, KY",
   "season": "2027",
   "coaches": [
    [
@@ -27495,7 +27503,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://utdcomets.com/sports/baseball/roster",
   "coachUrl": "https://utdcomets.com/sports/baseball/coaches",
-  "roster": "Chris Benavidez|OF|Sr|Bryan, TX\nGavin Barker|3B/2B|So|Frisco, TX\nTodd Baffa|IF|Sr|Keller, TX\nJake Amoroso|SS|Sr|Austin, TX\nAndrew Brown|RHP|So|Houston, TX\nGavin Hickman|RHP|Jr|Conroe, TX\nAJ Ripley|LHP|Jr|Richardson, TX\nLuke Nielsen|RHP|Jr|Celina, TX\nAlex Miller|1B/OF|Sr|Houston, TX\nSeth Taylor|RHP|Sr|Austin, TX\nBaley Ray|RHP|Jr|Maypearl, TX\nEric McGill|RHP|So|Friendswood, TX\nKole Allen|RHP|Sr|Godley, TX\nJake Hamilton|RHP|Sr|Howe, TX\nTag Pacot|RHP|Gr|Rockwall, TX\nAidan Robles|C|Sr|Oak Leaf, TX\nHenry Warta|RHP|So|Tulsa, OK\nLando Belcher|SS/2B|Jr|Jacksboro, TX\nJosh Black|IF|Jr|Fort Worth, TX\nBradley Boedecker|UT|Jr|College Station, TX\nNick Bowman|RHP|Jr|Point, TX\nJaren Ceasar|OF|Sr|Fort Worth, TX\nMatthew Clark|RHP|Jr|Aledo, TX\nNathan Cook|RHP|Jr|Lewisville, TX\nKaden Cox|LHP|Jr|Pasadena, TX\nChance Douglas|RHP|Jr|Cypress, TX\nBraden Duff|OF|Sr|Mount Pleasant, TX\nTristan Duke|LHP|Sr|Argyle, TX\nHarrison Golden|RHP|Jr|Sugar Land, TX\nJack Herncall|LHP|Fr|Friendswood, TX\nEli Heyen|RHP|Jr|Hondo, TX\nSammy Kelley|OF|Jr|Grapevine, TX\nZach Kirkpatrick|RHP|Jr|Flower Mound, TX\nDominik Martinez|LHP|Fr|Little Elm, TX\nPedro Martinez|OF|Sr|Cleburne, TX\nFreddie Nolen|OF|Sr|Fort Worth, TX\nZach Pearrow|1B/OF|Jr|Waxahachie, TX\nCole Rager|IF|Jr|Maypearl, TX\nGarrett Rester|OF|Jr|Willow Park, TX\nJoey Rodriguez|C|Jr|Weslaco, TX\nSterling Salicki|RHP/SS|Fr|Pflugerville, TX\nLogan Sariga|RHP|Rf.|Houston, TX\nBlake Sehlke|RHP|Sr|Tomball, TX\nDylan Steele|C|Jr|Plano, TX\nAsher Streater|RHP|Rf.|Oologah, OK\nMax Wiggins|C/1B|So|Pleasanton, TX",
+  "roster": "Chris Benavidez|OF|Sr|Bryan, TX\nGavin Barker|3B/2B|So|Frisco, TX\nTodd Baffa|IF|Sr|Keller, TX\nJake Amoroso|SS|Sr|Austin, TX\nAndrew Brown|RHP|So|Houston, TX\nGavin Hickman|RHP|Jr|Conroe, TX\nAJ Ripley|LHP|Jr|Richardson, TX\nLuke Nielsen|RHP|Jr|Celina, TX\nAlex Miller|1B/OF|Sr|Houston, TX\nSeth Taylor|RHP|Sr|Austin, TX\nBaley Ray|RHP|Jr|Maypearl, TX\nEric McGill|RHP|So|Friendswood, TX\nKole Allen|RHP|Sr|Godley, TX\nJake Hamilton|RHP|Sr|Howe, TX\nTag Pacot|RHP|Gr|Rockwall, TX\nAidan Robles|C|Sr|Oak Leaf, TX\nHenry Warta|RHP|So|Tulsa, OK\nJosh Black|IF|Jr|Fort Worth, TX\nBradley Boedecker|UT|Jr|College Station, TX\nNick Bowman|RHP|Jr|Point, TX\nJaren Ceasar|OF|Sr|Fort Worth, TX\nMatthew Clark|RHP|Jr|Aledo, TX\nNathan Cook|RHP|Jr|Lewisville, TX\nKaden Cox|LHP|Jr|Pasadena, TX\nChance Douglas|RHP|Jr|Cypress, TX\nBraden Duff|OF|Sr|Mount Pleasant, TX\nTristan Duke|LHP|Sr|Argyle, TX\nHarrison Golden|RHP|Jr|Sugar Land, TX\nJack Herncall|LHP|Fr|Friendswood, TX\nEli Heyen|RHP|Jr|Hondo, TX\nSammy Kelley|OF|Jr|Grapevine, TX\nZach Kirkpatrick|RHP|Jr|Flower Mound, TX\nDominik Martinez|LHP|Fr|Little Elm, TX\nPedro Martinez|OF|Sr|Cleburne, TX\nFreddie Nolen|OF|Sr|Fort Worth, TX\nZach Pearrow|1B/OF|Jr|Waxahachie, TX\nCole Rager|IF|Jr|Maypearl, TX\nGarrett Rester|OF|Jr|Willow Park, TX\nJoey Rodriguez|C|Jr|Weslaco, TX\nSterling Salicki|RHP/SS|Fr|Pflugerville, TX\nLogan Sariga|RHP|Rf.|Houston, TX\nBlake Sehlke|RHP|Sr|Tomball, TX\nDylan Steele|C|Jr|Plano, TX\nAsher Streater|RHP|Rf.|Oologah, OK\nMax Wiggins|C/1B|So|Pleasanton, TX",
   "season": "2027",
   "coaches": [
    [
@@ -27810,7 +27818,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://govsutrojans.com/sports/baseball/roster",
   "coachUrl": "https://govsutrojans.com/sports/baseball/coaches",
-  "roster": "Thomas Lipscomb|INF/P|Fr|Colonial Heights, VA\nCaleb Nicholas|OF|Jr|Buffalo, NY\nDeCarlos Nora III|RHP|Sr|Beloit, WI\nNyle Shewmate|OF|So|Portsmouth, VA\nNekhi Baird|P|Fr|Chesterfield, VA\nJohn Sheppard|OF|Fr|Washington, DC\nSamuel Young|IF|Sr|Blackstone, VA\nNicholas Vaughan|OF|Fr|Chesterfield, VA\nQuantavious Wiggins|UT|So|Williamstown, NC\nTrey Mitchell|UT|Sr|Brunswick, VA\nJulius Turner|C|Jr|Petersburg, VA\nJosiah Moore|IF|Fr|Hampton, VA\nCharles Jones|RHP|Sr|Glen Allen, VA\nJohnathan Smith|IF|Jr|Richmond, VA\nXavier Nixon|OF|So|Hampton, VA\nChristian Balkcom|OF|So|Weatly Heights, NY\nJy'Quez Williams|RHP|Jr|Virginia Beach, VA\nJohn Oliver|C|Fr|Dinwiddie, VA\nSean Burns|OF|Jr|Newport News, VA\nDominant Turner|IF|Sr|Richmond, VA\nGavin Stevens|RHP|Sr|Richmond, VA\nJaquan Tucker|IF/RHP|Gr|Dinwiddie, VA\nMaximus Miller|P|Fr|Charlotte, NC\nBraxton Bagley|OF/P|So|Brandywine, MD\nPreston Branzelle|LHP|Sr|Chester, VA\nNoah Hamilton|UT|So|Upper Marlboro, MD\nRodney Warren|INF|So|Manassas, VA\nShawn Hill|INF|Fr|Dinwiddie, VA\nLuka Gilliam|UT|Jr|Spotsylvania, VA\nAntonio Boone|RHP/3B|Jr|Portsmouth, VA\nChristian Chance|INF|So|Greenville, NC\nWilliam Frazier|INF|Fr|Stafford, VA",
+  "roster": "Thomas Lipscomb|INF/P|Fr|Colonial Heights, VA\nCaleb Nicholas|OF|Jr|Buffalo, NY\nDeCarlos Nora III|RHP|Sr|Beloit, WI\nNyle Shewmate|OF|So|Portsmouth, VA\nNekhi Baird|P|Fr|Chesterfield, VA\nJohn Sheppard|OF|Fr|Washington, DC\nSamuel Young|IF|Sr|Blackstone, VA\nNicholas Vaughan|OF|Fr|Chesterfield, VA\nQuantavious Wiggins|UT|So|Williamstown, NC\nTrey Mitchell|UT|Sr|Brunswick, VA\nJulius Turner|C|Jr|Petersburg, VA\nJosiah Moore|IF|Fr|Hampton, VA\nCharles Jones|RHP|Sr|Glen Allen, VA\nJohnathan Smith|IF|Jr|Richmond, VA\nXavier Nixon|OF|So|Hampton, VA\nChristian Balkcom|OF|So|Weatly Heights, NY\nJy'Quez Williams|RHP|Jr|Virginia Beach, VA\nJohn Oliver|C|Fr|Dinwiddie, VA\nSean Burns|OF|Jr|Newport News, VA\nDominant Turner|IF|Sr|Richmond, VA\nGavin Stevens|RHP|Sr|Richmond, VA\nJaquan Tucker|IF/RHP|Gr|Dinwiddie, VA\nMaximus Miller|P|Fr|Charlotte, NC\nBraxton Bagley|OF/P|So|Accokeek, MD\nPreston Branzelle|LHP|Sr|Chester, VA\nNoah Hamilton|UT|So|Upper Marlboro, MD\nRodney Warren|INF|So|Manassas, VA\nShawn Hill|INF|Fr|Dinwiddie, VA\nLuka Gilliam|UT|Jr|Spotsylvania, VA\nAntonio Boone|RHP/3B|Jr|Portsmouth, VA\nChristian Chance|INF|So|Greenville, NC\nWilliam Frazier|INF|Fr|Stafford, VA",
   "season": "2027",
   "coaches": [
    [
@@ -31707,7 +31715,12 @@
    [
     "Connor Nelson",
     "Assistant Baseball Coach (Infield/Hitting/Third Base Coach)",
-    "crf_nelsonct@cuchicago.edu"
+    ""
+   ],
+   [
+    "Rudy Luna",
+    "Assistant Baseball Coach (Outfield/Hitting/First Base Coach)",
+    ""
    ]
   ],
   "camps": [],
@@ -31849,7 +31862,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://cornellrams.com/sports/baseball/roster",
   "coachUrl": "https://cornellrams.com/sports/baseball/coaches",
-  "roster": "Jackson Simmons|IF|Sr|Bloomer, WI\nCaleb Smith|OF/IF|Sr|Denham Springs, LA\nNolan Reichard|C|Sr|Greenville, PA\nDov Lifson|LHP|So|Chicago, IL\nLuke Hull|OF|Jr|Prairie Village, KS\nJack Feigl|RHP|Sr|Shorewood, IL\nLucas Brutsche|RHP|Sr|Chandler, AZ\nBrady Newtson|RHP|Jr|Lecanto, FL\nShawn Simmons|RHP|Jr|Berkeley Lake, GA\nDJ Soper|RHP|Jr|Wyoming, IA\nJaniel Cotto|OF|So|Aguas Buenas, P.R.\nJasper Hancox|UT|Jr|Marion, IA\nLogan Gannon|RHP|Jr|Wesley Chapel, FL\nElias Diaz|C|So|Chicago, IL\nLandon Moore|OF|So|Rosemount, MN\nLucas Head|IF|So|Brownsville, TX\nJackson Moroye|RHP|So|Denver, CO\nJamison Martine|IF|Sr|Moyock, NC\nSeth Lopez|C|Sr|Visalia, CA\nEvan Newman|RHP|So|Kansas City, MO\nJustus Williams|IF|So|Peoria, IL\nJacob Swain|LHP|So|Lorena, TX\nCameron Bradford|RHP|Sr|Redmond, WA\nCooper Clark|RHP|Fr|Grayslake, IL\nKellen Conley|RHP/IF|Fr|Arvada, CO\nKlaytin Conrad|UT|So|Springfield, MO\nHayden Detra|IF|Fr|Solon, IA\nRyder Fisher|RHP|Fr|Yorkville, IL\nTJ Harazin|OF|Fr|Aurora, IL\nDevin Hirsch|RHP|Fr|Dubuque, IA\nCal Hollenbaugh|RHP|Fr|Muscatine, IA\nJack Ingram|C|Fr|Frankfort, IL\nCarter Johnson|IF|Fr|Waukee, IA\nBrayden Kern|LHP|Fr|Ankeny, IA\nArcher Kreuter|OF|Fr|Fairfield, IA\nKyler Loeffler|RHP|Fr|Gurnee, IL\nElliott Milstead|IF/OF|Fr|Littleton, CO\nSeth Monk|IF|Fr|Springfield, IL\nNathan Olivares|IF/OF|Fr|Chicago, IL\nCaleb Paulson|C|Fr|Dubuque, IA\nPayne Prottsman|RHP|Fr|Burlington, IA\nBrent Roe|LHP|Fr|Monona, IA\nWill Steffen|RHP/OF|Fr|Dubuque, IA\nBowen Stratton|OF|Fr|Williamsburg, IA\nAngelo Vieira|RHP/IF|Fr|Wellington, CO\nLanden Whitaker|IF|Fr|Oelwein, IA",
+  "roster": "Jackson Simmons|IF|Sr|Bloomer, WI\nCaleb Smith|OF/IF|Sr|Denham Springs, LA\nNolan Reichard|C|Sr|Greenville, PA\nDov Lifson|LHP|So|Chicago, IL\nLuke Hull|OF|Jr|Prairie Village, KS\nJack Feigl|RHP|Sr|Shorewood, IL\nLucas Brutsche|RHP|Sr|Chandler, AZ\nBrady Newtson|RHP|Jr|Lecanto, FL\nShawn Simmons|RHP|Jr|Berkeley Lake, GA\nDJ Soper|RHP|Jr|Wyoming, IA\nJaniel Cotto|OF|So|Aguas Buenas, P.R.\nJasper Hancox|UT|Jr|Marion, IA\nLogan Gannon|RHP|Jr|Wesley Chapel, FL\nElias Diaz|C|So|Chicago, IL\nLandon Moore|OF|So|Rosemount, MN\nLucas Head|IF|So|Brownsville, TX\nJackson Moroye|RHP|So|Denver, CO\nJamison Martine|IF|Sr|Moyock, NC\nSeth Lopez|C|Sr|Visalia, CA\nEvan Newman|RHP|So|Kansas City, MO\nJustus Williams|IF|So|Peoria, IL\nJacob Swain|LHP|So|Lorena, TX\nCameron Bradford|RHP|Sr|Redmond, WA\nCooper Clark|RHP|Fr|Grayslake, IL\nKellen Conley|RHP/IF|Fr|Arvada, CO\nKlaytin Conrad|UT|So|Springfield, MO\nHayden Detra|IF|Fr|Solon, IA\nRyder Fisher|RHP|Fr|Yorkville, IL\nDevin Hirsch|RHP|Fr|Dubuque, IA\nCal Hollenbaugh|RHP|Fr|Muscatine, IA\nJack Ingram|C|Fr|Frankfort, IL\nCarter Johnson|IF|Fr|Waukee, IA\nBrayden Kern|LHP|Fr|Ankeny, IA\nArcher Kreuter|OF|Fr|Fairfield, IA\nKyler Loeffler|RHP|Fr|Gurnee, IL\nElliott Milstead|IF/OF|Fr|Littleton, CO\nSeth Monk|IF|Fr|Springfield, IL\nNathan Olivares|IF/OF|Fr|Chicago, IL\nCaleb Paulson|C|Fr|Dubuque, IA\nPayne Prottsman|RHP|Fr|Burlington, IA\nBrent Roe|LHP|Fr|Monona, IA\nWill Steffen|RHP/OF|Fr|Dubuque, IA\nBowen Stratton|OF|Fr|Williamsburg, IA\nAngelo Vieira|RHP/IF|Fr|Wellington, CO\nLanden Whitaker|IF|Fr|Oelwein, IA",
   "season": "2027",
   "coaches": [
    [
@@ -31939,8 +31952,8 @@
   "lat": 44.885,
   "lon": -93.743,
   "checked": "2026-12-07",
-  "rosterUrl": "https://athletics.crown.edu/sports/baseball/roster",
-  "coachUrl": "https://athletics.crown.edu/sports/baseball/coaches",
+  "rosterUrl": "https://athletics.crown.edu",
+  "coachUrl": "https://athletics.crown.edu",
   "enroll": 796,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -31953,9 +31966,12 @@
    "unitid": 174862
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "universityofdallas",
@@ -35097,9 +35113,9 @@
   "lat": 40.943,
   "lon": -90.373,
   "checked": "2026-12-07",
-  "rosterUrl": "https://prairiefire.knox.edu/",
-  "coachUrl": "https://prairiefire.knox.edu/",
-  "roster": "",
+  "rosterUrl": "https://prairiefire.knox.edu/sports/baseball/roster",
+  "coachUrl": "https://prairiefire.knox.edu/sports/baseball/coaches",
+  "roster": "Parker Engel|IF|Jr|Saint John, IN\nLucas Fujii|RHP|Jr|Mercer Island, WA\nLuke Mathieu|OF|Sr|Byron, IL\nNicholas Nitti|OF|Jr|Elk Grove Village, IL\nJosh Pederson|OF|Fr|Milbank, SD\nTyler Kemp|IF/OF|Jr|Belle Rive, IL\nAndrew Garrett|IF|Sr|Normal, IL\nJacob Halseth|RHP/IF|So|Elk Grove, CA\nOwen Shannon|C/OF|Fr|Naperville, IL\nAiden Mersinger|IF|Fr|Naperville, IL\nSammy Garcia|LHP|Jr|Maywood, IL\nJake Baker|RHP|Sr|Lincoln, IL\nTyler Thiem|OF/UT|Jr|Rock Island, IL\nJoe Flores|RHP|Fr|Boerne, TX\nCaysen Bamford|C/OF|Fr|Sterling, CO\nAnthony Soliz|P/OF|Fr|Greeley, CO\nCharlie Madzinski|IF|Fr|Naperville, IL\nPatrick Shannon|RHP|Fr|Wauconda, IL\nClayton Rice|IF|So|Auburn, GA\nMiles Hoops|IF|Fr|Canton, IL\nAidan McMurtrie|IF|Jr|Seattle, WA\nRuben Castro|IF|Jr|Orlando, FL\nThomas Wilmot|OF|Sr|Suwanee, GA\nCesar Hernandez|RHP|Sr|Lake Bluff, IL\nJeff Ripka|RHP|Sr|Schiller Park, IL\nAyden Fayta|RHP|Jr|Lake Villa, IL\nEthan Rompala-Matthews|LHP|Sr|Chicago, IL\nLuke Simpson|OF/IF|Jr|Downs, IL\nHayden Derlein|IF/C|So|Oregon, WI\nBrady Bertrand|RHP|Sr|Bourbonnais, IL\nJackson Phillips|RHP|So|Rochester, IL\nEverett Babcock|C|Fr|Rancho Cucamonga, CA\nLeo Dircks|RHP|Jr|Wayzata, MN\nSeth Baumann|IF|So|Metamora, IL\nBrayden Nix|LHP|So|La Veta, CO\nSamir Gillett|OF|Fr|Vernon Hills, IL\nBrayden Windy|UT|Jr|Bloomington, IL\nClark Heeren|RHP|Jr|Kewanee, IL\nJoseph Williams|RHP|Sr|Huntley, IL\nCameron Vroman|RHP|Fr|Silvis, IL\nBuckie Zamora|IF|Jr|Tucson, AZ\nFrank Turco|OF/P|Fr|Lombard, IL",
   "camps": [],
   "enroll": 1127,
   "enrollNote": "undergraduates (College Scorecard)",
@@ -35112,8 +35128,19 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 146427
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
+  "flags": [],
+  "season": "2026",
+  "coaches": [
+   [
+    "Drake Sykes '17",
+    "Head Baseball Coach",
+    "dsykes@knox.edu"
+   ],
+   [
+    "DeShawn Welch",
+    "Assistant Baseball Coach",
+    "dwelch@knox.edu"
+   ]
   ]
  },
  {
@@ -36807,7 +36834,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://gomajors.com/sports/baseball/roster",
   "coachUrl": "https://gomajors.com/sports/baseball/coaches",
-  "roster": "Michael Maxwell|RHP|Jr|Mandeville, LA\nWesley Grant|OF|Sr|Savannah, TX\nJaxson Hill|OF|Fr|Mandeville, LA\nBoone McLaughlin|INF|Fr|Houston, TX\nAsher Henley|INF|Jr|Vancleave, MS\nHudson Moberly|C|So|Saint Cloud, FL\nJackson Woolley|LHP|So|Missouri City, TX\nThomas Temple|OF|So|St. Francisville, LA\nMax Simmons|OF/INF|Fr|Orlando, FL\nJohn Montour|RHP|Jr|Madisonville, LA\nBryce May|RHP/OF|Fr|Canyon Lake, TX\nRyan Laiche|RHP|Gr|LaPlace, LA\nChristos Panagopoulos|RHP|So|Grimsby, Ontario\nJackson Doster|OF|So|Norco, LA\nMark Eaton|LHP|Fr|Ridgeland, MS\nNolan Bone|INF|So|Hernando, MS\nAlex Bard|RHP/DH|Fr|Houston, TX\nCarter Guillory|RHP|So|Baton Rouge, LA\nCarston Williams|INF/RHP|Jr|Shelbyville, TN\nCam Walker|RHP|Fr|Flowood, MS\nReid Cornelius|C|Fr|Dora, AL\nKyle Veal Jr.|OF|Jr|Central, LA\nJake Pellegrino|INF|Fr|\nMaddox Fuller|RHP/INF|Fr|\nAidan Hutchinson|OF|Fr|Holden, LA\nSam Roy|OF|Jr|Oxford, MS\nNathan Garner|OF|Fr|Petal, MS\nRyan Phillips|RHP|Sr|Prairieville, LA\nMichael Griggs|RHP/DH|So|Baton Rouge, LA\nLuke Hamblen|RHP|So|Memphis, TN\nAnson Mo-Billiot|OF|Sr|Westwego, LA\nJackson Devey|RHP|So|Lafayette, LA\nJackson Wall|INF|Jr|Mandeville, LA\nStewart Bonnecaze|RHP/INF|Gr|Baton Rouge, LA\nBo Garofalo|C/RHP|Sr|New Orleans, LA\nDavid Olszewski|RHP|Sr|Madison, MS\nCade Starns|RHP|So|Baton Rouge, LA\nBrady Wiles|C|Fr|Central, LA\nSam Estes|INF|Fr|Birmingham, AL\nFred Fields|RHP|Jr|Baton Rouge, LA\nJayce Reddicks|RHP|So|St. Amant, LA\nAaron Dickson|RHP|So|Albany, LA\nBryan Guthrie|RHP|Jr|Brandon, MS\nBrycen Valle|INF|Fr|Denham, LA\nColton Ruschmeier|RHP|Fr|Slidell, LA\nCam Cressend|LHP|Jr|Mandeville, LA\nRyan Ellison|OF|Fr|Brooklyn, NY\nConnor Kinney|RHP|So|Hoover, AL\nChristian Kretzer|C|So|Palmetto, FL",
+  "roster": "Michael Maxwell|RHP|Jr|Mandeville, LA\nWesley Grant|OF|Sr|Savannah, TX\nJaxson Hill|OF|Fr|Mandeville, LA\nBoone McLaughlin|INF|Fr|Houston, TX\nAsher Henley|INF|Jr|Vancleave, MS\nHudson Moberly|C|So|Saint Cloud, FL\nJackson Woolley|LHP|So|Missouri City, TX\nThomas Temple|OF|So|St. Francisville, LA\nMax Simmons|OF/INF|Fr|Orlando, FL\nJohn Montour|RHP|Jr|Madisonville, LA\nBryce May|RHP/OF|Fr|Canyon Lake, TX\nRyan Laiche|RHP|Gr|LaPlace, LA\nChristos Panagopoulos|RHP|So|Grimsby, Ontario\nJackson Doster|OF|So|Norco, LA\nMark Eaton|LHP|Fr|Ridgeland, MS\nNolan Bone|INF|So|Hernando, MS\nAlexander Bard|RHP/DH|Fr|Houston, TX\nCarter Guillory|RHP|So|Baton Rouge, LA\nCarston Williams|INF/RHP|Jr|Shelbyville, TN\nCam Walker|RHP|Fr|Flowood, MS\nReid Cornelius|C|Fr|Dora, AL\nKyle Veal Jr.|OF|Jr|Central, LA\nJake Pellegrino|INF|Fr|\nMaddox Fuller|RHP/INF|Fr|Shreveport, LA\nAidan Hutchinson|OF|Fr|Holden, LA\nSam Roy|OF|Jr|Oxford, MS\nNathan Garner|OF|Fr|Petal, MS\nRyan Phillips|RHP|Sr|Prairieville, LA\nMichael Griggs|RHP/DH|So|Baton Rouge, LA\nLuke Hamblen|RHP|So|Memphis, TN\nAnson Mo-Billiot|OF|Sr|Westwego, LA\nJackson Devey|RHP|So|Lafayette, LA\nJackson Wall|INF|Jr|Mandeville, LA\nStewart Bonnecaze|RHP/INF|Gr|Baton Rouge, LA\nBo Garofalo|C/RHP|Sr|New Orleans, LA\nDavid Olszewski|RHP|Sr|Madison, MS\nCade Starns|RHP|So|Baton Rouge, LA\nBrady Wiles|C|Fr|Central, LA\nSam Estes|INF|Fr|Birmingham, AL\nFred Fields|RHP|Jr|Baton Rouge, LA\nJayce Reddicks|RHP|So|St. Amant, LA\nAaron Dickson|RHP|So|Albany, LA\nBryan Guthrie|RHP|Jr|Brandon, MS\nBrycen Valle|INF|Fr|Denham, LA\nColton Ruschmeier|RHP|Fr|Slidell, LA\nCam Cressend|LHP|Jr|Mandeville, LA\nRyan Ellison|OF|Fr|Brooklyn, NY\nConnor Kinney|RHP|So|Hoover, AL\nChristian Kretzer|C|So|Palmetto, FL",
   "season": "2027",
   "coaches": [
    [
@@ -36955,8 +36982,8 @@
   "lat": 41.345,
   "lon": -75.972,
   "checked": "2026-12-07",
-  "rosterUrl": "https://athletics.misericordia.edu/sports/baseball/roster",
-  "coachUrl": "https://athletics.misericordia.edu/sports/baseball/coaches",
+  "rosterUrl": "https://athletics.misericordia.edu",
+  "coachUrl": "https://athletics.misericordia.edu",
   "enroll": 1672,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -36969,9 +36996,12 @@
    "unitid": 214069
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "mississippiuniversityforwome",
@@ -38960,7 +38990,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://pctwildcats.com/sports/baseball/roster",
   "coachUrl": "https://pctwildcats.com/sports/baseball/coaches",
-  "roster": "Aqual Chapman|OF|So|Bristol, PA\nJaiden Augustine|INF|Sr|Dillsburg, PA\nDomenic Lotruglio|INF|Sr|Green Township, NJ\nBrayden Beneito|C|Fr|Millerstown, PA\nCaleb Szklenski|INF|So|Fairview, PA\nEric David|RHP|Jr|Fairless Hills, PA\nZachary Dennis|UTL|Sr|Midland Park, NJ\nChase Wright|OF|So|Williamsport, PA\nKane Wright|RHP|Jr|Williamsport, PA\nEthan Eckard|RHP|Sr|Williamsport, PA\nAndrew Holt|INF|Jr|Sunrise, FL\nTrace Riden|LHP|So|Moyock, NC\nJake Lewis|RHP|So|Lehighton, PA\nRowdy Sphar|OF|Fr|Oakdale, CA\nBrody Aldenderfer|OF|Fr|Montoursville, PA\nEluterio Fonseca|LHP|So|Fresno, CA\nConnor Matier|C|Fr|Osceola Mills, PA\nDallas Alexander|LHP|Sr|Lock Haven, PA\nDominick Fuchuck|INF|So|Salt Lake City, UT\nSean Tanaka|UTL|Sr|Oahu, HI\nDaniel Lamlamay|C|Sr|Franklin, NJ\nTristan Llanes|RHP|So|Merced Calif.\nMason Schneck|LHP/INF|Fr|Mifflinburg, PA\nAustin Surber|INF|Fr|Waynesburg, PA\nSam Staib|RHP|Sr|Bloomsburg, PA\nDylan Ferriera|OF/RHP|So|Merced, CA\nTrace Wertz|C|Fr|South Williamsport, PA\nMatthew Urena|INF|So|Hialeah, FL\nMichael Antignani|INF|Fr|Jim Thorpe, PA\nGriffin Vollman|LHP|Sr|Williamsport, PA\nAJ Adlon|INF/RHP|Fr|Millerstown, PA\nCameron Coudriet|RHP|Fr|Saint Mary's, PA\nLevi Purnell|INF|Jr|Bellefonte, PA\nJayden Runkel|OF|Fr|Melbourne, FL\nMichael Perullo|RHP|Fr|Hicksville, NY\nMason Nicklas|RHP|Fr|Saint Mary's, PA\nBronzo Riccardo|OF|Jr|Downingtown, PA\nBradon Howe|OF/LHP|Fr|Coatesville, PA\nConnor Manning|INF/OF|Fr|Lancaster, PA\nAiden Jones|RHP|Fr|Blanchard, PA\nRobert Cruz|C|Fr|Manalapan, NJ\nJared Ahern|LHP|So|Honesdale, PA",
+  "roster": "Aqual Chapman|OF|So|Bristol, PA\nJaiden Augustine|INF|Sr|Dillsburg, PA\nDomenic Lotruglio|INF|Sr|Green Township, NJ\nBrayden Beneito|C|Fr|Millerstown, PA\nCaleb Szklenski|INF|So|Fairview, PA\nEric David|RHP|Jr|Fairless Hills, PA\nZachary Dennis|UTL|Sr|Midland Park, NJ\nChase Wright|OF|So|Williamsport, PA\nKane Wright|RHP|Jr|Williamsport, PA\nEthan Eckard|RHP|Sr|Williamsport, PA\nAndrew Holt|INF|Jr|Sunrise, FL\nTrace Riden|LHP|So|Moyock, NC\nJake Lewis|RHP|So|Lehighton, PA\nRowdy Sphar|OF|Fr|Oakdale, CA\nBrody Aldenderfer|OF|Fr|Montoursville, PA\nEluterio Fonseca|LHP|Fr|Fresno, CA\nConnor Matier|C|Fr|Osceola Mills, PA\nDallas Alexander|LHP|Sr|Lock Haven, PA\nDominick Fuchuck|INF|So|Salt Lake City, UT\nSean Tanaka|UTL|Sr|Oahu, HI\nDaniel Lamlamay|C|Sr|Franklin, NJ\nTristan Llanes|RHP|So|Merced Calif.\nMason Schneck|LHP/INF|Fr|Mifflinburg, PA\nAustin Surber|INF|Fr|Waynesburg, PA\nSam Staib|RHP|Sr|Bloomsburg, PA\nDylan Ferriera|OF/RHP|So|Merced, CA\nTrace Wertz|C|Fr|South Williamsport, PA\nMatthew Urena|INF|So|Hialeah, FL\nMichael Antignani|INF|Fr|Jim Thorpe, PA\nGriffin Vollman|LHP|Sr|Williamsport, PA\nAJ Adlon|INF/RHP|Fr|Millerstown, PA\nCameron Coudriet|RHP|Fr|Saint Mary's, PA\nLevi Purnell|INF|Jr|Bellefonte, PA\nJayden Runkel|OF|Fr|Melbourne, FL\nMichael Perullo|RHP|Fr|Hicksville, NY\nMason Nicklas|RHP|Fr|Saint Mary's, PA\nBronzo Riccardo|OF|Jr|Downingtown, PA\nBradon Howe|OF/LHP|Fr|Coatesville, PA\nConnor Manning|INF/OF|Fr|Lancaster, PA\nAiden Jones|RHP|Fr|Blanchard, PA\nRobert Cruz|C|Fr|Manalapan, NJ\nJared Ahern|LHP|So|Honesdale, PA",
   "season": "2027",
   "coaches": [
    [
@@ -39600,7 +39630,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://rpiathletics.com/sports/baseball/roster",
   "coachUrl": "https://rpiathletics.com/sports/baseball/coaches",
-  "roster": "Kyle Justo|OF|Jr|Fairfield, CT\nCharlie Morse|OF|So|Encinitas, CA\nAlex Ross|LHP|Fr|Germantown, MD\nDerek Hawley|OF|Sr|Cortland Manor, NY\nDrew Gutowsi|C|Fr|Easton, CT\nLiam Thornley|C|So|Marlborough, MA\nCam Hawley|INF|Sr|Cortland Manor, NY\nJack Mullins|INF|Jr|Valatie, NY\nSeamus Kelly|P|Jr|New York, NY\nBen Belliss|P/1B|Jr|Menands, NY\nSam Ferrier|P|So|Bethel, CT\nOwen Burnsworth|OF|Sr|Oneonta, NY\nAndrew Crux|P/OF|So|Schenectady, NY\nStephen Koval|C/INF|Gr|Averill Park, NY\nBrendan McLoughlin|C/UTL|So|Latham, NY\nLuke Anderson|C|Jr|Fairfield, CT\nRyan Gould|RHP|Fr|Belchertown, MA\nMichael Lebowitz|P|So|Larchmont, NY\nMatt Hand|INF|Fr|Schenectady, NY\nWalker Abdallah|OF|Sr|Pittsfield, MA\nDanny Nayvelt|P/OF|So|San Antonio,, TX\nSam Kuss|P|Sr|Manlius, NY\nGarret Gates|P|Jr|Glen Head, NY\nDylan Chan|P|Sr|San Jose, CA\nConnor Dynan|C/P|So|Dresher, PA\nJag Garces|INF|Fr|West Bridgewater, MA\nMike Nelson|P|Sr|Lincoln Park, NJ\nCharlie Lapp|C|Sr|Trabuco Canyon, CA\nAndrew Niemiec|RHP|Fr|West Springfield, MA\nDylan Shawver|INF|So|Williamsburg, PA\nDutch Hamilton|P|Sr|Greenwich, NY\nMichael Lebenson|INF|Jr|Briarcliff Manor, NY\nJorge Hitlin|First Base|So|Stamford, CT\nAlex Coombes|First Base|Jr|Queensbury, NY\nJacob Siper|INF/RHP|Fr|Bronx, NY\nLogan Hicks|P|So|Pound Ridge, NY\nLiam Riordan|P|Gr|New York, NY",
+  "roster": "Kyle Justo|OF|Jr|Fairfield, CT\nCharlie Morse|OF|So|Encinitas, CA\nAlex Ross|LHP|Fr|Germantown, MD\nDerek Hawley|OF|Sr|Cortland Manor, NY\nDrew Gutowski|C|Fr|Easton, CT\nCam Hawley|INF|Sr|Cortland Manor, NY\nJack Mullins|INF|Jr|Valatie, NY\nSeamus Kelly|P|Jr|New York, NY\nBen Belliss|P/1B|Jr|Menands, NY\nSam Ferrier|P|So|Bethel, CT\nOwen Burnsworth|OF|Sr|Oneonta, NY\nAndrew Crux|P/OF|So|Schenectady, NY\nBrendan McLoughlin|C/UTL|So|Latham, NY\nLuke Anderson|C|Jr|Fairfield, CT\nRyan Gould|RHP|Fr|Belchertown, MA\nMatt Hand|INF|Fr|Schenectady, NY\nWalker Abdallah|OF|Sr|Pittsfield, MA\nDanny Nayvelt|P/OF|So|San Antonio,, TX\nSam Kuss|P|Sr|Manlius, NY\nGarret Gates|P|Jr|Glen Head, NY\nDylan Chan|P|Sr|San Jose, CA\nConnor Dynan|C/P|So|Dresher, PA\nJag Garces|INF|Fr|West Bridgewater, MA\nMike Nelson|P|Sr|Lincoln Park, NJ\nCharlie Lapp|C|Sr|Trabuco Canyon, CA\nDutch Hamilton|P|Sr|Greenwich, NY\nMichael Lebenson|INF|Jr|Briarcliff Manor, NY\nJorge Hitlin|First Base|So|Stamford, CT\nAlex Coombes|First Base|Jr|Queensbury, NY\nJacob Siper|INF/RHP|Fr|Bronx, NY\nLogan Hicks|P|So|Pound Ridge, NY",
   "season": "2027",
   "coaches": [
    [
@@ -41111,8 +41141,8 @@
   "lat": 38.242,
   "lon": -85.758,
   "checked": "2026-12-07",
-  "rosterUrl": "https://spaldingathletics.com/sports/baseball/roster",
-  "coachUrl": "https://spaldingathletics.com/sports/baseball/coaches",
+  "rosterUrl": "https://spaldingathletics.com",
+  "coachUrl": "https://spaldingathletics.com",
   "enroll": 583,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -41125,9 +41155,12 @@
    "unitid": 157757
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "springfieldcollege",
@@ -43033,7 +43066,7 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://wilmingtonquakers.com/sports/baseball/roster",
   "coachUrl": "https://wilmingtonquakers.com/sports/baseball/coaches",
-  "roster": "Braden Chambers|CF|Jr|Brookville, OH\nTrevor Wallace|MIF|Fr|Libertyville, IL\nBrody Julian|INF|Sr|Lynnville, IN\nAvery Battle|1B/UTL|Jr|Cincinnati, OH\nJosh Ruwe|RHP|So|Hebron, KY\nZane Matthews|OF|So|Leesburg, OH\nEvan Brauch|DH/1B|Sr|Fort Mitchell, KY\nBobby Fleming|RHP/OF|Sr|Great Falls, VA\nNathan Powers|RHP|Sr|Pickerington, OH\nJacob Day|RHP|So|Seaman, OH\nCarter Young|RHP|So|Trenton, OH\nMichael Cibulskas|RHP|Sr|Pickerington, OH\nEli Alexander|1B/DH|Jr|Cincinnati, OH\nJP Donelan|OF/RHP|Sr|Fort Thomas, KY\nLiam Denehy|LHP|Jr|Wilmington, OH\nDe'vion Gipson|MIF/CF|Fr|Cincinnati, OH\nTyler Griffiths|P/OF|Fr|Kings Mills, OH\nNoah Wamer|MIF/P|Fr|Somerset, OH\nJarrett Morris|RHP/3B|So|Frankton, IN\nJavier Serantes|RHP/1B|So|Columbus, OH\nBodie Abbott|RHP|So|Waynesville, OH\nAnthony DeMassimo|RHP|So|Hilliard, OH\nSully Wiswell|RHP|So|Fort Thomas, KY\nHayden Koonce|C|Jr|Libertyville, IL\nAidan Hundley|P|Fr|Cincinnati, OH\nNathan Bury-Hays|P/IF|Fr|Westerville, OH\nLucas Bertilacci|C/3B/1B|Fr|Green, OH\nEthan Bunce|C|Jr|Ashland, OH\nGiovanni Thompson||Fr|\nEthan Hagan|DH|Jr|Lexington, KY\nJake Stephens|C|So|Wilmington, OH\nGabe McDowell|DH|Sr|Wilmington, OH\nRyland Kellenbarger|C|Jr|Lexington, KY\nAidan Porzel|MIF/OF|Fr|Cincinnati, OH\nEthan Swett|RHP|So|Burlington, KY\nMax Gildea|1B/RHP|Sr|Batavia, OH\nJacob Whitacre|RHP|Fr|Miami Heights, OH\nPreston Fauber||Fr|Hillsboro, OH\nLogan Frigyes|RHP|Jr|Paris, OH",
+  "roster": "Braden Chambers|CF|Jr|Brookville, OH\nTrevor Wallace|MIF|Fr|Libertyville, IL\nBrody Julian|INF|Sr|Lynnville, IN\nAvery Battle|1B/UTL|Jr|Cincinnati, OH\nJosh Ruwe|RHP|So|Hebron, KY\nZane Matthews|OF|So|Leesburg, OH\nEvan Brauch|DH/1B|Sr|Fort Mitchell, KY\nBobby Fleming|RHP/OF|Sr|Great Falls, VA\nNathan Powers|RHP|Sr|Pickerington, OH\nJacob Day|RHP|So|Seaman, OH\nCarter Young|RHP|So|Trenton, OH\nMichael Cibulskas|RHP|Sr|Pickerington, OH\nEli Alexander|1B/DH|Jr|Cincinnati, OH\nJP Donelan|OF/RHP|Sr|Fort Thomas, KY\nLiam Denehy|LHP|Jr|Wilmington, OH\nDe'vion Gipson|MIF/CF|Fr|Cincinnati, OH\nTyler Griffiths|P/OF|Fr|Kings Mills, OH\nNoah Wamer|MIF/P|Fr|Somerset, OH\nJarrett Morris|RHP/3B|So|Frankton, IN\nJavier Serantes|RHP/1B|So|Columbus, OH\nBodie Abbott|RHP|So|Waynesville, OH\nAnthony DeMassimo|RHP|So|Hilliard, OH\nSully Wiswell|RHP|So|Fort Thomas, KY\nHayden Koonce|C|Jr|Libertyville, IL\nAidan Hundley|P|Fr|Cincinnati, OH\nNathan Bury-Hays|P/IF|Fr|Westerville, OH\nLucas Bertilacci|C/3B/1B|Fr|Green, OH\nEthan Bunce|C|Jr|Ashland, OH\nGiovanni Thompson||Fr|\nEthan Hagan|DH|Jr|Lexington, KY\nJake Stephens|C|So|Wilmington, OH\nGabe McDowell|DH|Sr|Wilmington, OH\nRyland Kellenbarger|C|Jr|Lexington, KY\nPreston Fauber||Fr|Hillsboro, OH\nAidan Porzel|MIF/OF|Fr|Cincinnati, OH\nEthan Swett|RHP|So|Burlington, KY\nMax Gildea|1B/RHP|Sr|Batavia, OH\nJacob Whitacre|RHP|Fr|Miami Heights, OH\nLogan Frigyes|RHP|Jr|Paris, OH",
   "season": "2027",
   "coaches": [
    [
@@ -45706,23 +45739,13 @@
     "grturner@indianatech.edu"
    ],
    [
-    "Justin Huff",
+    "Zach McCoy",
     "Assistant Coach",
-    ""
+    "ZPMcCoy@indianatech.edu"
    ],
    [
-    "Luke Huerta",
-    "Assistant Coach",
-    ""
-   ],
-   [
-    "Hayden Jones",
-    "Assistant Coach",
-    ""
-   ],
-   [
-    "Craig Grow",
-    "Assistant Coach",
+    "Jacoby Roberson",
+    "Student Assistant",
     ""
    ]
   ],
@@ -48418,8 +48441,8 @@
   "checked": "2026-12-07",
   "rosterUrl": "https://webberathletics.com/sports/baseball/roster",
   "coachUrl": "https://webberathletics.com/sports/baseball/coaches",
-  "roster": "David Zamora|INF|Jr|Miami, FL\nTugg Hollandsworth|OF|Jr|Parkland, FL\nFabian Amaro|C|Fr|Las Piedras, PR\nKaleb Henry|OF|Sr|Tallahassee, FL\nKeegan Martin|INF|Sr|Newmarket, Ontario\nTrevor Murray|INF|Jr|Ocala, FL\nNomar Vazquez|INF|Jr|Lancaster, CA\nAusten Jaslove|INF|Sr|Knoxville, TN\nMike Cuello|OF|Sr|Naples, FL\nSkyler Schulz|INF|Sr|Boynton Beach, FL\nBrandon Vazquez|LHP|Sr|West Palm Beach, FL\nJalen Martinez|OF/LHP|Sr|Waukee, IA\nCaleb Fones|LHP|Jr|Sugar Hill, GA\nMatty Davis|OF|Jr|Palm Beaach Gardens, FL\nJake Gibson|RHP|Jr|Fort Myers, FL\nJesse Kuzmich|RHP|Sr|Cambridge, NY\nMason Veronezi|RHP|Jr|Burnt Hills, NY\nSteven Rojas|RHP|Jr|Tampa, FL\nNoah Schoncheck|RHP|Fr|\nGriffin Catto|RHP|Sr|Whitby, Ontario\nAustin Dobbins|RHP|Jr|Zephyhills, FL\nTrevor Carter|RHP|Fr|Sebring, FL\nWill Gisriel|OF|Jr|Cascade, MD\nCase McClelland|C|Jr|Sebring, FL\nZach Hessler|RHP|Jr|Wellington, FL\nTyler Helton|RHP|Jr|Clermont, FL\nRyan Franklin|LHP|Sr|Lakeland, FL\nSteven Nitch|C|Jr|Woodland Park NJ\nTy Mathews|INF|Sr|Brownsburg, ID\nGregory Bori|RHP|Sr|Orlando, FL\nLogan Adkins|RHP|Fr|\nCarter Franks|C|Fr|Lake Wales, FL",
-  "season": "2026",
+  "roster": "David Zamora|INF|Jr|Miami, FL\nTugg Hollandsworth|OF|Jr|Parkland, FL\nTrevor Murray|INF|Jr|Ocala, FL\nNomar Vazquez|INF|Sr|Lancaster, CA\nCaleb Fones|LHP|Jr|Sugar Hill, GA\nMatty Davis|OF|Jr|Palm Beaach Gardens, FL\nMason Veronezi|RHP|Jr|Burnt Hills, NY\nGriffin Catto|RHP|Sr|Whitby, Ontario\nAustin Dobbins|RHP|Sr|Zephyhills, FL\nWill Gisriel|OF|Jr|Cascade, MD\nCase McClelland|C|Sr|Sebring, FL\nZach Hessler|RHP|Jr|Wellington, FL\nTyler Helton|RHP|Jr|Clermont, FL\nLogan Adkins|RHP|So|",
+  "season": "2027",
   "coaches": [
    [
     "Collin Martin",
@@ -48842,8 +48865,8 @@
   "lon": -81.509,
   "checked": "2026-12-07",
   "rosterUrl": "https://www.southflorida.edu/community/athletics/baseball/roster",
-  "coachUrl": "https://www.southflorida.edu/community/athletics/baseball/coaches",
-  "roster": "",
+  "coachUrl": "",
+  "roster": "Elijah Harrell|Infield|Fr|\nGabriel Borges|Infield|So|\nJustin Mercado|Outfield|Fr|\nPreston Bonsall|Outfield|Fr|\nLandon Carter|Left-Handed Pitcher Outfield|So|\nGehrig Graham|Right-Handed Pitcher|So|\nCooper Pitman|Outfield|So|\nBrady Ham|Left-Handed Pitcher|So|\nWill Landers|Right-Handed Pitcher|Fr|\nEvan Garcia|Left-Handed Pitcher Outfield|So|\nRafael Cartagena|Catcher|So|\nJason Vazquez|Right-Handed Pitcher|Fr|\nDesmond Pinder|Outfield|Fr|\nEvan Marshall|Right-Handed Pitcher|So|\nBrandon Sowers|Infield|So|\nBraison Crews|Right-Handed Pitcher|So|\nAvery Anderson|Catcher|So|\nGeorge Sebring|Right-Handed Pitcher Infield|Fr|\nRoss Ray|Outfield|So|\nCole Sofge|Catcher Infield|So|\nBrayden Allison|Left-Handed Pitcher First Base|So|\nBrad Bloxsom|First Base|So|\nDale Sutton|Infield|Fr|\nTrent Adrian|Right-Handed Pitcher|So|",
   "enroll": 2045,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -48855,9 +48878,8 @@
    "u": "https://collegescorecard.ed.gov/",
    "unitid": 137315
   },
-  "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+  "flags": [],
+  "season": ""
  },
  {
   "id": "collegeofsouthernidaho",
@@ -49620,8 +49642,8 @@
   "lat": 33.014,
   "lon": -81.302,
   "checked": "2026-12-07",
-  "rosterUrl": "https://www.uscsalkathletics.com/sports/baseball/roster",
-  "coachUrl": "https://www.uscsalkathletics.com/sports/baseball/coaches",
+  "rosterUrl": "https://www.uscsalkathletics.com",
+  "coachUrl": "https://www.uscsalkathletics.com",
   "roster": "",
   "enroll": 271,
   "enrollNote": "undergraduates (College Scorecard)",
@@ -49635,8 +49657,11 @@
    "unitid": 218681
   },
   "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+   "We couldn't find this program's roster online in a format we can read. Use the link to see them on the school's own site."
+  ],
+  "coaches": [],
+  "camps": [],
+  "listing": "We couldn't find this program's roster online in a format we can read."
  },
  {
   "id": "blinncollege",
@@ -49918,8 +49943,8 @@
   "lat": 34.159,
   "lon": -99.319,
   "checked": "2026-12-07",
-  "rosterUrl": "https://www.vernoncollege.edu/sports/baseball/roster",
-  "coachUrl": "https://www.vernoncollege.edu/sports/baseball/coaches",
+  "rosterUrl": "https://www.vernoncollege.edu",
+  "coachUrl": "https://www.vernoncollege.edu",
   "roster": "",
   "camps": [],
   "enroll": 2113,
@@ -49934,8 +49959,10 @@
    "unitid": 229504
   },
   "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+   "We couldn't find this program's roster online in a format we can read. Use the link to see them on the school's own site."
+  ],
+  "coaches": [],
+  "listing": "We couldn't find this program's roster online in a format we can read."
  },
  {
   "id": "northarkansascollege",
@@ -49974,8 +50001,8 @@
   "lat": 28.275,
   "lon": -82.647,
   "checked": "2026-12-07",
-  "rosterUrl": "https://bobcats.phsc.edu/sports/baseball/roster",
-  "coachUrl": "https://bobcats.phsc.edu/sports/baseball/coaches",
+  "rosterUrl": "https://bobcats.phsc.edu",
+  "coachUrl": "https://bobcats.phsc.edu",
   "roster": "",
   "enroll": 6900,
   "enrollNote": "undergraduates (College Scorecard)",
@@ -49989,8 +50016,11 @@
    "unitid": 136400
   },
   "flags": [
-   "The current roster page is up but lists no players yet."
-  ]
+   "We couldn't find this program's roster online in a format we can read. Use the link to see them on the school's own site."
+  ],
+  "coaches": [],
+  "camps": [],
+  "listing": "We couldn't find this program's roster online in a format we can read."
  },
  {
   "id": "danvilleareacommunitycollege",
@@ -50282,8 +50312,8 @@
   "lat": 40.023,
   "lon": -75.315,
   "checked": "2026-12-07",
-  "rosterUrl": "https://www.harcum.edu/s/1044/bp20/interior.aspx",
-  "coachUrl": "https://www.harcum.edu/s/1044/bp20/interior.aspx",
+  "rosterUrl": "https://www.harcum.edu",
+  "coachUrl": "https://www.harcum.edu",
   "enroll": 876,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -50296,9 +50326,12 @@
    "unitid": 212869
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "rockvalleycollege",
@@ -70332,8 +70365,8 @@
   "lat": 31.297,
   "lon": -85.837,
   "checked": "2026-12-07",
-  "rosterUrl": "https://escc.prestosports.com/sports/bsb/2026-27/roster",
-  "coachUrl": "https://escc.prestosports.com/sports/bsb/coaches/index",
+  "rosterUrl": "https://escc.prestosports.com",
+  "coachUrl": "https://escc.prestosports.com",
   "enroll": 1585,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -70346,9 +70379,12 @@
    "unitid": 101143
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "indianriverstatecollege",
@@ -70360,8 +70396,8 @@
   "lat": 27.424,
   "lon": -80.359,
   "checked": "2026-12-07",
-  "rosterUrl": "https://irsc.prestosports.com/sports/bsb/2026-27/roster",
-  "coachUrl": "https://irsc.prestosports.com/sports/bsb/coaches/index",
+  "rosterUrl": "https://irsc.prestosports.com",
+  "coachUrl": "https://irsc.prestosports.com",
   "enroll": 11822,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -70374,9 +70410,12 @@
    "unitid": 134608
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "columbiastatecommunitycolleg",
@@ -70388,8 +70427,8 @@
   "lat": 35.617,
   "lon": -87.102,
   "checked": "2026-12-07",
-  "rosterUrl": "https://columbiastatecc.prestosports.com/sports/bsb/2026-27/roster",
-  "coachUrl": "https://columbiastatecc.prestosports.com/sports/bsb/coaches/index",
+  "rosterUrl": "https://columbiastatecc.prestosports.com",
+  "coachUrl": "https://columbiastatecc.prestosports.com",
   "enroll": 3897,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -70402,9 +70441,12 @@
    "unitid": 219888
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "oliveharveycollege",
@@ -70444,8 +70486,8 @@
   "lat": 37.449,
   "lon": -122.265,
   "checked": "2026-12-07",
-  "rosterUrl": "https://canadacollege.prestosports.com/sports/bsb/2026-27/roster",
-  "coachUrl": "https://canadacollege.prestosports.com/sports/bsb/coaches/index",
+  "rosterUrl": "https://canadacollege.prestosports.com",
+  "coachUrl": "https://canadacollege.prestosports.com",
   "enroll": 5175,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -70458,9 +70500,12 @@
    "unitid": 111434
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "mtsanantoniocollege",
@@ -70472,8 +70517,8 @@
   "lat": 34.048,
   "lon": -117.847,
   "checked": "2026-12-07",
-  "rosterUrl": "https://www.mtsacathletics.com/sports/bsb/2026-27/roster",
-  "coachUrl": "https://www.mtsacathletics.com/sports/bsb/coaches/index",
+  "rosterUrl": "https://www.mtsacathletics.com",
+  "coachUrl": "https://www.mtsacathletics.com",
   "enroll": 26140,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -70486,9 +70531,12 @@
    "unitid": 119164
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "sanbernardinovalleycollege",
@@ -70500,8 +70548,8 @@
   "lat": 34.086,
   "lon": -117.313,
   "checked": "2026-12-07",
-  "rosterUrl": "https://sbvc.prestosports.com/sports/bsb/2026-27/roster",
-  "coachUrl": "https://sbvc.prestosports.com/sports/bsb/coaches/index",
+  "rosterUrl": "https://sbvc.prestosports.com",
+  "coachUrl": "https://sbvc.prestosports.com",
   "enroll": 12234,
   "enrollNote": "undergraduates (College Scorecard)",
   "tuition": {
@@ -70514,9 +70562,12 @@
    "unitid": 123527
   },
   "flags": [
-   "The roster page couldn't be reached today; showing the last good copy."
+   "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here. Use the link to see them on the school's own site."
   ],
-  "roster": ""
+  "roster": "",
+  "coaches": [],
+  "camps": [],
+  "listing": "This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
  },
  {
   "id": "grovecitycollege",
