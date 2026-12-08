@@ -393,6 +393,19 @@ def scorecard(row: dict, key: str) -> dict:
 
 
 # ---------------------------------------------------------------- one school
+HOME_FILE = Path(__file__).resolve().parent.parent / "data" / "home.json"
+HOME = {p["id"]: p for p in json.loads(HOME_FILE.read_text(encoding="utf-8"))} if HOME_FILE.exists() else {}
+
+
+def fresh_home(i: str) -> bool:
+    """A roster the home computer read in the last 3 days (it may miss a night if it was off)."""
+    p = HOME.get(i)
+    try:
+        return bool(p and (p.get("roster") or p.get("coaches")) and (TODAY - dt.date.fromisoformat(p["checked"])).days <= 3)
+    except (KeyError, ValueError):
+        return False
+
+
 def apply_costs(s: dict, row: dict, key: str | None) -> None:
     """Enrollment and federal tuition from College Scorecard (only when run with --with-costs)."""
     if not key:
@@ -434,6 +447,17 @@ def scrape_school(row: dict, prev: dict | None, key: str | None) -> dict:
         coach_url = base + row["coaches_path"] if row.get("coaches_path") else ""
         rss_url = ""
         parse_roster = parse_sidearm_roster
+    elif row["platform"] == "listing" and fresh_home(row["id"]):  # read last night by the home computer
+        h = dict(HOME[row["id"]])
+        h.update({k: row[k] for k in ("id", "name", "short", "city", "div", "conf")})
+        h["lat"], h["lon"] = float(row["lat"]), float(row["lon"])
+        for k in ("enroll", "enrollNote", "tuition"):
+            if k in s and k not in h:
+                h[k] = s[k]
+        h.pop("listing", None)
+        REPORT.setdefault(row["id"], {})["roster"] = f"from home computer ({h.get('checked')})"
+        apply_costs(h, row, key)
+        return h
     elif row["platform"] == "listing":  # confirmed program whose roster we can't read: directory entry only
         s.update({"roster": "", "coaches": [], "camps": [], "rosterUrl": base, "coachUrl": base, "listing": row.get("note") or "Roster not available here."})
         s["flags"] = [s["listing"] + " Use the link to see them on the school's own site."]
