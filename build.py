@@ -4,6 +4,8 @@
   site/index.html          the page (template.html)
   site/data/index.json     one small record per school: what search, matching and My List need
   site/data/s/<id>.json    the full profile (roster, coaches, camps), loaded when a school is opened
+  site/data/coachdir.json  tiny school list for "Email a coach" on the player recruiting page:
+                           [id, name, city, division, conference] for every program with a published coach email
 """
 import datetime as dt
 import json
@@ -73,13 +75,16 @@ def main() -> None:
     (site / "data" / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")))
     for s in data:
         (site / "data" / "s" / f"{s['id']}.json").write_text(json.dumps(s, ensure_ascii=False, separators=(",", ":")))
+    coachdir = sorted(([s["id"], s["name"], s.get("city", ""), s.get("div", ""), s.get("conf", "")]
+                       for s in data if any(len(c) > 2 and c[2] for c in s.get("coaches") or [])), key=lambda x: x[1])
+    (site / "data" / "coachdir.json").write_text(json.dumps(coachdir, ensure_ascii=False, separators=(",", ":")))
     (site / "index.html").write_text((root / "template.html").read_text())
     # Defensive Playbook: published as-is at /playbook/
     if (site / "playbook").exists():
         shutil.rmtree(site / "playbook")
     shutil.copytree(root / "playbook", site / "playbook")
     kb = (site / "data" / "index.json").stat().st_size // 1024
-    print(f"built site: {len(index)} schools, index {kb} KB")
+    print(f"built site: {len(index)} schools, index {kb} KB, coach directory {len(coachdir)} schools")
 
 
 if __name__ == "__main__":
