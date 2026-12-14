@@ -120,6 +120,15 @@ def test_staff_on_roster_page():
     assert parse_roster_staff(ROSTER_TABLE) == []
 
 
+
+def test_school_ids_unique():
+    """Two schools sharing an id overwrite each other on the site (ids are cut to 28 letters)."""
+    import csv, collections, pathlib
+    rows = list(csv.DictReader((pathlib.Path(__file__).parent / "schools.csv").open()))
+    dup = [i for i, n in collections.Counter(r["id"] for r in rows).items() if n > 1]
+    assert not dup, dup
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

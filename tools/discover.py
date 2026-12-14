@@ -552,6 +552,25 @@ def main():
 HAND_ENTERED = {"rutgers", "setonhall", "kean", "montclair", "ramapo", "rowan", "rutgerscamden", "rutgersnewark", "stockton", "tcnj", "wpu"}
 
 
+def unique_ids(rows: list[dict], previous: list[dict]) -> list[dict]:
+    """Ids are cut to 28 letters, so two campuses ("Penn State Altoona" / "Penn State Abington") can collide.
+    Readable schools claim their id first; a colliding row reuses the id it had last time, else gets one ending in its federal id."""
+    before = {str(r.get("unitid") or ""): r["id"] for r in previous if r.get("unitid")}
+    taken = {r["id"] for r in rows}
+    seen = set()
+    for r in sorted(rows, key=lambda r: r.get("platform") == "listing"):  # stable sort: readable schools first
+        if r["id"] in seen:
+            old = before.get(str(r.get("unitid") or ""))
+            options = [old, slug(r["short"] + r["city"]), slug(r["name"])[:20] + str(r.get("unitid") or "")]
+            i = next((o for o in options if o and o not in taken), None)
+            n = 2
+            while not i or i in taken:
+                i = f"{slug(r['name'])[:25]}{n}"; n += 1
+            r["id"] = i; taken.add(i)
+        seen.add(r["id"])
+    return rows
+
+
 def merge():
     """Combines data/discovered/*.csv into data/discovered.csv and adds ready programs to schools.csv."""
     from collections import Counter
@@ -592,7 +611,10 @@ def merge():
             note = ""
         elif p.get("baseball") and p.get("unitid") and str(p["unitid"]) not in have_unit:
             # confirmed baseball program we can't read: a directory entry with a link to the school's own site
-            site = p["athletics_base"] if p["platform"] == "blocked" else (p.get("home_link") or p.get("school_url") or p.get("athletics_base") or "")
+            link = p.get("home_link") or ""
+            if re.search(r"\.(css|js|png|jpe?g|svg|gif|woff2?|ico)(\?|$)|//fonts\.|//cdn", link, re.I):  # an asset, not a site
+                link = ""
+            site = p["athletics_base"] if p["platform"] == "blocked" else (link or p.get("school_url") or p.get("athletics_base") or "")
             site = site if not site or "//" in site else "https://" + site
             note = ("This program's athletics website blocks automated visitors, so its roster, coaches and camps can't be shown here."
                     if p["platform"] == "blocked" else "We couldn't find this program's roster online in a format we can read.")
@@ -622,6 +644,7 @@ def merge():
                 continue
             existing.append(r); now_ready.add(key); kept += 1
     log(f"kept {kept} previously readable schools this run couldn't confirm")
+    existing = unique_ids(existing, previous)
     with SCHOOLS.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore", lineterminator="\n"); w.writeheader(); w.writerows(existing)
     summary = {

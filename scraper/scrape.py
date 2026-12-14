@@ -440,7 +440,11 @@ def apply_costs(s: dict, row: dict, key: str | None) -> None:
 
 def scrape_school(row: dict, prev: dict | None, key: str | None) -> dict:
     base = row["athletics_base"].rstrip("/")
+    if prev and prev.get("name") != row["name"]:  # last copy belongs to a different school that shared this id
+        prev = None
     s = dict(prev or {})
+    if row["platform"] != "listing":
+        s.pop("listing", None)
     s.update({k: row[k] for k in ("id", "name", "short", "city", "div", "conf")})
     s["lat"], s["lon"] = float(row["lat"]), float(row["lon"])
     s["checked"] = TODAY.isoformat()
