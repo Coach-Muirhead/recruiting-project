@@ -271,7 +271,7 @@ def parse_wmt_roster(html: str) -> tuple[str | None, list[str]]:
     return (sm.group(1) if sm else None), rows
 
 
-SUPPORT = re.compile(r"trainer|communications|manager|nutrition|psycholog|strength|academic|equipment|video|intern|sport administrator|student-athlete development", re.I)
+SUPPORT = re.compile(r"trainer|communications|manager|nutrition|psycholog|strength|academic|equipment|video|intern|sport administrator|student-athlete development|creative|photograph|graphic|design|content|medicine|performance|therap", re.I)
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
 
@@ -314,6 +314,22 @@ def parse_sidearm_coaches(html: str) -> list[list[str]]:
             out.append([name, title, email])
         if out:
             break
+    return out
+
+
+def parse_roster_staff(html: str) -> list[list[str]]:
+    """Coaching staff listed on the roster page itself (newer Sidearm/WMT sites have no separate coaches page)."""
+    soup = BeautifulSoup(html, "html.parser")
+    out = []
+    for block in soup.select(".roster-staff-members"):
+        for item in block.select(".roster-list-item, .roster-card-item, .roster-card"):
+            name = item.select_one(".roster-list-item__title, .roster-card-item__title-link, .roster-card__title-link, .roster-card-item__title")
+            title = item.select_one(".roster-list-item__profile-field--position, .roster-card-item__position, .roster-card__position")
+            name, title = clean(name.get_text(" ")) if name else "", clean(title.get_text(" ")) if title else ""
+            if not name or not title or SUPPORT.search(title) or any(n == name for n, _, _ in out):
+                continue
+            mail = item.select_one('a[href^="mailto:"]')
+            out.append([name, title, mail["href"][7:].split("?")[0] if mail else ""])
     return out
 
 
@@ -471,7 +487,7 @@ def scrape_school(row: dict, prev: dict | None, key: str | None) -> dict:
 
     s["rosterUrl"], s["coachUrl"] = roster_url, coach_url
 
-    html = get(roster_url)
+    html = roster_html = get(roster_url)
     if html:
         season, players = parse_roster(html)
         REPORT[row["id"]] = {"roster": len(players), "season": season}
@@ -485,11 +501,15 @@ def scrape_school(row: dict, prev: dict | None, key: str | None) -> dict:
         REPORT[row["id"]] = {"roster": "unreachable"}
 
     html = get(coach_url) if coach_url else None
-    if html:
-        coaches = parse_sidearm_coaches(html)
-        REPORT.setdefault(row["id"], {})["coaches"] = len(coaches) or "none parsed, kept last copy"
+    coaches = parse_sidearm_coaches(html) if html else []
+    if not coaches and roster_html:  # newer sites list the staff on the roster page and have no coaches page
+        coaches = parse_roster_staff(roster_html)
         if coaches:
-            s["coaches"] = coaches
+            coach_url = roster_url
+    if html or coaches:
+        REPORT.setdefault(row["id"], {})["coaches"] = len(coaches) or "none parsed, kept last copy"
+    if coaches:
+        s["coaches"], s["coachUrl"] = coaches, coach_url
 
     xml = get(rss_url) if rss_url else None
     if xml:

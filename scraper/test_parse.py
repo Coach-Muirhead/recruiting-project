@@ -1,6 +1,6 @@
 """Parser checks against small pages shaped like real Sidearm roster/coaches/RSS markup.
 Run: python -m pytest -q   (or python test_parse.py)"""
-from scrape import clean_roster, camp_date, parse_sidearm_roster, parse_sidearm_coaches, parse_rss_camps, norm_year, split_hometown
+from scrape import clean_roster, camp_date, parse_sidearm_roster, parse_sidearm_coaches, parse_roster_staff, parse_rss_camps, norm_year, split_hometown
 
 ROSTER_TABLE = """
 <h2>2026 Baseball Roster</h2>
@@ -98,6 +98,26 @@ def test_wmt_nuxt_roster():
     season, rows = parse_sidearm_roster(html)
     assert season == "2026", season
     assert rows == ["Roch Cholowsky|INF|Jr|Chandler, AZ", "Cal Randall|RHP|So|Discovery Bay, CA"], rows
+
+
+def test_staff_on_roster_page():
+    """Newer Sidearm/WMT sites have no /coaches page (404); the staff is on the roster page in list or card form."""
+    html = """
+<div class="roster-staff-members"><div class="roster-staff-members__block"><h2>Baseball Coaching Staff</h2>
+<ul><li class="roster-list-item"><h3><a href="/staff/a" class="roster-list-item__title">John Savage</a></h3>
+<strong class="roster-list-item__profile-field roster-list-item__profile-field--position">Head Coach</strong></li></ul>
+<div class="roster-card-item"><h3 class="roster-card-item__title"><a class="roster-card-item__title-link">Nate Yeskie</a></h3>
+<div class="roster-card-item__position">Pitching Coach</div><a href="mailto:ny@x.edu">email</a></div>
+<div class="roster-card"><h3 class="roster-card__title"><a class="roster-card__title-link">Erik Bakich</a></h3>
+<span class="roster-card__position">Head Coach, Hitting Coach</span></div>
+<div class="roster-card"><h3 class="roster-card__title"><a class="roster-card__title-link">Pat Lens</a></h3>
+<span class="roster-card__position">Team Photographer</span></div>
+<div class="roster-card"><h3 class="roster-card__title"><a class="roster-card__title-link">Sam Ice</a></h3>
+<span class="roster-card__position">Sports Medicine</span></div>
+</div></div>"""
+    assert parse_roster_staff(html) == [["John Savage", "Head Coach", ""], ["Nate Yeskie", "Pitching Coach", "ny@x.edu"],
+                                        ["Erik Bakich", "Head Coach, Hitting Coach", ""]], parse_roster_staff(html)
+    assert parse_roster_staff(ROSTER_TABLE) == []
 
 
 if __name__ == "__main__":
