@@ -1,11 +1,6 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "schools": {
-  "ramapo": {
-   "roster": 33,
-   "season": "2026",
-   "coaches": 6
-  },
   "montclair": {
    "roster": 0,
    "season": "2027",
@@ -16,14 +11,19 @@
    "season": "2026",
    "coaches": 6
   },
-  "rowan": {
-   "roster": 37,
+  "ramapo": {
+   "roster": 33,
    "season": "2026",
-   "coaches": 5
+   "coaches": 6
   },
   "setonhall": {
    "roster": 40,
    "season": "2027",
+   "coaches": 5
+  },
+  "rowan": {
+   "roster": 37,
+   "season": "2026",
    "coaches": 5
   },
   "rutgers": {
@@ -51,15 +51,15 @@
    "season": "2026",
    "coaches": 6
   },
-  "montereypeninsulacollege": {
-   "roster": 37,
-   "season": null,
-   "coaches": "none parsed, kept last copy"
-  },
   "wpu": {
    "roster": 35,
    "season": "2026",
    "coaches": 4
+  },
+  "montereypeninsulacollege": {
+   "roster": 37,
+   "season": null,
+   "coaches": "none parsed, kept last copy"
   },
   "chabotcollege": {
    "roster": "directory entry (not scraped)"
@@ -79,15 +79,15 @@
    "season": "2027",
    "coaches": 5
   },
-  "njit": {
-   "roster": 34,
-   "season": "2027",
-   "coaches": 4
-  },
   "universityofmaine": {
    "roster": 36,
    "season": "2027",
    "coaches": 5
+  },
+  "njit": {
+   "roster": 34,
+   "season": "2027",
+   "coaches": 4
   },
   "umasslowell": {
    "roster": 38,
@@ -99,15 +99,15 @@
    "season": "2027",
    "coaches": 5
   },
-  "charlotte": {
-   "roster": 38,
-   "season": "2027",
-   "coaches": 4
-  },
   "eastcarolinauniversity": {
    "roster": 45,
    "season": "2027",
    "coaches": 6
+  },
+  "charlotte": {
+   "roster": 38,
+   "season": "2027",
+   "coaches": 4
   },
   "fau": {
    "roster": 35,
@@ -134,11 +134,6 @@
    "season": "2027",
    "coaches": 4
   },
-  "uab": {
-   "roster": 40,
-   "season": "2027",
-   "coaches": 6
-  },
   "utsa": {
    "roster": 39,
    "season": "2027"
@@ -147,6 +142,11 @@
    "roster": 37,
    "season": "2027",
    "coaches": 9
+  },
+  "uab": {
+   "roster": 40,
+   "season": "2027",
+   "coaches": 6
   },
   "bostoncollege": {
    "roster": 42,
@@ -202,30 +202,30 @@
    "roster": 36,
    "season": null
   },
-  "pitt": {
-   "roster": 37,
-   "season": "2027",
-   "coaches": "none parsed, kept last copy"
-  },
   "stanforduniversity": {
    "roster": 36,
    "season": "2027",
    "coaches": 6
+  },
+  "pitt": {
+   "roster": 37,
+   "season": "2027",
+   "coaches": "none parsed, kept last copy"
   },
   "universityofvirginia": {
    "roster": 44,
    "season": "2026",
    "coaches": 9
   },
-  "bellarmineuniversity": {
-   "roster": 51,
-   "season": "2027",
-   "coaches": 8
-  },
   "virginiatech": {
    "roster": 39,
    "season": "2026",
    "coaches": 7
+  },
+  "bellarmineuniversity": {
+   "roster": 51,
+   "season": "2027",
+   "coaches": 8
   },
   "wakeforestuniversity": {
    "roster": 35,
@@ -272,15 +272,15 @@
    "season": "2027",
    "coaches": 5
   },
-  "fordhamuniversity": {
-   "roster": 39,
-   "season": "2027",
-   "coaches": 3
-  },
   "georgemasonuniversity": {
    "roster": 0,
    "season": "2027",
    "coaches": 6
+  },
+  "fordhamuniversity": {
+   "roster": 39,
+   "season": "2027",
+   "coaches": 3
   },
   "lasalleuniversity": {
    "roster": 54,
@@ -338,8 +338,7 @@
   },
   "stjohnsuniversity": {
    "roster": 38,
-   "season": "2027",
-   "coaches": 3
+   "season": "2027"
   },
   "uconn": {
    "roster": 39,
@@ -391,13 +390,13 @@
    "season": "2027",
    "coaches": 4
   },
-  "winthropuniversity": {
-   "roster": 38,
+  "uscupstate": {
+   "roster": 37,
    "season": "2027",
    "coaches": 6
   },
-  "uscupstate": {
-   "roster": 37,
+  "winthropuniversity": {
+   "roster": 38,
    "season": "2027",
    "coaches": 6
   },
@@ -420,6 +419,11 @@
    "season": "2027",
    "coaches": 5
   },
+  "michiganstateuniversity": {
+   "roster": 30,
+   "season": "2027",
+   "coaches": 5
+  },
   "universityofmichigan": {
    "roster": 44,
    "season": "2027",
@@ -429,24 +433,10 @@
    "roster": 41,
    "season": null
   },
-  "michiganstateuniversity": {
-   "roster": 30,
-   "season": "2027",
-   "coaches": 5
-  },
   "universityofminnesota": {
    "roster": 39,
    "season": "2027",
    "coaches": 6
-  },
-  "northwesternuniversity": {
-   "roster": 36,
-   "season": null
-  },
-  "ohiostateuniversity": {
-   "roster": 36,
-   "season": "2026",
-   "coaches": 7
   },
   "universityoforegon": {
    "roster": 0,
@@ -457,18 +447,32 @@
    "roster": 38,
    "season": null
   },
-  "ucla": {
-   "roster": 37,
-   "season": "2027"
+  "northwesternuniversity": {
+   "roster": 36,
+   "season": null
+  },
+  "ohiostateuniversity": {
+   "roster": 36,
+   "season": "2026",
+   "coaches": 7
   },
   "purdueuniversity": {
    "roster": 40,
    "season": null
   },
+  "ucla": {
+   "roster": 37,
+   "season": "2027"
+  },
   "uscsoutherncal": {
    "roster": 40,
    "season": "2027",
    "coaches": 6
+  },
+  "universityofarizona": {
+   "roster": 38,
+   "season": "2027",
+   "coaches": 4
   },
   "universityofwashington": {
    "roster": 34,
@@ -480,16 +484,6 @@
    "season": "2027",
    "coaches": 12
   },
-  "universityofarizona": {
-   "roster": 38,
-   "season": "2027",
-   "coaches": 4
-  },
-  "universityofcincinnati": {
-   "roster": 42,
-   "season": "2027",
-   "coaches": 9
-  },
   "bayloruniversity": {
    "roster": 37,
    "season": "2026",
@@ -498,6 +492,11 @@
   "byu": {
    "roster": 36,
    "season": null
+  },
+  "universityofcincinnati": {
+   "roster": 42,
+   "season": "2027",
+   "coaches": 9
   },
   "universityofhouston": {
    "roster": 43,
@@ -514,24 +513,24 @@
    "season": "2027",
    "coaches": 7
   },
-  "tcu": {
-   "roster": 40,
-   "season": "2027",
-   "coaches": 8
-  },
   "oklahomastateuniversity": {
    "roster": 42,
    "season": null,
    "coaches": 4
   },
-  "texastechuniversity": {
+  "tcu": {
    "roster": 40,
    "season": "2027",
-   "coaches": 5
+   "coaches": 8
   },
   "ucf": {
    "roster": 45,
    "season": null
+  },
+  "texastechuniversity": {
+   "roster": 40,
+   "season": "2027",
+   "coaches": 5
   },
   "universityofutah": {
    "roster": 35,
@@ -543,20 +542,20 @@
    "season": "2027",
    "coaches": 6
   },
-  "calstatefullerton": {
-   "roster": 39,
-   "season": "2027",
-   "coaches": 8
+  "calpoly": {
+   "roster": 37,
+   "season": null,
+   "coaches": 5
   },
   "californiabaptistuniversity": {
    "roster": 37,
    "season": "2027",
    "coaches": 5
   },
-  "calpoly": {
-   "roster": 37,
+  "calstatefullerton": {
+   "roster": 39,
    "season": "2027",
-   "coaches": 5
+   "coaches": 8
   },
   "csuncalstatenorthridge": {
    "roster": 37,
@@ -568,14 +567,14 @@
    "season": "2027",
    "coaches": 7
   },
-  "sacramentostate": {
-   "roster": 35,
-   "season": "2027",
-   "coaches": 4
-  },
   "longbeachstate": {
    "roster": 41,
    "season": "2026",
+   "coaches": 4
+  },
+  "sacramentostate": {
+   "roster": 35,
+   "season": "2027",
    "coaches": 4
   },
   "ucirvine": {
@@ -643,13 +642,13 @@
    "season": "2027",
    "coaches": 5
   },
-  "stonybrookuniversity": {
-   "roster": 30,
+  "uncwilmingtonuncw": {
+   "roster": 36,
    "season": "2027",
    "coaches": 5
   },
-  "uncwilmingtonuncw": {
-   "roster": 36,
+  "stonybrookuniversity": {
+   "roster": 30,
    "season": "2027",
    "coaches": 5
   },
@@ -698,25 +697,25 @@
    "season": "2027",
    "coaches": "none parsed, kept last copy"
   },
-  "milwaukee": {
-   "roster": 34,
-   "season": "2027",
-   "coaches": 6
-  },
   "wku": {
    "roster": 37,
    "season": "2027",
    "coaches": "none parsed, kept last copy"
   },
-  "northernkentuckyuniversity": {
-   "roster": 36,
+  "milwaukee": {
+   "roster": 34,
    "season": "2027",
-   "coaches": 5
+   "coaches": 6
   },
   "niu": {
    "roster": 33,
    "season": "2027",
    "coaches": 4
+  },
+  "northernkentuckyuniversity": {
+   "roster": 36,
+   "season": "2027",
+   "coaches": 5
   },
   "oaklanduniversity": {
    "roster": 36,
@@ -730,13 +729,8 @@
   },
   "youngstownstateuniversity": {
    "roster": 39,
-   "season": null,
-   "coaches": 7
-  },
-  "cornelluniversity": {
-   "roster": 40,
    "season": "2026",
-   "coaches": 3
+   "coaches": 7
   },
   "brownuniversity": {
    "roster": 37,
@@ -746,6 +740,11 @@
   "columbiauniversity": {
    "roster": 42,
    "season": "2027",
+   "coaches": 3
+  },
+  "cornelluniversity": {
+   "roster": 40,
+   "season": "2026",
    "coaches": 3
   },
   "dartmouthcollege": {
@@ -768,11 +767,6 @@
    "season": "2027",
    "coaches": 4
   },
-  "fairfielduniversity": {
-   "roster": 35,
-   "season": "2027",
-   "coaches": 4
-  },
   "canisiusuniversity": {
    "roster": 31,
    "season": "2027",
@@ -780,8 +774,13 @@
   },
   "princetonuniversity": {
    "roster": 28,
-   "season": "2027",
+   "season": "2026",
    "coaches": 3
+  },
+  "fairfielduniversity": {
+   "roster": 35,
+   "season": "2027",
+   "coaches": 4
   },
   "ionauniversity": {
    "roster": 41,
@@ -792,6 +791,11 @@
    "roster": 43,
    "season": "2027",
    "coaches": 5
+  },
+  "maristuniversity": {
+   "roster": 38,
+   "season": "2027",
+   "coaches": 4
   },
   "merrimackcollege": {
    "roster": 39,
@@ -807,11 +811,6 @@
    "roster": 33,
    "season": "2027",
    "coaches": 3
-  },
-  "maristuniversity": {
-   "roster": 38,
-   "season": "2027",
-   "coaches": 4
   },
   "quinnipiacuniversity": {
    "roster": 35,
@@ -913,11 +912,6 @@
    "season": "2027",
    "coaches": 4
   },
-  "valparaisouniversity": {
-   "roster": 33,
-   "season": "2027",
-   "coaches": 6
-  },
   "murraystateuniversity": {
    "roster": 37,
    "season": "2027",
@@ -932,6 +926,11 @@
    "roster": 36,
    "season": "2027",
    "coaches": 4
+  },
+  "valparaisouniversity": {
+   "roster": 33,
+   "season": "2027",
+   "coaches": 6
   },
   "airforce": {
    "roster": 41,
@@ -978,15 +977,15 @@
    "season": "2027",
    "coaches": 5
   },
-  "delawarestateuniversity": {
-   "roster": 34,
-   "season": "2027",
-   "coaches": 4
-  },
   "coppinstateuniversity": {
    "roster": 30,
    "season": "2026",
    "coaches": 5
+  },
+  "delawarestateuniversity": {
+   "roster": 34,
+   "season": "2027",
+   "coaches": 4
   },
   "fairleighdickinsonuniversity": {
    "roster": 37,
@@ -1037,15 +1036,15 @@
    "season": "2027",
    "coaches": 5
   },
-  "southeastmissourisemo": {
-   "roster": 38,
-   "season": "2027",
-   "coaches": 4
-  },
   "siuedwardsvillesiue": {
    "roster": 33,
    "season": "2027",
    "coaches": 5
+  },
+  "southeastmissourisemo": {
+   "roster": 38,
+   "season": "2027",
+   "coaches": 4
   },
   "universityofsouthernindiana": {
    "roster": 41,
@@ -1079,7 +1078,7 @@
   },
   "oregonstateuniversity": {
    "roster": 40,
-   "season": "2027",
+   "season": null,
    "coaches": 5
   },
   "sandiegostateuniversity": {
@@ -1096,9 +1095,9 @@
    "roster": 38,
    "season": "2026"
   },
-  "collegeoftheholycross": {
-   "roster": 40,
-   "season": "2026",
+  "army": {
+   "roster": 38,
+   "season": "2027",
    "coaches": 4
   },
   "bucknelluniversity": {
@@ -1106,13 +1105,18 @@
    "season": "2027",
    "coaches": 5
   },
-  "army": {
-   "roster": 38,
+  "lafayettecollege": {
+   "roster": 41,
    "season": "2027",
    "coaches": 4
   },
-  "lafayettecollege": {
-   "roster": 41,
+  "collegeoftheholycross": {
+   "roster": 40,
+   "season": "2026",
+   "coaches": 4
+  },
+  "lehighuniversity": {
+   "roster": 39,
    "season": "2027",
    "coaches": 4
   },
@@ -1120,11 +1124,6 @@
    "roster": 41,
    "season": "2027",
    "coaches": 5
-  },
-  "lehighuniversity": {
-   "roster": 39,
-   "season": "2027",
-   "coaches": 4
   },
   "universityofalabama": {
    "roster": 0,
@@ -1150,15 +1149,15 @@
    "season": null,
    "coaches": "none parsed, kept last copy"
   },
-  "lsu": {
-   "roster": 39,
-   "season": "2027",
-   "coaches": 9
-  },
   "universityofgeorgia": {
    "roster": 39,
    "season": "2027",
    "coaches": 5
+  },
+  "lsu": {
+   "roster": 39,
+   "season": "2027",
+   "coaches": 9
   },
   "olemiss": {
    "roster": 41,
@@ -1174,30 +1173,30 @@
    "roster": 41,
    "season": "2027"
   },
-  "universityofoklahoma": {
-   "roster": 40,
-   "season": "2027",
-   "coaches": 6
-  },
   "universityofsouthcarolina": {
    "roster": 34,
    "season": null,
    "coaches": "none parsed, kept last copy"
+  },
+  "universityofoklahoma": {
+   "roster": 40,
+   "season": "2027",
+   "coaches": 6
   },
   "universityoftennessee": {
    "roster": 37,
    "season": "2027",
    "coaches": 6
   },
-  "universityoftexasataustintex": {
-   "roster": 39,
-   "season": "2027",
-   "coaches": 5
-  },
   "tamu": {
    "roster": 0,
    "season": "2027",
    "coaches": 8
+  },
+  "universityoftexasataustintex": {
+   "roster": 39,
+   "season": "2027",
+   "coaches": 5
   },
   "vanderbiltuniversity": {
    "roster": 39,
@@ -1210,7 +1209,7 @@
   },
   "thecitadel": {
    "roster": 40,
-   "season": null,
+   "season": "2027",
    "coaches": 5
   },
   "merceruniversity": {
@@ -1225,7 +1224,7 @@
   },
   "samforduniversity": {
    "roster": 38,
-   "season": null,
+   "season": "2027",
    "coaches": 6
   },
   "vmi": {
@@ -1253,15 +1252,15 @@
    "season": "2027",
    "coaches": 6
   },
-  "westerncarolinauniversity": {
-   "roster": 41,
-   "season": "2027",
-   "coaches": 6
-  },
   "lsuneworleans": {
    "roster": 45,
    "season": "2027",
    "coaches": 5
+  },
+  "westerncarolinauniversity": {
+   "roster": 41,
+   "season": "2027",
+   "coaches": 6
   },
   "mcneese": {
    "roster": 39,
@@ -1350,7 +1349,7 @@
   },
   "universityofnortherncolorado": {
    "roster": 34,
-   "season": "2026",
+   "season": "2027",
    "coaches": 5
   },
   "omaha": {
@@ -1368,15 +1367,15 @@
    "season": "2027",
    "coaches": 7
   },
-  "appalachianstateuniversity": {
-   "roster": 36,
-   "season": "2027",
-   "coaches": 5
-  },
   "southdakotastateuniversity": {
    "roster": 35,
    "season": "2027",
    "coaches": 4
+  },
+  "appalachianstateuniversity": {
+   "roster": 36,
+   "season": "2027",
+   "coaches": 5
   },
   "arkansasstateuniversity": {
    "roster": 38,
@@ -1398,11 +1397,6 @@
    "season": "2027",
    "coaches": 4
   },
-  "louisianamonroeulm": {
-   "roster": 42,
-   "season": "2027",
-   "coaches": 5
-  },
   "jamesmadisonuniversity": {
    "roster": 38,
    "season": "2027",
@@ -1412,6 +1406,11 @@
    "roster": 36,
    "season": "2027",
    "coaches": 7
+  },
+  "louisianamonroeulm": {
+   "roster": 42,
+   "season": "2027",
+   "coaches": 5
   },
   "louisianatechuniversity": {
    "roster": 40,
@@ -1442,18 +1441,8 @@
    "season": "2027",
    "coaches": 8
   },
-  "abilenechristianuniversity": {
-   "roster": 36,
-   "season": "2027",
-   "coaches": 5
-  },
   "austinpeay": {
    "roster": 39,
-   "season": "2027",
-   "coaches": 4
-  },
-  "eku": {
-   "roster": 37,
    "season": "2027",
    "coaches": 4
   },
@@ -1462,8 +1451,18 @@
    "season": "2027",
    "coaches": 6
   },
+  "abilenechristianuniversity": {
+   "roster": 36,
+   "season": "2027",
+   "coaches": 5
+  },
   "littlerock": {
    "roster": "directory entry (not scraped)"
+  },
+  "eku": {
+   "roster": 37,
+   "season": "2027",
+   "coaches": 4
   },
   "universityofnorthalabama": {
    "roster": 39,
@@ -1498,11 +1497,6 @@
   "universityofportland": {
    "roster": 41,
    "season": "2026",
-   "coaches": 7
-  },
-  "saintmaryssmc": {
-   "roster": 43,
-   "season": "2027",
    "coaches": 7
   },
   "universityofsandiego": {
@@ -1565,23 +1559,23 @@
    "season": "2027",
    "coaches": 4
   },
-  "theuniversityoftexasriogrand": {
-   "roster": 37,
-   "season": "2027",
-   "coaches": 5
-  },
   "purdueuniversityfortwayne": {
    "roster": 0,
    "season": null,
    "coaches": 4
   },
-  "stephenfaustinstateuniversit": {
-   "roster": 38,
+  "theuniversityoftexasriogrand": {
+   "roster": 37,
    "season": "2027",
-   "coaches": 4
+   "coaches": 5
   },
   "adamsstate": {
    "roster": 41,
+   "season": "2027",
+   "coaches": 4
+  },
+  "stephenfaustinstateuniversit": {
+   "roster": 38,
    "season": "2027",
    "coaches": 4
   },
@@ -1594,6 +1588,10 @@
    "roster": 38,
    "season": "2027",
    "coaches": 3
+  },
+  "saintmaryssmc": {
+   "roster": "unreachable",
+   "coaches": 7
   },
   "albanystate": {
    "roster": 31,
@@ -1620,29 +1618,29 @@
    "season": "2027",
    "coaches": 5
   },
-  "arkansasmonticello": {
-   "roster": 56,
-   "season": "2027",
-   "coaches": "none parsed, kept last copy"
-  },
   "arkansasfortsmith": {
    "roster": 33,
    "season": "2027",
    "coaches": 3
   },
+  "arkansasmonticello": {
+   "roster": 56,
+   "season": "2027",
+   "coaches": "none parsed, kept last copy"
+  },
   "ashland": {
    "roster": 44,
    "season": "2026"
-  },
-  "assumption": {
-   "roster": 54,
-   "season": "2026",
-   "coaches": 4
   },
   "auburnmontgomery": {
    "roster": 40,
    "season": "2027",
    "coaches": 3
+  },
+  "assumption": {
+   "roster": 54,
+   "season": "2026",
+   "coaches": 4
   },
   "augusta": {
    "roster": 42,
@@ -1669,15 +1667,15 @@
    "season": "2027",
    "coaches": 4
   },
-  "bemidjistate": {
-   "roster": 57,
-   "season": "2026",
-   "coaches": 3
-  },
   "benedict": {
    "roster": 26,
    "season": "2026",
    "coaches": 1
+  },
+  "bemidjistate": {
+   "roster": 57,
+   "season": "2026",
+   "coaches": 3
   },
   "bentley": {
    "roster": 43,
@@ -1729,25 +1727,25 @@
    "season": "2026",
    "coaches": 7
   },
-  "calstatesanmarcos": {
-   "roster": 37,
-   "season": "2026",
-   "coaches": 6
-  },
   "calstatestanislaus": {
    "roster": 0,
    "season": "2027",
    "coaches": 4
   },
-  "californiapa": {
-   "roster": 45,
+  "calstatesanmarcos": {
+   "roster": 37,
    "season": "2026",
-   "coaches": 4
+   "coaches": 6
   },
   "cameron": {
    "roster": 52,
    "season": "2027",
    "coaches": 3
+  },
+  "californiapa": {
+   "roster": 45,
+   "season": "2026",
+   "coaches": 4
   },
   "catawba": {
    "roster": 34,
@@ -1759,15 +1757,15 @@
    "season": "2027",
    "coaches": 4
   },
-  "centralmissouri": {
-   "roster": 51,
-   "season": "2027",
-   "coaches": 7
-  },
   "centraloklahoma": {
    "roster": 50,
    "season": "2027",
    "coaches": 5
+  },
+  "centralmissouri": {
+   "roster": 51,
+   "season": "2027",
+   "coaches": 7
   },
   "centralwashington": {
    "roster": 38,
@@ -1819,25 +1817,25 @@
    "season": "2027",
    "coaches": 3
   },
-  "coloradochristian": {
-   "roster": 40,
-   "season": "2027",
-   "coaches": 2
-  },
   "coloradomesa": {
    "roster": 30,
    "season": "2027",
    "coaches": 10
   },
-  "coloradomines": {
+  "coloradochristian": {
    "roster": 40,
    "season": "2027",
-   "coaches": 3
+   "coaches": 2
   },
   "columbusstate": {
    "roster": 45,
    "season": "2027",
    "coaches": 5
+  },
+  "coloradomines": {
+   "roster": 40,
+   "season": "2027",
+   "coaches": 3
   },
   "concord": {
    "roster": 55,
@@ -1859,20 +1857,24 @@
    "season": "2027",
    "coaches": 3
   },
-  "davenport": {
-   "roster": 52,
-   "season": "2027",
-   "coaches": 8
-  },
   "daviselkins": {
    "roster": 36,
    "season": "2027",
    "coaches": 2
   },
+  "davenport": {
+   "roster": 52,
+   "season": "2027",
+   "coaches": 8
+  },
   "deltastate": {
    "roster": 45,
    "season": "2026",
    "coaches": 6
+  },
+  "eastcentral": {
+   "roster": 89,
+   "season": "2027"
   },
   "drury": {
    "roster": 53,
@@ -1883,10 +1885,6 @@
    "roster": 35,
    "season": "2026",
    "coaches": 5
-  },
-  "eastcentral": {
-   "roster": 89,
-   "season": "2027"
   },
   "eaststroudsburg": {
    "roster": 44,
@@ -1918,15 +1916,15 @@
    "season": "2027",
    "coaches": 5
   },
-  "erskine": {
-   "roster": 61,
-   "season": "2027",
-   "coaches": 6
-  },
   "fairmontstate": {
    "roster": 31,
    "season": "2026",
    "coaches": 4
+  },
+  "erskine": {
+   "roster": 61,
+   "season": "2027",
+   "coaches": 6
   },
   "felician": {
    "roster": 60,
@@ -1958,30 +1956,30 @@
    "season": "2027",
    "coaches": 4
   },
-  "francismarion": {
-   "roster": 42,
-   "season": "2026",
-   "coaches": 5
-  },
   "forthaysstate": {
    "roster": 37,
    "season": "2027",
    "coaches": 3
+  },
+  "francismarion": {
+   "roster": 42,
+   "season": "2026",
+   "coaches": 5
   },
   "franklinpierce": {
    "roster": 36,
    "season": "2027",
    "coaches": 3
   },
-  "fresnopacific": {
-   "roster": 47,
-   "season": "2027",
-   "coaches": 6
-  },
   "frostburgstate": {
    "roster": 42,
    "season": "2026",
    "coaches": 4
+  },
+  "fresnopacific": {
+   "roster": 47,
+   "season": "2027",
+   "coaches": 6
   },
   "gannon": {
    "roster": 44,
@@ -2008,25 +2006,25 @@
    "season": "2026",
    "coaches": 7
   },
-  "harding": {
-   "roster": 42,
-   "season": "2026",
-   "coaches": 7
-  },
   "grandvalleystate": {
    "roster": 42,
    "season": "2026",
    "coaches": 4
   },
+  "harding": {
+   "roster": 42,
+   "season": "2026",
+   "coaches": 7
+  },
+  "hawaiihilo": {
+   "roster": 21,
+   "season": "2027",
+   "coaches": 7
+  },
   "hawaiipacific": {
    "roster": 46,
    "season": "2027",
    "coaches": 5
-  },
-  "hawaiihilo": {
-   "roster": 0,
-   "season": "2027",
-   "coaches": 7
   },
   "hillsdale": {
    "roster": "directory entry (not scraped)"
@@ -2034,6 +2032,11 @@
   "hendersonstate": {
    "roster": 59,
    "season": "2027"
+  },
+  "holyfamily": {
+   "roster": 47,
+   "season": "2026",
+   "coaches": 5
   },
   "indianapolis": {
    "roster": 41,
@@ -2045,20 +2048,15 @@
    "season": "2026",
    "coaches": 6
   },
-  "jamestown": {
-   "roster": 54,
-   "season": "2027",
-   "coaches": 6
-  },
-  "holyfamily": {
-   "roster": 47,
-   "season": "2026",
-   "coaches": 5
-  },
   "jefferson": {
    "roster": 36,
    "season": "2026",
    "coaches": 1
+  },
+  "jamestown": {
+   "roster": 54,
+   "season": "2027",
+   "coaches": 6
   },
   "jessup": {
    "roster": 0,
@@ -2075,20 +2073,20 @@
    "season": "2027",
    "coaches": 4
   },
-  "lander": {
-   "roster": 50,
+  "king": {
+   "roster": 62,
    "season": "2027",
-   "coaches": 5
+   "coaches": 4
   },
   "kutztown": {
    "roster": 0,
    "season": "2027",
    "coaches": 5
   },
-  "king": {
-   "roster": 62,
+  "lander": {
+   "roster": 50,
    "season": "2027",
-   "coaches": 4
+   "coaches": 5
   },
   "lakeerie": {
    "roster": 50,
@@ -2110,15 +2108,15 @@
    "season": "2026",
    "coaches": 7
   },
-  "lewis": {
-   "roster": 52,
-   "season": "2027",
-   "coaches": 6
-  },
   "lincolnmo": {
    "roster": 45,
    "season": "2027",
    "coaches": 3
+  },
+  "lewis": {
+   "roster": 52,
+   "season": "2027",
+   "coaches": 6
   },
   "lincolnpa": {
    "roster": 32,
@@ -2180,33 +2178,33 @@
    "season": "2026",
    "coaches": 2
   },
-  "minnesotastate": {
-   "roster": 33,
-   "season": "2026",
-   "coaches": 4
-  },
   "millersville": {
    "roster": 36,
    "season": "2027",
    "coaches": 11
   },
-  "minnesotacrookston": {
-   "roster": 48,
-   "season": "2027",
-   "coaches": 5
+  "minnesotastate": {
+   "roster": 33,
+   "season": "2026",
+   "coaches": 4
   },
   "minnesotaduluth": {
    "roster": 33,
    "season": "2027",
    "coaches": 3
   },
-  "minotstate": {
-   "roster": 37,
+  "minnesotacrookston": {
+   "roster": 48,
    "season": "2027",
    "coaches": 5
   },
   "mississippichristian": {
    "roster": 40,
+   "season": "2027",
+   "coaches": 5
+  },
+  "minotstate": {
+   "roster": 37,
    "season": "2027",
    "coaches": 5
   },
@@ -2230,15 +2228,15 @@
    "season": "2027",
    "coaches": 5
   },
-  "montevallo": {
-   "roster": 41,
-   "season": "2027",
-   "coaches": "none parsed, kept last copy"
-  },
   "montanastatebillings": {
    "roster": 43,
    "season": "2027",
    "coaches": 5
+  },
+  "montevallo": {
+   "roster": 41,
+   "season": "2027",
+   "coaches": "none parsed, kept last copy"
   },
   "morehouse": {
    "roster": 65,
@@ -2290,13 +2288,13 @@
    "season": "2027",
    "coaches": 6
   },
-  "northwesternoklahomastate": {
-   "roster": 60,
+  "northwestnazarene": {
+   "roster": 55,
    "season": "2027",
    "coaches": 7
   },
-  "northwestnazarene": {
-   "roster": 55,
+  "northwesternoklahomastate": {
+   "roster": 60,
    "season": "2027",
    "coaches": 7
   },
@@ -2365,15 +2363,15 @@
    "season": "2026",
    "coaches": 2
   },
-  "queensny": {
-   "roster": 30,
-   "season": "2026",
-   "coaches": 7
-  },
   "purduenorthwest": {
    "roster": 43,
    "season": "2027",
    "coaches": 4
+  },
+  "queensny": {
+   "roster": 30,
+   "season": "2026",
+   "coaches": 7
   },
   "quincy": {
    "roster": 63,
@@ -2385,15 +2383,15 @@
    "season": "2027",
    "coaches": 5
   },
-  "rockhurst": {
-   "roster": 62,
-   "season": "2027",
-   "coaches": "none parsed, kept last copy"
-  },
   "rogersstate": {
    "roster": 28,
    "season": "2027",
    "coaches": 3
+  },
+  "rockhurst": {
+   "roster": 62,
+   "season": "2027",
+   "coaches": "none parsed, kept last copy"
   },
   "rollins": {
    "roster": 40,
@@ -2415,15 +2413,15 @@
    "season": "2027",
    "coaches": 3
   },
-  "stcloudstate": {
-   "roster": 46,
-   "season": "2027",
-   "coaches": 5
-  },
   "stedwards": {
    "roster": 48,
    "season": "2027",
    "coaches": 3
+  },
+  "stcloudstate": {
+   "roster": 46,
+   "season": "2027",
+   "coaches": 5
   },
   "saintleo": {
    "roster": 37,
@@ -2454,15 +2452,15 @@
    "season": "2026",
    "coaches": 7
   },
-  "setonhill": {
-   "roster": 50,
-   "season": "2027",
-   "coaches": 4
-  },
   "shawneestate": {
    "roster": 39,
    "season": "2027",
    "coaches": "none parsed, kept last copy"
+  },
+  "setonhill": {
+   "roster": 50,
+   "season": "2027",
+   "coaches": 4
   },
   "shepherd": {
    "roster": 34,
@@ -2479,14 +2477,14 @@
    "season": "2026",
    "coaches": 4
   },
-  "siouxfalls": {
-   "roster": 48,
-   "season": "2027",
-   "coaches": 4
-  },
   "slipperyrock": {
    "roster": 36,
    "season": "2026",
+   "coaches": 4
+  },
+  "siouxfalls": {
+   "roster": 48,
+   "season": "2027",
    "coaches": 4
   },
   "southeasternoklahomastate": {
@@ -2538,15 +2536,15 @@
    "season": "2026",
    "coaches": 4
   },
-  "statenisland": {
-   "roster": 31,
-   "season": "2026",
-   "coaches": 6
-  },
   "sulrossstate": {
    "roster": 22,
    "season": "2027",
    "coaches": 1
+  },
+  "statenisland": {
+   "roster": 31,
+   "season": "2026",
+   "coaches": 6
   },
   "texasaminternational": {
    "roster": 48,
@@ -2598,28 +2596,28 @@
    "season": "2027",
    "coaches": 5
   },
-  "uncpembroke": {
-   "roster": 26,
-   "season": "2027",
-   "coaches": 3
-  },
   "union": {
    "roster": 30,
    "season": "2027",
    "coaches": 4
+  },
+  "uncpembroke": {
+   "roster": 26,
+   "season": "2027",
+   "coaches": 3
   },
   "upperiowa": {
    "roster": 57,
    "season": "2027",
    "coaches": 5
   },
-  "uscaiken": {
-   "roster": 40,
+  "uscbeaufort": {
+   "roster": 50,
    "season": "2027",
    "coaches": 5
   },
-  "uscbeaufort": {
-   "roster": 50,
+  "uscaiken": {
+   "roster": 40,
    "season": "2027",
    "coaches": 5
   },
@@ -2668,15 +2666,15 @@
    "season": "2027",
    "coaches": 3
   },
-  "waynestatene": {
-   "roster": 39,
-   "season": "2027",
-   "coaches": "none parsed, kept last copy"
-  },
   "waynestatemi": {
    "roster": 36,
    "season": "2027",
    "coaches": 6
+  },
+  "waynestatene": {
+   "roster": 39,
+   "season": "2027",
+   "coaches": "none parsed, kept last copy"
   },
   "westalabama": {
    "roster": 45,
@@ -2688,6 +2686,11 @@
    "season": "2026",
    "coaches": 8
   },
+  "westvirginiastate": {
+   "roster": 31,
+   "season": "2026",
+   "coaches": 4
+  },
   "westliberty": {
    "roster": 38,
    "season": "2026",
@@ -2697,11 +2700,6 @@
    "roster": 48,
    "season": "2027",
    "coaches": 5
-  },
-  "westvirginiastate": {
-   "roster": 31,
-   "season": "2026",
-   "coaches": 4
   },
   "westvirginiawesleyan": {
    "roster": 45,
@@ -2813,7 +2811,7 @@
    "coaches": 5
   },
   "augustanacollege": {
-   "roster": 48,
+   "roster": 47,
    "season": "2027",
    "coaches": 6
   },
@@ -2932,15 +2930,15 @@
    "season": "2026",
    "coaches": 5
   },
-  "capitaluniversity": {
-   "roster": 48,
-   "season": "2026",
-   "coaches": 9
-  },
   "carletoncollege": {
    "roster": 33,
    "season": "2026",
    "coaches": 3
+  },
+  "capitaluniversity": {
+   "roster": 48,
+   "season": "2026",
+   "coaches": 9
   },
   "carrolluniversity": {
    "roster": 40,
@@ -2962,15 +2960,15 @@
    "season": "2027",
    "coaches": 6
   },
-  "centenaryuniversity": {
-   "roster": 0,
-   "season": "2027",
-   "coaches": 2
-  },
   "centralcollege": {
    "roster": 52,
    "season": "2027",
    "coaches": 5
+  },
+  "centenaryuniversity": {
+   "roster": 0,
+   "season": "2027",
+   "coaches": 2
   },
   "chapmanuniversity": {
    "roster": 30,
@@ -2992,25 +2990,25 @@
    "season": "2026",
    "coaches": 4
   },
-  "clarkuniversity": {
-   "roster": 41,
-   "season": "2026",
-   "coaches": 5
-  },
   "clarksonuniversity": {
    "roster": 35,
    "season": null,
    "coaches": 4
   },
-  "coecollege": {
-   "roster": 51,
+  "clarkuniversity": {
+   "roster": 41,
    "season": "2026",
-   "coaches": 7
+   "coaches": 5
   },
   "colbycollege": {
    "roster": 42,
    "season": "2026",
    "coaches": "none parsed, kept last copy"
+  },
+  "coecollege": {
+   "roster": 51,
+   "season": "2026",
+   "coaches": 7
   },
   "colbysawyercollege": {
    "roster": 44,
@@ -3093,15 +3091,15 @@
    "season": "2027",
    "coaches": 10
   },
-  "easternconnecticutstateunive": {
-   "roster": 38,
-   "season": "2027",
-   "coaches": 9
-  },
   "easternmennoniteuniversity": {
    "roster": 29,
    "season": "2027",
    "coaches": 4
+  },
+  "easternconnecticutstateunive": {
+   "roster": 38,
+   "season": "2027",
+   "coaches": 9
   },
   "edgewooduniversity": {
    "roster": 34,
@@ -3118,34 +3116,34 @@
    "season": "2026",
    "coaches": 6
   },
-  "elmiracollege": {
-   "roster": 33,
+  "farmingdalestatecollege": {
+   "roster": 35,
    "season": "2026",
-   "coaches": 6
+   "coaches": 4
   },
   "emoryuniversity": {
    "roster": 38,
    "season": "2027",
    "coaches": 3
   },
-  "farmingdalestatecollege": {
-   "roster": 35,
+  "elmiracollege": {
+   "roster": 33,
    "season": "2026",
-   "coaches": 4
+   "coaches": 6
   },
   "franciscanuniversityofsteube": {
    "roster": 38,
    "season": "2027",
    "coaches": 6
   },
-  "franklincollege": {
-   "roster": 47,
-   "season": "2026",
-   "coaches": "none parsed, kept last copy"
-  },
   "franklinmarshallcollege": {
    "roster": 37,
    "season": "2027",
+   "coaches": "none parsed, kept last copy"
+  },
+  "franklincollege": {
+   "roster": 47,
+   "season": "2026",
    "coaches": "none parsed, kept last copy"
   },
   "genevacollege": {
@@ -3153,15 +3151,15 @@
    "season": "2027",
    "coaches": 7
   },
-  "georgefoxuniversity": {
-   "roster": 47,
-   "season": "2026",
-   "coaches": "none parsed, kept last copy"
-  },
   "gettysburgcollege": {
    "roster": 54,
    "season": "2026",
    "coaches": 4
+  },
+  "georgefoxuniversity": {
+   "roster": 47,
+   "season": "2026",
+   "coaches": "none parsed, kept last copy"
   },
   "gordoncollege": {
    "roster": 27,
@@ -3213,15 +3211,15 @@
    "season": "2026",
    "coaches": 3
   },
-  "hardinsimmonsuniversity": {
-   "roster": 48,
-   "season": "2027",
-   "coaches": "none parsed, kept last copy"
-  },
   "universityofhartford": {
    "roster": 48,
    "season": "2026",
    "coaches": 4
+  },
+  "hardinsimmonsuniversity": {
+   "roster": 48,
+   "season": "2027",
+   "coaches": "none parsed, kept last copy"
   },
   "haverfordcollege": {
    "roster": 33,
@@ -3243,11 +3241,6 @@
    "season": "2026",
    "coaches": 3
   },
-  "hoodcollege": {
-   "roster": 0,
-   "season": "2027",
-   "coaches": 3
-  },
   "hobartcollege": {
    "roster": 42,
    "season": null,
@@ -3257,6 +3250,11 @@
    "roster": 41,
    "season": "2026",
    "coaches": 4
+  },
+  "hoodcollege": {
+   "roster": 0,
+   "season": "2027",
+   "coaches": 3
   },
   "howardpayneuniversity": {
    "roster": 36,
@@ -3293,15 +3291,15 @@
    "season": "2027",
    "coaches": 6
   },
-  "johnshopkinsuniversity": {
-   "roster": 44,
-   "season": "2026",
-   "coaches": 6
-  },
   "johnjaycollegeofcriminaljust": {
    "roster": 28,
    "season": "2026",
    "coaches": 3
+  },
+  "johnshopkinsuniversity": {
+   "roster": 44,
+   "season": "2026",
+   "coaches": 6
   },
   "johnsonwalesuniversity": {
    "roster": 35,
@@ -3323,6 +3321,11 @@
    "season": "2026",
    "coaches": 5
   },
+  "kenyoncollege": {
+   "roster": 37,
+   "season": "2026",
+   "coaches": 3
+  },
   "keukacollege": {
    "roster": 38,
    "season": "2026",
@@ -3332,11 +3335,6 @@
    "roster": 53,
    "season": "2026",
    "coaches": 6
-  },
-  "kenyoncollege": {
-   "roster": 37,
-   "season": "2026",
-   "coaches": 3
   },
   "knoxcollege": {
    "roster": 42,
@@ -3363,15 +3361,15 @@
    "season": "2027",
    "coaches": "none parsed, kept last copy"
   },
-  "lehmancollege": {
-   "roster": 24,
-   "season": "2026",
-   "coaches": 6
-  },
   "letourneauuniversity": {
    "roster": 41,
    "season": "2027",
    "coaches": 4
+  },
+  "lehmancollege": {
+   "roster": 24,
+   "season": "2026",
+   "coaches": 6
   },
   "lewisclarkcollege": {
    "roster": 30,
@@ -3393,59 +3391,54 @@
    "season": "2026",
    "coaches": 6
   },
-  "lycomingcollege": {
-   "roster": 45,
-   "season": "2026",
-   "coaches": 6
-  },
   "universityoflynchburg": {
    "roster": 56,
    "season": "2026",
    "coaches": "none parsed, kept last copy"
   },
-  "macalestercollege": {
-   "roster": 40,
-   "season": "2027",
-   "coaches": 8
+  "lycomingcollege": {
+   "roster": 45,
+   "season": "2026",
+   "coaches": 6
   },
   "manchesteruniversity": {
    "roster": 61,
    "season": "2026",
    "coaches": 5
   },
+  "macalestercollege": {
+   "roster": 40,
+   "season": "2027",
+   "coaches": 8
+  },
   "manhattanvilleuniversity": {
    "roster": 48,
    "season": "2026",
    "coaches": 4
-  },
-  "maranathabaptistuniversity": {
-   "roster": 13,
-   "season": "2026"
   },
   "marianuniversity": {
    "roster": 40,
    "season": "2026",
    "coaches": 6
   },
-  "martinluthercollege": {
-   "roster": 20,
-   "season": "2026",
-   "coaches": 4
-  },
   "marybaldwinuniversity": {
    "roster": 36,
    "season": "2027",
    "coaches": 5
   },
-  "universityofmarywashington": {
-   "roster": 34,
-   "season": "2027",
-   "coaches": 1
+  "maranathabaptistuniversity": {
+   "roster": 13,
+   "season": "2026"
   },
   "marymountuniversity": {
    "roster": 47,
    "season": "2027",
    "coaches": 9
+  },
+  "universityofmarywashington": {
+   "roster": 34,
+   "season": "2027",
+   "coaches": 1
   },
   "maryvillecollege": {
    "roster": 49,
@@ -3457,18 +3450,13 @@
    "season": "2026",
    "coaches": 6
   },
-  "universityofmassachusettsbos": {
-   "roster": 40,
-   "season": "2026",
-   "coaches": 6
-  },
   "universityofmassachusettsdar": {
    "roster": 41,
    "season": "2026",
    "coaches": 6
   },
-  "massachusettsinstituteoftech": {
-   "roster": 27,
+  "martinluthercollege": {
+   "roster": 20,
    "season": "2026",
    "coaches": 4
   },
@@ -3476,6 +3464,11 @@
    "roster": 40,
    "season": "2026",
    "coaches": 5
+  },
+  "universityofmassachusettsbos": {
+   "roster": 40,
+   "season": "2026",
+   "coaches": 6
   },
   "mcmurryuniversity": {
    "roster": 44,
@@ -3492,33 +3485,28 @@
    "season": "2026",
    "coaches": 3
   },
-  "middleburycollege": {
-   "roster": 35,
-   "season": "2026",
-   "coaches": 4
-  },
   "millikinuniversity": {
    "roster": 46,
    "season": "2027",
    "coaches": 6
+  },
+  "middleburycollege": {
+   "roster": 35,
+   "season": "2026",
+   "coaches": 4
   },
   "millsapscollege": {
    "roster": 49,
    "season": "2027",
    "coaches": 4
   },
-  "misericordiauniversity": {
-   "roster": "directory entry (not scraped)"
-  },
   "milwaukeeschoolofengineering": {
    "roster": 44,
    "season": "2026",
    "coaches": 5
   },
-  "universityofminnesotamorris": {
-   "roster": 42,
-   "season": "2027",
-   "coaches": 3
+  "misericordiauniversity": {
+   "roster": "directory entry (not scraped)"
   },
   "mississippiuniversityforwome": {
    "roster": 14,
@@ -3530,6 +3518,11 @@
    "season": "2027",
    "coaches": "none parsed, kept last copy"
   },
+  "universityofminnesotamorris": {
+   "roster": 42,
+   "season": "2027",
+   "coaches": 3
+  },
   "mountaloysiuscollege": {
    "roster": 44,
    "season": "2026",
@@ -3540,10 +3533,34 @@
    "season": "2026",
    "coaches": 5
   },
+  "mountstjosephuniversity": {
+   "roster": 42,
+   "season": "2027",
+   "coaches": 7
+  },
+  "massachusettsinstituteoftech": {
+   "roster": "unreachable",
+   "coaches": 4
+  },
+  "universityofmountsaintvincen": {
+   "roster": 48,
+   "season": "2026",
+   "coaches": 6
+  },
+  "universityofmountunion": {
+   "roster": 53,
+   "season": "2026",
+   "coaches": 5
+  },
   "nebraskawesleyanuniversity": {
    "roster": 40,
    "season": "2027",
    "coaches": 4
+  },
+  "muhlenbergcollege": {
+   "roster": 41,
+   "season": "2026",
+   "coaches": 3
   },
   "neumannuniversity": {
    "roster": 37,
@@ -3554,16 +3571,6 @@
    "roster": 33,
    "season": "2026",
    "coaches": 8
-  },
-  "muhlenbergcollege": {
-   "roster": 41,
-   "season": "2026",
-   "coaches": 3
-  },
-  "universityofmountunion": {
-   "roster": 53,
-   "season": "2026",
-   "coaches": 5
   },
   "stateuniversityofnewyorkatbr": {
    "roster": 45,
@@ -3585,20 +3592,15 @@
    "season": "2026",
    "coaches": 2
   },
-  "mountstjosephuniversity": {
-   "roster": 42,
+  "stateuniversityofnewyorkatfr": {
+   "roster": 53,
    "season": "2027",
-   "coaches": 7
+   "coaches": 4
   },
   "stateuniversityofnewyorkatne": {
    "roster": 38,
    "season": "2026",
    "coaches": 2
-  },
-  "stateuniversityofnewyorkatfr": {
-   "roster": 26,
-   "season": "2027",
-   "coaches": 4
   },
   "stateuniversityofnewyorkatol": {
    "roster": 37,
@@ -3619,11 +3621,6 @@
    "roster": 46,
    "season": "2026",
    "coaches": 3
-  },
-  "universityofmountsaintvincen": {
-   "roster": 48,
-   "season": "2026",
-   "coaches": 6
   },
   "newyorkuniversity": {
    "roster": 42,
@@ -3650,8 +3647,8 @@
    "season": "2026",
    "coaches": 6
   },
-  "universityofnorthwesternstpa": {
-   "roster": 40,
+  "northcentraluniversity": {
+   "roster": 29,
    "season": "2026",
    "coaches": 5
   },
@@ -3660,13 +3657,13 @@
    "season": "2026",
    "coaches": 6
   },
-  "norwichuniversity": {
-   "roster": 34,
+  "universityofnorthwesternstpa": {
+   "roster": 40,
    "season": "2026",
    "coaches": 5
   },
-  "northcentraluniversity": {
-   "roster": 29,
+  "norwichuniversity": {
+   "roster": 34,
    "season": "2026",
    "coaches": 5
   },
@@ -3680,6 +3677,11 @@
    "season": "2027",
    "coaches": 6
   },
+  "otterbeinuniversity": {
+   "roster": 50,
+   "season": "2026",
+   "coaches": 4
+  },
   "ohiowesleyanuniversity": {
    "roster": 37,
    "season": "2026",
@@ -3689,11 +3691,6 @@
    "roster": 40,
    "season": "2026",
    "coaches": "none parsed, kept last copy"
-  },
-  "otterbeinuniversity": {
-   "roster": 50,
-   "season": "2026",
-   "coaches": 4
   },
   "universityoftheozarks": {
    "roster": 38,
@@ -3705,15 +3702,15 @@
    "season": "2027",
    "coaches": 4
   },
-  "pennsylvaniacollegeoftechnol": {
-   "roster": 42,
-   "season": "2027",
-   "coaches": 5
-  },
   "pacificuniversity": {
    "roster": 54,
    "season": "2026",
    "coaches": 4
+  },
+  "pennsylvaniacollegeoftechnol": {
+   "roster": 42,
+   "season": "2027",
+   "coaches": 5
   },
   "pennsylvaniastateuniversitya": {
    "roster": 49,
@@ -3764,15 +3761,15 @@
    "season": "2026",
    "coaches": 6
   },
-  "universityofredlands": {
-   "roster": 33,
-   "season": "2026",
-   "coaches": 7
-  },
   "randolphmaconcollege": {
    "roster": 44,
    "season": "2026",
    "coaches": "none parsed, kept last copy"
+  },
+  "universityofredlands": {
+   "roster": 33,
+   "season": "2026",
+   "coaches": 7
   },
   "regentuniversity": {
    "roster": 45,
@@ -3784,30 +3781,30 @@
    "season": "2027",
    "coaches": 4
   },
-  "riponcollege": {
-   "roster": 27,
-   "season": "2027",
-   "coaches": 5
-  },
   "rhodeislandcollege": {
    "roster": 30,
    "season": "2026",
    "coaches": 3
   },
-  "rivieruniversity": {
-   "roster": 45,
+  "riponcollege": {
+   "roster": 27,
+   "season": "2027",
+   "coaches": 5
+  },
+  "roanokecollege": {
+   "roster": 47,
    "season": "2026",
-   "coaches": 7
+   "coaches": 5
   },
   "universityofrochester": {
    "roster": 38,
    "season": "2027",
    "coaches": 4
   },
-  "roanokecollege": {
-   "roster": 47,
+  "rivieruniversity": {
+   "roster": 45,
    "season": "2026",
-   "coaches": 5
+   "coaches": 7
   },
   "rochesterinstituteoftechnolo": {
    "roster": 42,
@@ -3824,15 +3821,15 @@
    "season": "2027",
    "coaches": 8
   },
-  "stjohnfisheruniversity": {
-   "roster": 40,
-   "season": "2026",
-   "coaches": 5
-  },
   "rosehulmaninstituteoftechnol": {
    "roster": 35,
    "season": "2027",
    "coaches": 2
+  },
+  "stjohnfisheruniversity": {
+   "roster": 40,
+   "season": "2026",
+   "coaches": 5
   },
   "saintjohnsuniversity": {
    "roster": 54,
@@ -3859,15 +3856,15 @@
    "season": "2026",
    "coaches": 5
   },
-  "thecollegeofstscholastica": {
-   "roster": 53,
-   "season": "2026",
-   "coaches": 5
-  },
   "stnorbertcollege": {
    "roster": 50,
    "season": "2026",
    "coaches": 7
+  },
+  "thecollegeofstscholastica": {
+   "roster": 53,
+   "season": "2026",
+   "coaches": 5
   },
   "universityofstthomastexas": {
    "roster": 47,
@@ -3894,15 +3891,15 @@
    "season": "2026",
    "coaches": 8
   },
-  "skidmorecollege": {
-   "roster": 33,
-   "season": "2026",
-   "coaches": 4
-  },
   "shenandoahuniversity": {
    "roster": 62,
    "season": "2026",
    "coaches": 7
+  },
+  "skidmorecollege": {
+   "roster": 33,
+   "season": "2026",
+   "coaches": 4
   },
   "universityofsouthernmaine": {
    "roster": 41,
@@ -3927,25 +3924,25 @@
    "season": "2026",
    "coaches": 5
   },
-  "stevensinstituteoftechnology": {
-   "roster": 40,
-   "season": "2026",
-   "coaches": 9
-  },
   "stevensonuniversity": {
    "roster": 42,
    "season": "2026",
    "coaches": 6
   },
-  "thielcollege": {
-   "roster": 37,
+  "stevensinstituteoftechnology": {
+   "roster": 40,
    "season": "2026",
-   "coaches": 6
+   "coaches": 9
   },
   "texaslutheranuniversity": {
    "roster": 42,
    "season": "2026",
    "coaches": 3
+  },
+  "thielcollege": {
+   "roster": 37,
+   "season": "2026",
+   "coaches": 6
   },
   "thomascollege": {
    "roster": 0,
@@ -3987,13 +3984,13 @@
    "season": "2027",
    "coaches": 3
   },
-  "unitedstatesmerchantmarineac": {
-   "roster": 35,
+  "ursinuscollege": {
+   "roster": 47,
    "season": "2026",
    "coaches": 5
   },
-  "ursinuscollege": {
-   "roster": 47,
+  "unitedstatesmerchantmarineac": {
+   "roster": 35,
    "season": "2026",
    "coaches": 5
   },
@@ -4027,14 +4024,14 @@
    "season": "2027",
    "coaches": 2
   },
-  "washingtoncollege": {
-   "roster": 46,
-   "season": "2026",
-   "coaches": 4
-  },
   "washingtonuniversityinstloui": {
    "roster": 37,
    "season": "2027",
+   "coaches": 4
+  },
+  "washingtoncollege": {
+   "roster": 46,
+   "season": "2026",
    "coaches": 4
   },
   "waynesburguniversity": {
@@ -4052,15 +4049,15 @@
    "season": "2027",
    "coaches": 5
   },
-  "westernconnecticutstateunive": {
-   "roster": 36,
-   "season": "2026",
-   "coaches": 6
-  },
   "westernnewenglanduniversity": {
    "roster": 54,
    "season": "2026",
    "coaches": 5
+  },
+  "westernconnecticutstateunive": {
+   "roster": 36,
+   "season": "2026",
+   "coaches": 6
   },
   "wheatoncollege": {
    "roster": 41,
@@ -4087,15 +4084,15 @@
    "season": "2027",
    "coaches": 5
   },
-  "wilmingtoncollege": {
-   "roster": 39,
-   "season": "2027",
-   "coaches": 3
-  },
   "williamscollege": {
    "roster": 31,
    "season": "2027",
    "coaches": 4
+  },
+  "wilmingtoncollege": {
+   "roster": 39,
+   "season": "2027",
+   "coaches": 3
   },
   "universityofwisconsineauclai": {
    "roster": 56,
@@ -4117,15 +4114,15 @@
    "season": "2026",
    "coaches": 7
   },
-  "universityofwisconsinriverfa": {
-   "roster": 41,
-   "season": "2026",
-   "coaches": 8
-  },
   "universityofwisconsinplattev": {
    "roster": 0,
    "season": "2027",
    "coaches": 5
+  },
+  "universityofwisconsinriverfa": {
+   "roster": 41,
+   "season": "2026",
+   "coaches": 8
   },
   "universityofwisconsinstevens": {
    "roster": 43,
@@ -4147,15 +4144,15 @@
    "season": "2027",
    "coaches": 2
   },
-  "worcesterpolytechnicinstitut": {
-   "roster": 42,
-   "season": "2026",
-   "coaches": "none parsed, kept last copy"
-  },
   "yeshivauniversity": {
    "roster": 33,
    "season": "2026",
    "coaches": 5
+  },
+  "worcesterpolytechnicinstitut": {
+   "roster": 42,
+   "season": "2026",
+   "coaches": "none parsed, kept last copy"
   },
   "yorkcollegeofpennsylvania": {
    "roster": 40,
@@ -4172,11 +4169,6 @@
    "season": "2027",
    "coaches": 4
   },
-  "avemariauniversity": {
-   "roster": 37,
-   "season": "2026",
-   "coaches": 5
-  },
   "aquinascollege": {
    "roster": 62,
    "season": "2027",
@@ -4185,6 +4177,11 @@
   "arkansasbaptistcollege": {
    "roster": 19,
    "season": "2025"
+  },
+  "avemariauniversity": {
+   "roster": 37,
+   "season": "2026",
+   "coaches": 5
   },
   "benedictinecollege": {
    "roster": 49,
@@ -4201,20 +4198,20 @@
    "season": "2027",
    "coaches": 3
   },
-  "bluefielduniversity": {
-   "roster": 30,
+  "brewtonparkerchristianuniver": {
+   "roster": 58,
    "season": "2026",
-   "coaches": 4
+   "coaches": 3
   },
   "bismarckstatecollege": {
    "roster": 39,
    "season": "2026",
    "coaches": 2
   },
-  "brewtonparkerchristianuniver": {
-   "roster": 58,
+  "bluefielduniversity": {
+   "roster": 30,
    "season": "2026",
-   "coaches": 3
+   "coaches": 4
   },
   "briarcliffuniversity": {
    "roster": 64,
@@ -4226,25 +4223,25 @@
    "season": "2027",
    "coaches": 8
   },
+  "carolinauniversity": {
+   "roster": 58,
+   "season": "2026",
+   "coaches": 5
+  },
   "campbellsvilleuniversity": {
    "roster": 41,
    "season": "2026",
    "coaches": 4
   },
-  "carolinauniversity": {
-   "roster": 58,
-   "season": "2026",
+  "columbiacollegemo": {
+   "roster": 42,
+   "season": "2027",
    "coaches": 5
   },
   "centralchristiancollegeofkan": {
    "roster": 36,
    "season": "2027",
    "coaches": 8
-  },
-  "columbiacollegemo": {
-   "roster": 42,
-   "season": "2027",
-   "coaches": 5
   },
   "columbiainternationalunivers": {
    "roster": 46,
@@ -4266,25 +4263,25 @@
    "season": "2026",
    "coaches": 5
   },
-  "dordtuniversity": {
-   "roster": 36,
-   "season": "2027",
-   "coaches": 4
-  },
   "dickinsonstateuniversity": {
    "roster": 42,
    "season": "2027",
    "coaches": 3
   },
-  "easternoregonuniversity": {
-   "roster": 47,
+  "dordtuniversity": {
+   "roster": 36,
    "season": "2027",
-   "coaches": 2
+   "coaches": 4
   },
   "evangeluniversity": {
    "roster": 37,
    "season": "2027",
    "coaches": "none parsed, kept last copy"
+  },
+  "easternoregonuniversity": {
+   "roster": 47,
+   "season": "2027",
+   "coaches": 2
   },
   "faulkneruniversity": {
    "roster": 42,
@@ -4306,35 +4303,35 @@
    "season": "2026",
    "coaches": 3
   },
-  "friendsuniversity": {
-   "roster": 58,
-   "season": "2025",
-   "coaches": 3
-  },
   "georgiagwinnettcollege": {
    "roster": 36,
    "season": "2027",
    "coaches": 6
+  },
+  "friendsuniversity": {
+   "roster": 58,
+   "season": "2025",
+   "coaches": 3
   },
   "goshencollege": {
    "roster": 40,
    "season": "2027",
    "coaches": 4
   },
-  "hanniballagrangeuniversity": {
-   "roster": 36,
-   "season": "2026",
-   "coaches": 4
+  "gracecollegeseminary": {
+   "roster": 35,
+   "season": "2027",
+   "coaches": 5
   },
   "grandviewuniversity": {
    "roster": 63,
    "season": "2026",
    "coaches": "none parsed, kept last copy"
   },
-  "gracecollegeseminary": {
-   "roster": 35,
-   "season": "2027",
-   "coaches": 5
+  "hanniballagrangeuniversity": {
+   "roster": 36,
+   "season": "2026",
+   "coaches": 4
   },
   "harrisstowestateuniversity": {
    "roster": 39,
@@ -4351,20 +4348,20 @@
    "season": "2027",
    "coaches": 6
   },
-  "hustontillotsonuniversity": {
-   "roster": 40,
-   "season": "2026",
-   "coaches": "none parsed, kept last copy"
+  "collegeofidaho": {
+   "roster": 56,
+   "season": "2027",
+   "coaches": 4
   },
   "indianatech": {
    "roster": 67,
    "season": "2027",
    "coaches": 5
   },
-  "collegeofidaho": {
-   "roster": 56,
-   "season": "2027",
-   "coaches": 4
+  "hustontillotsonuniversity": {
+   "roster": 40,
+   "season": "2026",
+   "coaches": "none parsed, kept last copy"
   },
   "iusouthbend": {
    "roster": 36,
@@ -4411,13 +4408,13 @@
    "season": "2026",
    "coaches": 4
   },
-  "madonnauniversity": {
-   "roster": 61,
+  "lsualexandria": {
+   "roster": 43,
    "season": "2026",
    "coaches": 5
   },
-  "lsualexandria": {
-   "roster": 43,
+  "madonnauniversity": {
+   "roster": 61,
    "season": "2026",
    "coaches": 5
   },
@@ -4441,34 +4438,34 @@
    "season": "2027",
    "coaches": 4
   },
-  "milliganuniversity": {
-   "roster": 69,
-   "season": "2026",
-   "coaches": 8
-  },
   "midwayuniversity": {
    "roster": 61,
    "season": "2026",
    "coaches": 5
   },
-  "missouribaptistuniversity": {
-   "roster": 54,
-   "season": "2027",
-   "coaches": 6
+  "milliganuniversity": {
+   "roster": 69,
+   "season": "2026",
+   "coaches": 8
   },
   "missionuniversity": {
    "roster": 46,
    "season": "2027",
    "coaches": 3
   },
-  "montreatcollege": {
-   "roster": 41,
+  "missouribaptistuniversity": {
+   "roster": 54,
    "season": "2027",
-   "coaches": 8
+   "coaches": 6
   },
   "universityofmontanawestern": {
    "roster": 10,
    "season": null
+  },
+  "montreatcollege": {
+   "roster": 41,
+   "season": "2027",
+   "coaches": 8
   },
   "mountmartyuniversity": {
    "roster": 59,
@@ -4504,15 +4501,15 @@
    "season": "2027",
    "coaches": 6
   },
-  "parkuniversity": {
-   "roster": 45,
-   "season": "2026",
-   "coaches": 5
-  },
   "ottawauniversity": {
    "roster": 65,
    "season": "2027",
    "coaches": 8
+  },
+  "parkuniversity": {
+   "roster": 45,
+   "season": "2026",
+   "coaches": 5
   },
   "perustatecollege": {
    "roster": 48,
@@ -4544,24 +4541,19 @@
    "season": "2027",
    "coaches": "none parsed, kept last copy"
   },
-  "simpsonuniversity": {
-   "roster": 61,
+  "universityofthesouthwest": {
+   "roster": 59,
    "season": "2026",
-   "coaches": 5
+   "coaches": 4
   },
   "southeasternuniversity": {
    "roster": 54,
    "season": "2026",
    "coaches": 4
   },
-  "universityofthesouthwest": {
-   "roster": 59,
+  "simpsonuniversity": {
+   "roster": 61,
    "season": "2026",
-   "coaches": 4
-  },
-  "springarboruniversity": {
-   "roster": 31,
-   "season": "2027",
    "coaches": 5
   },
   "southwesterncollege": {
@@ -4569,15 +4561,20 @@
    "season": "2027",
    "coaches": 7
   },
-  "talladegacollege": {
-   "roster": 35,
-   "season": "2025",
-   "coaches": 2
+  "springarboruniversity": {
+   "roster": 31,
+   "season": "2027",
+   "coaches": 5
   },
   "taborcollege": {
    "roster": 64,
    "season": "2027",
    "coaches": 5
+  },
+  "talladegacollege": {
+   "roster": 35,
+   "season": "2025",
+   "coaches": 2
   },
   "utsouthern": {
    "roster": 33,
@@ -4653,14 +4650,14 @@
    "season": "2027",
    "coaches": "none parsed, kept last copy"
   },
-  "coloradonorthwesterncommunit": {
-   "roster": 29,
-   "season": "2025",
-   "coaches": 3
-  },
   "wallacecommunitycollege": {
    "roster": 34,
    "season": "2026",
+   "coaches": 3
+  },
+  "coloradonorthwesterncommunit": {
+   "roster": 29,
+   "season": "2025",
    "coaches": 3
   },
   "polkstatecollege": {
@@ -4686,11 +4683,6 @@
    "season": "2026",
    "coaches": 5
   },
-  "dodgecitycommunitycollege": {
-   "roster": 44,
-   "season": "2026",
-   "coaches": 5
-  },
   "cloudcountycommunitycollege": {
    "roster": 38,
    "season": "2027",
@@ -4700,9 +4692,19 @@
    "roster": 43,
    "season": "2027"
   },
+  "dodgecitycommunitycollege": {
+   "roster": 44,
+   "season": "2026",
+   "coaches": 5
+  },
   "louisianastateuniversityateu": {
    "roster": 42,
    "season": "2027",
+   "coaches": 5
+  },
+  "harfordcommunitycollege": {
+   "roster": 29,
+   "season": "2026",
    "coaches": 5
   },
   "alleganycollegeofmaryland": {
@@ -4710,10 +4712,10 @@
    "season": "2026",
    "coaches": 4
   },
-  "harfordcommunitycollege": {
-   "roster": 29,
-   "season": "2026",
-   "coaches": 5
+  "coahomacommunitycollege": {
+   "roster": 27,
+   "season": "2025",
+   "coaches": 2
   },
   "jonescountyjuniorcollege": {
    "roster": 20,
@@ -4725,47 +4727,42 @@
    "season": "2026",
    "coaches": 3
   },
-  "coahomacommunitycollege": {
-   "roster": 27,
-   "season": "2025",
-   "coaches": 2
-  },
   "southwestmississippicommunit": {
    "roster": 36,
    "season": "2026",
    "coaches": 4
-  },
-  "universityofsouthcarolinasal": {
-   "roster": "directory entry (not scraped)"
   },
   "collegeofsouthernnevada": {
    "roster": 34,
    "season": "2027",
    "coaches": 5
   },
+  "universityofsouthcarolinasal": {
+   "roster": "directory entry (not scraped)"
+  },
   "murraystatecollege": {
    "roster": 42,
    "season": "2026",
    "coaches": 4
-  },
-  "universityofsouthcarolinalan": {
-   "roster": 34,
-   "season": "2025",
-   "coaches": 3
   },
   "blinncollege": {
    "roster": 36,
    "season": "2026",
    "coaches": 3
   },
-  "northeasttexascommunitycolle": {
-   "roster": 12,
-   "season": "2026"
-  },
   "navarrocollege": {
    "roster": 36,
    "season": "2025",
    "coaches": 2
+  },
+  "universityofsouthcarolinalan": {
+   "roster": 34,
+   "season": "2025",
+   "coaches": 3
+  },
+  "northeasttexascommunitycolle": {
+   "roster": 12,
+   "season": "2026"
   },
   "saltlakecommunitycollege": {
    "roster": 41,
@@ -4776,9 +4773,6 @@
    "roster": 45,
    "season": "2027"
   },
-  "vernoncollege": {
-   "roster": "directory entry (not scraped)"
-  },
   "citycollegesofchicagokennedy": {
    "roster": 31,
    "season": null
@@ -4788,6 +4782,9 @@
    "season": "2026",
    "coaches": 2
   },
+  "vernoncollege": {
+   "roster": "directory entry (not scraped)"
+  },
   "pascohernandostatecollege": {
    "roster": "directory entry (not scraped)"
   },
@@ -4795,15 +4792,15 @@
    "roster": 56,
    "season": null
   },
-  "heartlandcommunitycollege": {
-   "roster": 37,
-   "season": "2027",
-   "coaches": 4
-  },
   "danvilleareacommunitycollege": {
    "roster": 37,
    "season": "2026",
    "coaches": 2
+  },
+  "heartlandcommunitycollege": {
+   "roster": 37,
+   "season": "2027",
+   "coaches": 4
   },
   "mortoncollege": {
    "roster": 34,
@@ -4820,33 +4817,33 @@
    "season": "2027",
    "coaches": 3
   },
+  "harcumcollege": {
+   "roster": "directory entry (not scraped)"
+  },
   "macombcommunitycollege": {
    "roster": 53,
    "season": "2026",
    "coaches": 6
-  },
-  "harcumcollege": {
-   "roster": "directory entry (not scraped)"
   },
   "rockvalleycollege": {
    "roster": 40,
    "season": "2027",
    "coaches": 3
   },
-  "eastcentralcollege": {
-   "roster": 50,
-   "season": null,
-   "coaches": "none parsed, kept last copy"
+  "madisonareatechnicalcollege": {
+   "roster": 32,
+   "season": "2026",
+   "coaches": 5
   },
   "milwaukeeareatechnicalcolleg": {
    "roster": 31,
    "season": "2026",
    "coaches": 5
   },
-  "madisonareatechnicalcollege": {
-   "roster": 32,
-   "season": "2026",
-   "coaches": 5
+  "eastcentralcollege": {
+   "roster": 50,
+   "season": null,
+   "coaches": "none parsed, kept last copy"
   },
   "collegeofdupage": {
    "roster": 32,
@@ -4863,6 +4860,11 @@
    "season": "2026",
    "coaches": 3
   },
+  "kingsboroughcommunitycollege": {
+   "roster": 0,
+   "season": "2026",
+   "coaches": 8
+  },
   "northlandcommunitytechnicalc": {
    "roster": 34,
    "season": "2025",
@@ -4872,11 +4874,6 @@
    "roster": 21,
    "season": "2026",
    "coaches": 2
-  },
-  "kingsboroughcommunitycollege": {
-   "roster": 0,
-   "season": "2026",
-   "coaches": 8
   },
   "nassaucommunitycollege": {
    "roster": 25,
@@ -4893,11 +4890,6 @@
    "season": "2025",
    "coaches": 2
   },
-  "queensboroughcommunitycolleg": {
-   "roster": 21,
-   "season": "2026",
-   "coaches": 2
-  },
   "columbiabasincollege": {
    "roster": 42,
    "season": "2027",
@@ -4908,20 +4900,20 @@
    "season": "2026",
    "coaches": 7
   },
-  "lowercolumbiacollege": {
-   "roster": 39,
-   "season": "2027",
-   "coaches": 3
+  "queensboroughcommunitycolleg": {
+   "roster": 21,
+   "season": "2026",
+   "coaches": 2
   },
   "graysharborcollege": {
    "roster": 28,
    "season": "2026",
    "coaches": 3
   },
-  "wenatcheevalleycollege": {
-   "roster": 43,
-   "season": "2026",
-   "coaches": "none parsed, kept last copy"
+  "lowercolumbiacollege": {
+   "roster": 39,
+   "season": "2027",
+   "coaches": 3
   },
   "americanrivercollege": {
    "roster": "directory entry (not scraped)"
@@ -4929,21 +4921,26 @@
   "antelopevalleycommunitycolle": {
    "roster": "directory entry (not scraped)"
   },
+  "wenatcheevalleycollege": {
+   "roster": 43,
+   "season": "2026",
+   "coaches": "none parsed, kept last copy"
+  },
+  "bakersfieldcollege": {
+   "roster": "directory entry (not scraped)"
+  },
   "southwesternoregoncommunityc": {
    "roster": 26,
    "season": "2025",
    "coaches": 2
   },
-  "bakersfieldcollege": {
+  "buttecollege": {
    "roster": "directory entry (not scraped)"
   },
   "yakimavalleycollege": {
    "roster": 48,
    "season": "2026",
    "coaches": 6
-  },
-  "buttecollege": {
-   "roster": "directory entry (not scraped)"
   },
   "cabrillocollege": {
    "roster": "directory entry (not scraped)"
