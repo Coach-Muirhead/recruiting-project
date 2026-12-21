@@ -222,7 +222,32 @@ def parse_sidearm_roster(html: str) -> tuple[str | None, list[str]]:
     if not rows:
         wmt_season, rows = parse_wmt_roster(html)
         season = wmt_season or season
+
+    # 5) Sidearm sites that draw the roster in the browser (gomason.com, bradleybraves.com): players are embedded as JSON
+    if not rows:
+        rows = parse_embedded_players(html)
     return season, rows
+
+
+def parse_embedded_players(html: str) -> list[str]:
+    """Reads the "players":[{...}] list that template-driven Sidearm roster pages embed in a script."""
+    for m in re.finditer(r'"players"\s*:\s*(?=\[\s*\{)', html):
+        try:
+            players, _ = json.JSONDecoder().raw_decode(html, m.end())
+        except ValueError:
+            continue
+        rows = []
+        for p in players:
+            if not isinstance(p, dict) or "position_short" not in p or p.get("rp_hide"):  # not a roster, or hidden by the school
+                continue
+            name = clean(f"{p.get('first_name') or ''} {p.get('last_name') or ''}")
+            pos = clean(p.get("position_short") or p.get("position_long"))
+            yr = norm_year(p.get("academic_year_short") or p.get("academic_year_long") or "")
+            if name and (pos or yr):
+                rows.append("|".join([name, pos, yr, split_hometown(p.get("hometown") or "")]))
+        if rows:
+            return rows
+    return []
 
 
 def parse_wmt_roster(html: str) -> tuple[str | None, list[str]]:

@@ -121,6 +121,19 @@ def test_staff_on_roster_page():
 
 
 
+def test_embedded_players_roster():
+    """Template-driven Sidearm pages (George Mason, Bradley) carry the roster as JSON in a script, not as markup."""
+    import json
+    ps = [{"first_name": "Jake", "last_name": "Alvarez", "hometown": "El Paso, Texas", "position_short": "RHP", "academic_year_short": "Jr.", "rp_hide": False},
+          {"first_name": "Hidden", "last_name": "Player", "hometown": None, "position_short": "C", "academic_year_short": "Fr.", "rp_hide": True},
+          {"first_name": "Will", "last_name": "Bologna", "hometown": None, "position_short": "INF", "academic_year_short": "Fr."}]
+    html = f'<h1>2027 Baseball Roster</h1><script>var a = {{"players":[{{"id":1}}]}}; var obj = {{"data":{{"players":{json.dumps(ps)},"x":1}}}};</script>'
+    season, rows = parse_sidearm_roster(html)
+    assert season == "2027", season
+    assert rows == ["Jake Alvarez|RHP|Jr|El Paso, TX", "Will Bologna|INF|Fr|"], rows
+    assert parse_sidearm_roster('<h1>2027 Baseball Roster</h1><script>{"players":[]}</script>') == ("2027", [])
+
+
 def test_school_ids_unique():
     """Two schools sharing an id overwrite each other on the site (ids are cut to 28 letters)."""
     import csv, collections, pathlib
