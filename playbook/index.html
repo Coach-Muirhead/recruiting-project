@@ -117,7 +117,7 @@
         <button class="chip call" data-call="WHITE2" data-topic="bunt">WHITE2</button>
         <button class="chip call hide" data-call="GRAY" data-topic="pick">GRAY</button>
         <button class="chip call hide" data-call="HERLEY" data-topic="pick">HERLEY</button>
-        <button class="chip call hide" data-call="TBD" data-topic="pick">TBD</button>
+        <button class="chip call hide" data-call="TBD" data-topic="pick">BE AN ATHLETE</button>
         <button class="chip call hide" data-call="CUT0" data-topic="cut">Nobody on</button>
         <button class="chip call hide" data-call="CUT1" data-topic="cut">Runner on 1B</button>
         <button class="chip call hide" data-call="CUT2" data-topic="cut">Runner on 2B</button>
@@ -279,7 +279,8 @@
     </div>
     <div class="grid hide" id="keys-T">
       <div class="card">
-        <div class="label">TBD: timing pick to 1B</div>
+        <div class="label">BE AN ATHLETE: timing pick to 1B</div>
+        <div class="rule"><span class="k">→</span><div>The call in the game: <b>"[pitcher's first name], be an athlete on the little one."</b></div></div>
         <div class="rule"><span class="k">→</span><div>Runners on <b>1st &amp; 2nd</b>, or <b>bases loaded</b>.</div></div>
         <div class="rule"><span class="k">→</span><div>A <b>timing pick</b> between the <b>P, C and 1B</b>. It takes timing and reps to sync up.</div></div>
         <div class="rule"><span class="k">!</span><div><b>The key:</b> 1B plays <b>behind the runner</b> to encourage a big lead.</div></div>
@@ -363,7 +364,8 @@
         <div class="rule"><span class="k">2</span><div><b>WHITE2</b> is an <b>absolute sell-out</b>. Nobody covers 1B.</div></div>
         <div class="rule"><span class="k">→</span><div><b>SS breaks for 3B</b> and covers it. <b>P delivers on the SS's break.</b></div></div>
         <div class="rule"><span class="k">→</span><div><b>1B, 3B and P crash hard.</b> <b>Whoever fields it throws to 3B.</b> C comes up throwing to 3B.</div></div>
-        <div class="rule"><span class="k">→</span><div><b>LF</b> rotates hard to back up any throw to 3B. <b>CF</b> backs up anything to 2B. <b>RF</b> rotates down toward 1B.</div></div>
+        <div class="rule"><span class="k">→</span><div><b>LF</b> rotates hard to back up any throw to 3B. <b>RF</b> rotates down toward 1B.</div></div>
+        <div class="rule"><span class="k">CF</span><div><b>WHITE1:</b> cover 2B, but <b>only after the batter shows bunt</b>. Don't crash early. We're not looking for a play at 2B; you're there in case we end up in a rundown. <b>WHITE2:</b> 2B is on the bag, so back up anything to 2B.</div></div>
       </div>
       <div class="card">
         <div class="label">WHITE2: with the pickoff sell</div>
@@ -717,7 +719,7 @@
           ? "Let 2B sell the pickoff and the runner react back. Then <b>break for 3B</b>. Your break is the pitcher's trigger. Cover 3B and take the throw."
           : "Everything starts on <b>your break to 3B</b>. It's the pitcher's trigger. Cover 3B and take the throw."},
       LF:{base:"<b>Rotate hard to back up any throw to 3B</b>, lined up with the thrower."},
-      CF:{base:"<b>Back up anything to 2B.</b>"},
+      CF:{base: v===1 ? "<b>Cover 2B, but only after the batter shows bunt.</b> Don't crash early. We're not looking for a play at 2B; you're there in case we end up in a rundown." : "<b>Back up anything to 2B.</b> 2B is on the bag."},
       RF:{base:"<b>Rotate down toward 1B.</b>"+(v===2?" The bag will likely be uncovered, and there's no play there.":" 2B is covering the bag.")}
     };
     if(v===1){
@@ -731,7 +733,7 @@
   const BR_W1 = whiteBranches(1), BR_W2 = whiteBranches(2);
   SITS.W1 = {PRE:PRE_W, SQUARE:CRASH_W1, BR:BR_W1, JOBS:whiteJobs(1), NAMES2:NAMES2_W, label:"runners on 1st & 2nd", call:"WHITE1",
     SHARED:["Runners on 1st &amp; 2nd. <b>WHITE1</b> is our wheel without the fake. The goal is the lead runner at 3B, but <b>it's not a complete sell-out</b>: 2B will cover 1B, so we still have a play there if we need it. Everything starts on the SS's break. Read the hitter: feet up in the box, hands closer to the body, lineup spot.",
-            "<b>SS breaks for 3B</b>, and <b>P delivers on his break</b>. <b>2B sprints to cover 1B.</b> 1B, 3B and P crash hard. LF rotates hard to back up 3B, CF backs up 2B, and RF rotates down toward 1B."],
+            "<b>SS breaks for 3B</b>, and <b>P delivers on his break</b>. <b>2B sprints to cover 1B.</b> 1B, 3B and P crash hard. LF rotates hard to back up 3B, CF covers 2B once the batter shows bunt (in case of a rundown), and RF rotates down toward 1B."],
     sub:"WHITE is our wheel play. The goal is the lead runner at 3B. <b>WHITE1 is not a complete sell-out</b>: 2B covers 1B, so we can take the out at 1B if we need to."};
   SITS.W2 = {PRE:PRE_W, SQUARE:SELL_W2, BR:BR_W2, JOBS:whiteJobs(2), NAMES2:NAMES2_W, label:"runners on 1st & 2nd", call:"WHITE2",
     SHARED:["Runners on 1st &amp; 2nd. <b>WHITE2</b> is our wheel play and an <b>absolute sell-out</b> to get the lead runner at 3B. Nobody covers 1B. <b>Pick off to 2B once or twice first</b> to set it up. Read the hitter: feet up in the box, hands closer to the body, lineup spot.",
@@ -1055,7 +1057,7 @@
     SHARED:["Runner on 1B. The ball is hit <b>into the corner or deep over the outfielders' heads</b>. Runners on 2B or 3B score no matter what, so <b>our focus is the runner from 1B and the batter</b>. We set up the double cut for a <b>play at the plate</b>.",
             "Ball's deep. Two outfielders go get it, and the infield builds the relay line home."]};
 
-  // ================= TBD — timing pick to 1B (1st & 2nd, or bases loaded) =================
+  // ================= BE AN ATHLETE — timing pick to 1B (1st & 2nd, or bases loaded) =================
   const PRE_T = {P:[300,392],C:[300,518],"1B":[432,350],"2B":[352,296],SS:[254,284],"3B":[204,384],LF:[160,215],CF:[300,165],RF:[440,215],
                  R1:[383,362],R2:[285,298],R3:[204,406],BR:[282,500],ball:[300,390]};
   const STEP1_T = {"1B":[425,360],RF:[448,262]};
@@ -1067,7 +1069,7 @@
       narr:["1B takes his <b>second big, slow step</b>. <b>As soon as it lands, C drops his glove.</b> That's P's signal.",
             "<b>1B bolts for the bag</b>, and <b>P gives his best quick move to 1B</b>. The runner was leaning on that big lead. <b>RF has crashed into foul territory</b> to back up the throw."]}
   };
-  SITS.T = {PRE:PRE_T, SQUARE:STEP1_T, BR:BR_T, NAMES2:{pickT:"Timing pick at 1B"}, call:"TBD", kind:"Pickoff", topic:"pick", keys:"keys-T",
+  SITS.T = {PRE:PRE_T, SQUARE:STEP1_T, BR:BR_T, NAMES2:{pickT:"Timing pick at 1B"}, call:"BE AN ATHLETE", callId:"TBD", kind:"Pickoff", topic:"pick", keys:"keys-T",
     allowModes:["12","123"], label:"runners on 1st & 2nd or bases loaded",
     big:"it's all timing between the P, C and 1B. The glove drop is the pitcher's signal.",
     sub:"A timing pick to 1B with runners on 1st &amp; 2nd or the bases loaded. The timing is between the P, C and 1B. (Name to come.)",
@@ -1468,7 +1470,7 @@
     {s:"WHITE", q:"Who crashes hard?", a:"1B, 3B and P", w:["Only 3B","1B and 2B","3B and SS"], why:"1B, 3B and the pitcher all crash hard."},
     {s:"WHITE", q:"You're the catcher and you field the bunt. Where are you throwing?", a:"Come up throwing to 3B", w:["1B","2B","Hold it"], why:"Whoever fields it throws to 3B, and that includes the catcher.", show:"C"},
     {s:"WHITE", q:"You're the left fielder. What's your job?", a:"Rotate hard to back up any throw to 3B", w:["Back up 2B","Hold your spot","Come in to shallow left"], why:"LF rotates hard to back up the throw to 3B.", show:"1B"},
-    {s:"WHITE", q:"You're the center fielder. What's your job?", a:"Back up anything to 2B", w:["Back up 3B","Back up 1B","Cover 2B"], why:"CF backs up anything to 2B."},
+    {s:"WHITE", q:"You're the center fielder in WHITE1. When do you go cover 2B?", a:"Only after the batter shows bunt", w:["Before the pitch","As soon as the SS breaks","Never: stay in center"], why:"CF can't crash early. He covers 2B after the batter shows bunt, mostly in case we end up in a rundown."},
     {s:"WHITE2", q:"In WHITE2, is there a play at 1B?", a:"No. The bag will likely be uncovered", w:["Yes, 2B covers it","Yes, RF covers it","Yes, P covers it"], why:"In WHITE2, 2B is selling the pickoff at 2B, so 1B is likely uncovered. RF rotates down, but there's no play there."},
     {s:"WHITE1", q:"How is WHITE1 different from WHITE2?", a:"2B never fakes the pickoff. He sprints to cover 1B on the SS's break", w:["SS stays at short","P throws a pitchout","3B covers 3B"], why:"In WHITE1, everything starts on the SS's break, and 2B sprints over to cover 1B."},
     {s:"WHITE1", q:"In WHITE1, what if there's no play at 3B?", a:"Get the out at 1B. 2B is covering", w:["Hold the ball","Throw to 2B","Throw home"], why:"2B covering 1B lets P, C, 1B or 3B take the out at 1B if there's no play at 3B.", show:"no3"}
@@ -1555,14 +1557,14 @@
     {s:"Cut 1 vs Cut 2", q:"What's the difference between Cut 1 and Cut 2?", a:"Who the cut man is: 2B on Cut 1, SS on Cut 2", w:["Which runner is stealing","Whether the catcher throws","Where the pitcher goes"], why:"Same play. On Cut 1, 2B is the cut. On Cut 2, SS is."}
   ];
   SITS.T.Q = [
-    {s:"TBD", q:"When do we run this timing pick?", a:"Runners on 1st and 2nd, or bases loaded", w:["Runner on 1B only","Runner on 3B only","Nobody on"], why:"We run it with runners on 1st and 2nd or the bases loaded."},
-    {s:"TBD", q:"Who is involved in the timing?", a:"The P, C and 1B", w:["The P, SS and 2B","The C, 3B and SS","Everyone in the infield"], why:"It's a timing play between the pitcher, catcher and first baseman."},
-    {s:"TBD", q:"Where does the first baseman play before the pick?", a:"Behind the runner, to encourage a big lead", w:["On the bag, holding the runner","In front of the runner","Even with the bag"], why:"Playing behind the runner invites a big lead. That's the key to the play."},
-    {s:"TBD", q:"Where are the pitcher's eyes once he comes set?", a:"Locked on the catcher's glove", w:["On the runner at 1B","On the runner at 2B","On the batter"], why:"P locks his eyes on the catcher's glove and waits for it to drop."},
-    {s:"TBD", q:"You're the catcher. When do you drop your glove?", a:"As soon as the 1B's second step lands", w:["When the 1B gets to the bag","As soon as P comes set","On his first step"], why:"The glove drop comes the moment the second step lands. That's P's signal.", show:"pickT"},
-    {s:"TBD", q:"You're the first baseman. What's your move?", a:"Two big, slow steps forward like a prep step, then bolt for the bag", w:["Sprint straight to the bag","Fake a step toward home and stay put","Wait for the pitcher to look over"], why:"Two slow prep steps, then bolt. The pitcher's quick move should meet you at the bag.", show:"pickT"},
-    {s:"TBD", q:"You're the right fielder. What's your job on the timing pick?", a:"Crash into foul territory to back up the throw to 1B", w:["Hold your position","Back up 2B","Cover 1B"], why:"RF crashes into foul territory to back up the pickoff throw.", show:"pickT"},
-    {s:"TBD", q:"What does the pitcher do when the glove drops?", a:"His best quick move to 1B", w:["Step off and look","Throw home","Pick to 2B"], why:"The glove drop is his signal for his quickest move to 1B."}
+    {s:"BE AN ATHLETE", q:"When do we run this timing pick?", a:"Runners on 1st and 2nd, or bases loaded", w:["Runner on 1B only","Runner on 3B only","Nobody on"], why:"We run it with runners on 1st and 2nd or the bases loaded."},
+    {s:"BE AN ATHLETE", q:"Who is involved in the timing?", a:"The P, C and 1B", w:["The P, SS and 2B","The C, 3B and SS","Everyone in the infield"], why:"It's a timing play between the pitcher, catcher and first baseman."},
+    {s:"BE AN ATHLETE", q:"Where does the first baseman play before the pick?", a:"Behind the runner, to encourage a big lead", w:["On the bag, holding the runner","In front of the runner","Even with the bag"], why:"Playing behind the runner invites a big lead. That's the key to the play."},
+    {s:"BE AN ATHLETE", q:"Where are the pitcher's eyes once he comes set?", a:"Locked on the catcher's glove", w:["On the runner at 1B","On the runner at 2B","On the batter"], why:"P locks his eyes on the catcher's glove and waits for it to drop."},
+    {s:"BE AN ATHLETE", q:"You're the catcher. When do you drop your glove?", a:"As soon as the 1B's second step lands", w:["When the 1B gets to the bag","As soon as P comes set","On his first step"], why:"The glove drop comes the moment the second step lands. That's P's signal.", show:"pickT"},
+    {s:"BE AN ATHLETE", q:"You're the first baseman. What's your move?", a:"Two big, slow steps forward like a prep step, then bolt for the bag", w:["Sprint straight to the bag","Fake a step toward home and stay put","Wait for the pitcher to look over"], why:"Two slow prep steps, then bolt. The pitcher's quick move should meet you at the bag.", show:"pickT"},
+    {s:"BE AN ATHLETE", q:"You're the right fielder. What's your job on the timing pick?", a:"Crash into foul territory to back up the throw to 1B", w:["Hold your position","Back up 2B","Cover 1B"], why:"RF crashes into foul territory to back up the pickoff throw.", show:"pickT"},
+    {s:"BE AN ATHLETE", q:"What does the pitcher do when the glove drops?", a:"His best quick move to 1B", w:["Step off and look","Throw home","Pick to 2B"], why:"The glove drop is his signal for his quickest move to 1B."}
   ];
   SITS.C4.Q = [
     {s:"Double cut, runner on 1B", q:"Ball in the corner with runners on 1st and 2nd. Who are we focused on?", a:"The runner from 1B and the batter", w:["The runner from 2B","Only the batter","Only the runner from 2B"], why:"The runner from 2B scores no matter what. Our focus shifts to the runner from 1B and the batter."},
