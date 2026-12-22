@@ -18,7 +18,9 @@
   };
 
   let player = (qs.get("p") || "").trim();
-  if (player) store.set(player); else player = store.get();
+  // The app's Demo account opens the playbook with ?p=Demo: nothing is logged or remembered on the device.
+  const isDemo = n => n.toLowerCase() === "demo";
+  if (player) { if (!isDemo(player)) store.set(player); } else player = store.get();
 
   const queue = [];
   let lastView = "", lastKey = "", lastAt = 0;
@@ -27,7 +29,7 @@
   let visibleSince = Date.now(), activeMs = 0;
 
   function send(e, c, d) {
-    if (!LOG_URL || !player) return;
+    if (!LOG_URL || !player || isDemo(player)) return;
     const body = new URLSearchParams({
       action: "log", player, event: e, component: c || "", detail: d == null ? "" : String(d),
       session, device
